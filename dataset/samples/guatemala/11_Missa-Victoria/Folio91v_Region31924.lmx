@@ -21,8 +21,8 @@ s g
 s cc
 s dd
 S g
-s r _3
-M r _2
+s r
+M r
 M c
 M f
 M g \

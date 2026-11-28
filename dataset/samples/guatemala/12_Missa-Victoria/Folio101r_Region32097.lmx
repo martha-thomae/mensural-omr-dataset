@@ -16,8 +16,8 @@ m a
 M b -
 M g
 s f
-s r _3
-M r _2
+s r
+M r
 s d
 M c #
 M : d
@@ -27,7 +27,7 @@ m g
 s f
 M e \
 S f
-M r _3
+M r
 M : e \
 m e \
 M f #

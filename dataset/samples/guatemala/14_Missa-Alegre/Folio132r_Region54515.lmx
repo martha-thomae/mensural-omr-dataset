@@ -5,14 +5,14 @@ s E
 M D
 s C
 s BB
-s r _2
+s r
 M E
 M F #
 M G
 M D
 s E
 s AA
-M r _2
+M r
 s D
 M D \
 M : E
@@ -20,5 +20,5 @@ m D \
 s C #
 s D
 s AA
-s r _3
+s r
 *custos A

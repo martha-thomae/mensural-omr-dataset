@@ -1,7 +1,7 @@
 *clefG2
 *k[b-]
 *met(C)
-s r _3
+s r
 S dd
 M : g
 m a
@@ -18,6 +18,6 @@ m b -
 m a
 s b -
 s a
-S r _3
+S r
 s dd
 *custos dd

@@ -4,8 +4,8 @@ M : ee
 m cc
 M dd
 S ee
-s r _3
-M r _4
+s r
+M r
 M ee
 M ff
 M ee
@@ -14,7 +14,7 @@ M dd
 M ee
 M ee
 s ee
-M r _3
+M r
 M cc
 M cc
 M b \

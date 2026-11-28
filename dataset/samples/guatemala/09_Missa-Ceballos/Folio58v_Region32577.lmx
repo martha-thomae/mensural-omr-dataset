@@ -2,7 +2,7 @@
 m c
 m B
 s c
-M r _3
+M r
 M c \
 M d
 M e
@@ -11,7 +11,7 @@ s d
 M c \
 s d
 s A
-M r _3
+M r
 M : a
 m a
 M g

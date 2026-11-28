@@ -4,8 +4,8 @@ M C
 s AA
 s GG
 s C
-S r _3
-s r _3
+S r
+s r
 s G
 s F
 s E
@@ -14,7 +14,7 @@ m C
 s BB
 s AA
 s GG
-L r _3
+L r
 s G
 s F
 s E

@@ -1,8 +1,8 @@
 *clefF3
 S D
-s r _3
-S r _3
-s r _3
+s r
+S r
+s r
 s A
 s A
 M F \
@@ -19,8 +19,8 @@ s F
 M E
 s D
 S AA
-S r _3
-M r _4
+S r
+M r
 M A
 s A
 *custos F

@@ -1,20 +1,20 @@
 *clefF4
 *met(C)
-L r _3
-L r _3
-L r _4
-S r _4
+L r
+L r
+L r
+S r
 S A
 s G
 s A
 S B -
 S A
-L r _4
-s r _4
+L r
+s r
 s A
 s A
 s A
-s r _4
+s r
 s E
 s E
 s E

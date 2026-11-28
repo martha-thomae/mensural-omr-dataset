@@ -5,12 +5,12 @@ M b -
 M b -
 M a
 s b -
-s r _3
-M r _4
+s r
+M r
 M cc
 s a
 s b -
-M r _3
+M r
 M g \
 M a -
 m a -y
@@ -26,8 +26,8 @@ M f
 s a
 M b -
 s cc
-S r _3
-s r _3
+S r
+s r
 M f
 M g
 *custos a

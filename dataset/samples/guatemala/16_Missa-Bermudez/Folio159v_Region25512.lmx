@@ -5,7 +5,7 @@ m a \
 s b
 [ S cc
 S b ]
-s r _4
+s r
 S gg
 s ff
 s ee
@@ -14,7 +14,7 @@ m cc #
 m b \
 s cc #
 s dd
-s r _4
+s r
 S ff
 s ff
 s : ee

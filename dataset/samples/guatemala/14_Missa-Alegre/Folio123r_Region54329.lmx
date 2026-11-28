@@ -1,14 +1,14 @@
 *clefC3
 *met(C)
-L r _3
+L r
 M : e
 m e
 M d
 M e
 s f
 s e
-s r _2
-M r _2
+s r
+M r
 M A
 M B
 M c
@@ -18,5 +18,5 @@ M c # \
 s d
 M c \
 M B
-M r _2
+M r
 *custos e

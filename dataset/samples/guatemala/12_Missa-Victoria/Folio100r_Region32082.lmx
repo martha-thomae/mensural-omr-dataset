@@ -9,8 +9,8 @@ M d
 M e -
 s d
 S G
-S r _2
-M r _1
+S r
+M r
 M D
 [ s G
 s A ]
@@ -23,7 +23,7 @@ M B -
 M A
 M A
 s G
-S r _2
-s r _2
+S r
+s r
 S G
 *custos D

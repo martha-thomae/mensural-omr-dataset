@@ -3,13 +3,13 @@
 M D
 s C
 s F
-M r _3
+M r
 s F
 M E
 [ s F
 s C ]
 s D
-M r _3
+M r
 s B -
 M A
 M : B -
@@ -17,7 +17,7 @@ m A
 M G
 M G
 s F
-M r _3
+M r
 s F
 M E
 M : F

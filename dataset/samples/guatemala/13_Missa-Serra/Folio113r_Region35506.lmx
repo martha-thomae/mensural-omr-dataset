@@ -6,11 +6,11 @@ M D
 M BB -
 s F
 s BB -
-M r _4
+M r
 M G
 s A -
 s F
-M r _4
+M r
 M G
 M E -
 m E -
@@ -20,18 +20,18 @@ m E -
 m D
 m C
 M BB -
-M r _4
+M r
 s G
 M E -
 M F
 M D \
 s E X#
 s F
-M r _2
+M r
 s BB -
 M AA
 s FF
-M r _1
+M r
 M FF
 M GG
 M AA

@@ -3,11 +3,11 @@ s b
 s cc
 s dd
 s ee
-s r _3
+s r
 s : a
 M b \
 s cc
-s r _3
+s r
 [ S ee
 S ff ]
 S ee

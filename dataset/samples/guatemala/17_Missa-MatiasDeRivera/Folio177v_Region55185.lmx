@@ -5,8 +5,8 @@ M b
 S cc
 s cc
 s cc
-s r _3
-M r _3
+s r
+M r
 s cc
 M b \
 M cc
@@ -15,7 +15,7 @@ M dd
 M dd
 s cc #
 s dd
-S r _3
-M r _3
+S r
+M r
 M b \
 *custos cc

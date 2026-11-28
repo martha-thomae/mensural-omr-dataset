@@ -3,7 +3,7 @@ s : c
 M B
 s A
 s G
-M r _3
+M r
 s c
 M B
 M : A \
@@ -12,7 +12,7 @@ M F
 M E
 s D
 s C
-s r _1
+s r
 S C
 s F
 s D

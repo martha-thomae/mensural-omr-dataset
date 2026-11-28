@@ -1,8 +1,8 @@
 *clefC3
 M c \
 S d
-S r _3
-M r _3
+S r
+M r
 s d
 M c \
 M d
@@ -10,8 +10,8 @@ M e
 s : f
 M c \
 S d
-s r _3
-M r _2
+s r
+M r
 M G
 M A
 s d

@@ -1,6 +1,6 @@
 *clefC2
 *met(C)
-S r _3
+S r
 s a
 M b
 s a
@@ -10,11 +10,11 @@ M a
 M a
 M g
 s a
-S r _3
-M r _4
+S r
+M r
 M a
 M g
 M f
 s a
-s r _4
+s r
 *custos a

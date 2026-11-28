@@ -1,14 +1,14 @@
 *clefC1
 *k[b-]
 s e
-M r _2
+M r
 M e
 M e
 M e
 M f
 M d
 s e
-M r _1
+M r
 M c
 M f
 M e
@@ -18,6 +18,6 @@ m f
 s f
 M e
 s f
-M r _2
+M r
 s f
 *custos e

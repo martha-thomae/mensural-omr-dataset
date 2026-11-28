@@ -1,6 +1,6 @@
 *clefC2
 *k[b-]
-M r _2
+M r
 M : d
 m d
 M e
@@ -10,7 +10,7 @@ M e \
 M f
 s g
 s c
-s r _2
+s r
 s : d
 M d
 s g

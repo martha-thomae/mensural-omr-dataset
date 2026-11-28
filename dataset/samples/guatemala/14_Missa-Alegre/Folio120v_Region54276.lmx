@@ -3,8 +3,8 @@ M g # \
 M a
 s b
 s a
-S r _3
-s r _3
+S r
+s r
 M : g \
 m g \
 M a
@@ -18,7 +18,7 @@ s b
 s a
 M g # \
 s a
-s r _2
+s r
 M : e
 m e
 M f #

@@ -6,8 +6,8 @@ M : ee
 m dd
 M dd
 s ee
-s r _4
-M r _4
+s r
+M r
 s ee
 M dd
 M ee
@@ -15,7 +15,7 @@ M ee
 s cc
 M dd
 M ee
-M r _3
+M r
 s cc
 M cc
 M dd

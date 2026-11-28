@@ -4,19 +4,19 @@ s g
 s f
 M e X#
 s f
-S r _2
-M r _3
+S r
+M r
 M g \
 M a
 M b -
 M cc
 M cc
 s f
-M r _3
+M r
 s g
 M g
 s g
-s r _3
+s r
 M cc
 m cc
 m cc
@@ -28,6 +28,6 @@ m cc
 m b -
 M a
 s g
-s r _3
+s r
 M cc
 *custos cc

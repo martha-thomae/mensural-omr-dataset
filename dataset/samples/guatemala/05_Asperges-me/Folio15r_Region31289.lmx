@@ -3,9 +3,9 @@ s : C
 M BB
 s AA
 S GG
-S r _2
-s r _2
-M r _1
+S r
+s r
+M r
 M GG
 M AA
 M BB

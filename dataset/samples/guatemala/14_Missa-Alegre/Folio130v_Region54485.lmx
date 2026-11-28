@@ -5,15 +5,15 @@ M a
 M g \
 s f
 s e
-s r _2
-M r _3
+s r
+M r
 s cc
 s b
 s a
 M g \
 s a
-S r _2
-M r _3
+S r
+M r
 M a
 M a
 M g # \
@@ -22,7 +22,7 @@ M b
 M g # \
 M a
 s e
-M r _3
+M r
 M b
 M b
 M a

@@ -1,6 +1,6 @@
 *clefC1
-S r _3
-M r _4
+S r
+M r
 M dd
 M b
 M cc #
@@ -12,7 +12,7 @@ m g
 s g
 M f #
 s g
-M r _3
+M r
 s g
 M g \
 s g

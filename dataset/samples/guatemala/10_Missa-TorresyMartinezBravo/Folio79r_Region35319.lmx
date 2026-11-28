@@ -1,10 +1,10 @@
 *clefF4
-M r _4
+M r
 M F
 M : G
 m G
 s F
-s r _4
+s r
 S G
 s G
 S G
@@ -15,8 +15,8 @@ s G
 s F
 s E
 S D
-S r _3
-M r _3
+S r
+M r
 s D
 s F #
 M G

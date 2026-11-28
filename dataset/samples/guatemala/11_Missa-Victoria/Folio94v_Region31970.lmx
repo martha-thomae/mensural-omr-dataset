@@ -1,6 +1,6 @@
 *clefC1
 *met(C)
-S r _3
+S r
 S g
 S a
 s cc
@@ -13,8 +13,8 @@ M g \
 s a
 M g \
 S g
-s r _3
-M r _1
+s r
+M r
 M c
 M f
 M g \

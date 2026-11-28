@@ -1,7 +1,7 @@
 *clefC1
 *met(C|)
-s r _3
-M r _4
+s r
+M r
 M dd
 M dd
 M ee
@@ -9,7 +9,7 @@ s dd
 M : cc
 m b
 s a
-M r _3
+M r
 s g
 M g
 s f #

@@ -14,8 +14,8 @@ M C
 s BB -
 s AA
 s GG
-s r _1
-M r _2
+s r
+M r
 M C
 M E
 M G

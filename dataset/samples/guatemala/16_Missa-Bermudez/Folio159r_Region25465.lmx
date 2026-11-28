@@ -1,6 +1,6 @@
 *clefC2
 *met(C)
-L r _3
+L r
 s a
 M a
 M a
@@ -8,8 +8,8 @@ s : g
 M g
 s f
 L e \
-S r _3
-M r _3
+S r
+M r
 s e
 M e \
 M a

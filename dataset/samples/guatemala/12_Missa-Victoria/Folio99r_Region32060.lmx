@@ -16,9 +16,9 @@ M : BB -X
 m C
 s D
 S G
-S r _1
-s r _1
-M r _1
+S r
+s r
+M r
 M C
 M G
 M G

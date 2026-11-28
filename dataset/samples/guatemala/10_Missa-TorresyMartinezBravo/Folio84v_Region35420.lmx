@@ -1,11 +1,11 @@
 *clefC4
-M r _4
+M r
 s d
 S : f
 S e
 S : d
 s e
-S r _4
+S r
 s d
 s d
 S : e
@@ -14,8 +14,8 @@ S c
 S B
 s A
 S A
-L r _3
-S r _3
+L r
+S r
 s d
 s d
 *custos e

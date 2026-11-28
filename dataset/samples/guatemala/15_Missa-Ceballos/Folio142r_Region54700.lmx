@@ -1,5 +1,5 @@
 *clefC2
-s r _2
+s r
 M c
 M d
 s e
@@ -8,7 +8,7 @@ M g
 M f
 M d
 s g
-s r _4
+s r
 S g
 S a
 s a
@@ -17,6 +17,6 @@ m g
 m f
 s g
 s a
-M r _4
+M r
 M a
 *custos a

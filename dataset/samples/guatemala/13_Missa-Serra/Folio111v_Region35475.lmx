@@ -3,8 +3,8 @@
 s G
 M F nX
 s G
-S r _2
-M r _2
+S r
+M r
 m A \
 m A \
 M B -
@@ -12,13 +12,13 @@ M c
 M d
 M d
 s G
-s r _3
+s r
 s c
 s B -
 s A
 s G
 s F
-M r _2
+M r
 M G
 M A \
 M B -

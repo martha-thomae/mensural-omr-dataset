@@ -5,8 +5,8 @@ s : cc
 m b
 m a
 s g
-S r _3
-M r _2
+S r
+M r
 M a
 M a
 M b \
@@ -15,8 +15,8 @@ M a
 M cc
 M dd
 s ee
-s r _4
-M r _4
+s r
+M r
 M ff
 M ff
 M ee

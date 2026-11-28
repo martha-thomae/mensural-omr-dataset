@@ -1,12 +1,12 @@
 *clefG2
-M r _3
+M r
 M dd
 M ee
 M cc
 s ee
 s dd
-s r _3
-M r _2
+s r
+M r
 M g
 M a
 M f

@@ -1,8 +1,8 @@
 *clefC1
 *met(C)
-S r _2
-s r _2
-M r _1
+S r
+s r
+M r
 M c
 M f
 M g

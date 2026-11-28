@@ -2,8 +2,8 @@
 *k[b-e-]
 s AA
 s GG
-S r _2
-M r _3
+S r
+M r
 s G
 M F #
 M G
@@ -11,8 +11,8 @@ M A
 M : B -
 m B -
 s A
-s r _3
-M r _4
+s r
+M r
 s G
 M F
 M F

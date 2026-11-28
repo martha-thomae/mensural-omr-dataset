@@ -4,8 +4,8 @@ M C
 M D
 M D
 s A
-s r _3
-M r _2
+s r
+M r
 M A
 M F
 M G
@@ -16,7 +16,7 @@ m B
 M c
 M B
 s A
-M r _1
+M r
 M D
 M : F
 m E

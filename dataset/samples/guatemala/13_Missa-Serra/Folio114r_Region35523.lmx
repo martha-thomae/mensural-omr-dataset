@@ -8,8 +8,8 @@ m e -
 M d
 M c \
 s d
-s r _3
-M r _4
+s r
+M r
 s f
 s e -
 m d
@@ -22,7 +22,7 @@ M f
 s g
 M a
 M b -
-M r _3
+M r
 M B -
 M c
 s d

@@ -1,6 +1,6 @@
 *clefC4
 S G
-s r _2
+s r
 S c
 s B
 s c
@@ -15,7 +15,7 @@ s G
 s E
 S D
 S C
-S r _2
-M r _2
+S r
+M r
 M G
 *custos c

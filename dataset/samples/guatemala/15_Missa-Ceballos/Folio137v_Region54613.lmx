@@ -7,8 +7,8 @@ M g
 [ s a
 s g ]
 s f
-L r _3
-S r _3
+L r
+S r
 s c
 s d
 s : e

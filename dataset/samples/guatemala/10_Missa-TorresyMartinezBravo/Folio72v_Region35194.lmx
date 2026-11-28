@@ -5,14 +5,14 @@ m cc
 M b
 M g \
 s a
-M r _4
+M r
 M ee
 M cc
 M dd
 M ee
 s dd
 M cc
-M r _3
+M r
 s a
 M g # \
 s : a
@@ -22,5 +22,5 @@ M e
 s ee
 M dd
 M cc
-M r _4
+M r
 *custos a

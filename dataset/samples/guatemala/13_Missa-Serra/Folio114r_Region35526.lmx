@@ -3,8 +3,8 @@
 M : F
 m F
 s BB -
-L r _3
-M r _3
+L r
+M r
 s E -
 M F
 M G
@@ -13,13 +13,13 @@ m G
 M : F
 m F
 s E -
-L r _3
+L r
 s C
 M F
 M D \
 s E X#
 s F
-M r _4
+M r
 M : G
 m G
 m F

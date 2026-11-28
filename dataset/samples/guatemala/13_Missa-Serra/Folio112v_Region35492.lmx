@@ -18,14 +18,14 @@ M dd
 s cc
 M b -
 s a
-s r _3
+s r
 M g
 s dd
 M dd
 m : dd
 U dd
 M dd
-s r _3
+s r
 M f
 M : cc
 m cc

@@ -16,9 +16,9 @@ M a
 s b -
 M a
 s b -
-S r _3
-s r _3
-M r _2
+S r
+s r
+M r
 s f
 M g
 *custos a

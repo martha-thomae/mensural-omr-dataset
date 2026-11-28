@@ -1,6 +1,6 @@
 *clefC3
 s d
-M r _3
+M r
 M d
 M c \
 M A
@@ -16,7 +16,7 @@ M c \
 s : e
 M f
 s e
-M r _3
+M r
 M d
 M : a
 m a

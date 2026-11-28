@@ -7,8 +7,8 @@ m E
 s F
 M E
 S F
-L r _3
-M r _3
+L r
+M r
 s F
 M F
 M F
@@ -16,7 +16,7 @@ M F
 M BB -
 M BB -
 s C
-M r _3
+M r
 M F
 M F
 M F

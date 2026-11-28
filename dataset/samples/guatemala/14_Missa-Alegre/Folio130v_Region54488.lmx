@@ -10,7 +10,7 @@ m g
 m f
 M g
 s a
-M r _4
+M r
 M dd
 M b
 M g \
@@ -18,6 +18,6 @@ M : cc
 m b
 s a
 s b
-M r _4
+M r
 M ee
 *custos cc

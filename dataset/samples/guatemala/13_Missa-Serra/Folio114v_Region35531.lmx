@@ -15,8 +15,8 @@ s cc
 M dd
 s ee -
 s dd
-s r _3
-M r _4
+s r
+M r
 M dd
 M : ee -
 m ee -

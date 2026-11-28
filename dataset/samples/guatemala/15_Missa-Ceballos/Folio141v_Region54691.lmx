@@ -1,14 +1,14 @@
 *clefG2
 S ee
-s r _3
-M r _2
+s r
+M r
 M a
 M cc
 M cc
 s dd
 S cc
 S cc
-s r _2
+s r
 S g
 s a
 s b
@@ -16,6 +16,6 @@ S g
 S cc
 s dd
 s ee
-s r _4
+s r
 S ee
 *custos ff

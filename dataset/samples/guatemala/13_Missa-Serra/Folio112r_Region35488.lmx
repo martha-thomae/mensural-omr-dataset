@@ -5,13 +5,13 @@ M C
 M D \
 M E -
 s BB -
-M r _3
+M r
 s E -
 M D \
 M : C
 m D
 s E -
-S r _2
+S r
 M E -
 m E -
 m F

@@ -3,14 +3,14 @@ M dd
 s : cc
 M cc
 s b
-s r _3
+s r
 s ee
 s dd
 s : ff
 m ee
 m dd
 S ee
-M r _4
+M r
 M dd
 M dd
 M dd

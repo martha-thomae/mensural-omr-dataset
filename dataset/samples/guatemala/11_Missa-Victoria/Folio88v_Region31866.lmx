@@ -8,8 +8,8 @@ M c
 M c
 s d
 s c
-S r _3
-M r _3
+S r
+M r
 M A \
 M B
 s B
@@ -18,7 +18,7 @@ M B
 M B
 s G
 s A
-s r _2
+s r
 M : G
 m A
 m B

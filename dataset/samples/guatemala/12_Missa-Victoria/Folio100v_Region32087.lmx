@@ -1,7 +1,7 @@
 *clefG2
 *k[b-]
-S r _3
-s r _3
+S r
+s r
 S b -
 S a
 S cc
@@ -25,5 +25,5 @@ m g
 s g
 M f #
 s g
-s r _2
+s r
 *custos g

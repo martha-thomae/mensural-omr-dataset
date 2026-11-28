@@ -5,7 +5,7 @@ s f
 M d
 M g
 s f
-M r _4
+M r
 s f
 M e
 M c \
@@ -23,6 +23,6 @@ m d
 m c \
 s d
 s c
-M r _3
+M r
 M c \
 *custos f

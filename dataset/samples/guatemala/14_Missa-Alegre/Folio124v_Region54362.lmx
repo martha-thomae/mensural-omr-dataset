@@ -4,9 +4,9 @@ m a
 s g
 M f #
 s g
-S r _2
-s r _2
-M r _2
+S r
+s r
+M r
 M g
 M g
 M g
@@ -18,8 +18,8 @@ M b
 s a
 M g # \
 s a
-L r _4
-M r _4
+L r
+M r
 M dd
 M cc #
 M dd

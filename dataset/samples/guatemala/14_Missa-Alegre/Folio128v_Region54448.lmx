@@ -1,25 +1,25 @@
 *clefC1
-M r _3
+M r
 M cc
 M cc
 s b -
 M a
 s g
 s f
-s r _2
-M r _1
+s r
+M r
 M d
 M e
 M e
 M f
 M d
 s a
-M r _3
+M r
 M g
 M g
 s f
 M e
 S a
-M r _4
+M r
 M dd
 *custos dd

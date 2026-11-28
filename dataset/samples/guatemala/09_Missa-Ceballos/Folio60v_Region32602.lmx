@@ -2,12 +2,12 @@
 M a
 M b
 s a
-M r _4
+M r
 s ff
 M ee
 s dd
 s cc
-M r _4
+M r
 M ee
 M ff
 M ee
@@ -18,5 +18,5 @@ m dd
 M ee
 M ee
 s a
-s r _3
+s r
 *custos a

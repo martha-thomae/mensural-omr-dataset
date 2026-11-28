@@ -2,8 +2,8 @@
 M A \
 s B
 s A
-s r _3
-M r _4
+s r
+M r
 M A \
 M B
 M c #
@@ -12,7 +12,7 @@ m A \
 M B
 M c
 s A
-M r _4
+M r
 M e
 M d
 M B

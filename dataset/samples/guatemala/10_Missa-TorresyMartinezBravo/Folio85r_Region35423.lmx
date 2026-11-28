@@ -1,23 +1,23 @@
 *clefC3
-L r _3
-L r _3
-S r _3
-s r _3
+L r
+L r
+S r
+s r
 M c
 M c
 s : c
 M B
 s G
 S A
-L r _3
-L r _3
-L r _4
+L r
+L r
+L r
 s f
 s f
 s e
 s c
 S d
-s r _3
+s r
 s : f
 M f
 s : e

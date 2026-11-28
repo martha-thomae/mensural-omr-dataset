@@ -8,11 +8,11 @@ U e (
 U d )
 s c
 s d
-S r _2
+S r
 s : g
 M g \
 s a
-s r _3
+s r
 S dd
 s cc
 s b
@@ -21,8 +21,8 @@ M g \
 M f
 M e
 s g
-S r _3
-s r _3
+S r
+s r
 S cc
 s b
 *custos a

@@ -1,6 +1,6 @@
 *clefC3
 *k[b-e-]
-M r _3
+M r
 s d
 M c
 s B -
@@ -11,7 +11,7 @@ m B -
 m A
 m G
 s A
-M r _3
+M r
 M d
 M e -
 M e -
@@ -25,6 +25,6 @@ M f
 M f
 M d
 M f
-M r _4
+M r
 M f
 *custos e

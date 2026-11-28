@@ -2,10 +2,10 @@
 *k[b-]
 s G
 S : F
-L r _3
-S r _3
-s r _3
-M r _2
+L r
+S r
+s r
+M r
 M F
 M c
 M c
@@ -20,5 +20,5 @@ M : A \
 U G
 U F
 s G
-S r _3
+S r
 *custos A

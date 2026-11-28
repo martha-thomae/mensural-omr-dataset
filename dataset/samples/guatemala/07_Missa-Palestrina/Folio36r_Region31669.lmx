@@ -1,5 +1,5 @@
 *clefF3
-M r _3
+M r
 s A
 M G
 M E
@@ -7,8 +7,8 @@ M F
 M G
 M A
 s E
-L r _2
-s r _2
+L r
+s r
 s C
 M C
 M C
@@ -19,7 +19,7 @@ M G
 M A
 M A
 s E
-M r _3
+M r
 s A
 M A
 M G

@@ -3,7 +3,7 @@ M F #
 M B -
 s A
 s G
-M r _3
+M r
 M c
 M B
 M : e
@@ -11,13 +11,13 @@ m d
 s c
 M B
 s c
-s r _3
+s r
 M d
 M A \
 s : B
 M B
 s A
-M r _4
+M r
 M e
 M d
 M e

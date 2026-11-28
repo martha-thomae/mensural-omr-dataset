@@ -10,9 +10,9 @@ m c
 M B -
 M A \
 s B -
-S r _4
-s r _4
-M r _4
+S r
+s r
+M r
 s f
 s e -
 m d

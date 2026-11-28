@@ -5,7 +5,7 @@ M f
 s g
 M f
 s g
-M r _2
+M r
 M d
 M d
 s e
@@ -16,7 +16,7 @@ m e \
 M e \
 M f
 M g
-M r _4
+M r
 s g
 M e \
 M g

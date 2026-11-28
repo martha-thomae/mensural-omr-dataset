@@ -1,6 +1,6 @@
 *clefF4
 *met(C)
-s r _2
+s r
 s C
 M F
 M G
@@ -10,8 +10,8 @@ M F
 M E
 s D
 s C
-S r _1
-M r _1
+S r
+M r
 M GG
 M C
 s C

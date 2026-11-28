@@ -2,7 +2,7 @@
 s f
 s g
 s c
-M r _3
+M r
 M e \
 M f
 M g
@@ -17,8 +17,8 @@ M f
 M d
 M e
 s d
-s r _3
-M r _2
+s r
+M r
 M d
 M e
 *custos g

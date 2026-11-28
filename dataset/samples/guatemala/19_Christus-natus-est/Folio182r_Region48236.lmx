@@ -1,9 +1,9 @@
 *clefC3
 *k[b-]
 *met(C)
-L r _3
-S r _3
-s r _3
+L r
+S r
+s r
 s d
 M e
 M : g
@@ -12,7 +12,7 @@ M f #
 M g
 M G
 s G
-S r _3
+S r
 M d
 M A
 M : c

@@ -3,8 +3,8 @@ M D \
 M F
 s E
 s AA
-S r _2
-s r _2
+S r
+s r
 M E
 M AA
 M E
@@ -19,8 +19,8 @@ s E
 M D \
 M GG
 s D
-s r _2
-M r _2
+s r
+M r
 M D
 M BB
 *custos E

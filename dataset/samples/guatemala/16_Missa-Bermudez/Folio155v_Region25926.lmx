@@ -1,6 +1,6 @@
 *clefG2
-L r _3
-M r _4
+L r
+M r
 m ee
 m ee
 M ff
@@ -11,7 +11,7 @@ M cc
 M dd
 M b \
 s a
-M r _4
+M r
 m ee
 m ee
 M ff

@@ -2,8 +2,8 @@
 m F
 m G
 S A
-s r _3
-M r _2
+s r
+M r
 M D
 M F
 M D
@@ -14,8 +14,8 @@ M F
 M G
 M A
 s D
-L r _3
-M r _2
+L r
+M r
 s A
 M G
 *custos F

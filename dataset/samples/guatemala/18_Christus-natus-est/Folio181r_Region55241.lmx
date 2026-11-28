@@ -1,7 +1,7 @@
 *clefC3
 *met(C)
-s r _3
-M r _2
+s r
+M r
 s A
 M B
 M c \
@@ -19,6 +19,6 @@ U d (
 U c \ )
 M d
 s e
-M r _3
+M r
 s d
 *custos e

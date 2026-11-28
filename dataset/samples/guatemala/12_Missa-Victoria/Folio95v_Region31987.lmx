@@ -2,15 +2,15 @@
 *k[b-]
 M cc #
 S dd
-M r _2
+M r
 M a
 M cc
 M a
 s b -
 s a
 S g
-S r _2
-M r _2
+S r
+M r
 M a
 M cc
 M a

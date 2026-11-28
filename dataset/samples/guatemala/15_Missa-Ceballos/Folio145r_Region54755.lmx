@@ -8,7 +8,7 @@ s g
 M g
 s g
 s a
-M r _4
+M r
 M : a
 m a
 M g
@@ -16,7 +16,7 @@ M e \
 M g
 s a
 s g
-M r _3
+M r
 M c
 s d
 s : f

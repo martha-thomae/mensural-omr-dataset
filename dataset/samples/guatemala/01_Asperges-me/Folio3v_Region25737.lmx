@@ -14,7 +14,7 @@ m b \
 M cc #
 M cc
 S dd
-s r _4
+s r
 [ s dd
 s ee
 S ff ]

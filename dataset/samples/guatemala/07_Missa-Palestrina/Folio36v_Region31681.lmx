@@ -4,17 +4,17 @@ s ~ c
 S ~ B
 *met(C)
 S A
-L r _3
-L r _3
-M r _2
+L r
+L r
+M r
 M G
 M G
 M F
 s G
 s A
 s G
-s r _3
-M r _4
+s r
+M r
 M d
 M : e
 m e

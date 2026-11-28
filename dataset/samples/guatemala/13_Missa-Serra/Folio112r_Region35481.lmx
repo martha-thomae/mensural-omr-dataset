@@ -1,8 +1,8 @@
 *clefC3
 *k[b-e-]
 s c
-S r _3
-M r _3
+S r
+M r
 m d
 m d
 M e -
@@ -10,14 +10,14 @@ M f
 M g
 M g
 s c
-s r _4
+s r
 s f
 M e -
 M e -
 s d
 s c
 s B -
-M r _4
+M r
 s e -
 M e -
 s e -
@@ -26,7 +26,7 @@ M f
 M f
 s f
 s f
-S r _3
+S r
 M g
 M g
 m f

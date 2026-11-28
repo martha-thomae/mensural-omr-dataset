@@ -1,7 +1,7 @@
 *clefF4
 s C
-S r _2
-M r _2
+S r
+M r
 M BB -
 M BB nX
 M BB
@@ -9,7 +9,7 @@ M C
 s C #
 M C
 s D
-M r _3
+M r
 M D
 M D
 M D

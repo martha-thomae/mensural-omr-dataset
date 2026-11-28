@@ -1,8 +1,8 @@
 *clefF4
 *k[b-]
-L r _3
-L r _3
-M r _2
+L r
+L r
+M r
 M C
 M F
 M F
@@ -14,5 +14,5 @@ M E
 M F
 M D \
 s C
-S r _3
+S r
 *custos F

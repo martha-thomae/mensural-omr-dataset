@@ -1,8 +1,8 @@
 *clefG2
 M dd
 s ee
-s r _3
-M r _4
+s r
+M r
 M cc
 M a
 M b \
@@ -10,7 +10,7 @@ M cc
 M dd
 s ee
 s a
-M r _4
+M r
 M ff
 M ee
 M cc

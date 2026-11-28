@@ -9,8 +9,8 @@ S g
 [ s a
 s b X# ]
 S cc
-S r _3
-s r _3
+S r
+s r
 [ s g
 s b -
 S cc

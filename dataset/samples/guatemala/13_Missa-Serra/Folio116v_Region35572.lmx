@@ -3,28 +3,28 @@
 M dd
 M b -
 s cc
-M r _4
+M r
 M cc
 M dd
 M b -
 M cc
 M a
 s b -
-M r _4
+M r
 s dd
 m cc
 m b -
 M : a
 m b -
 s cc
-s r _3
+s r
 M : b -
 m cc
 M dd
 M : a
 m b -
 M cc
-s r _3
+s r
 M g \
 s b -
 *custos cc

@@ -1,6 +1,6 @@
 *clefC1
 *k[b-]
-M r _4
+M r
 M a
 m b -
 m a
@@ -11,7 +11,7 @@ m cc
 m b -
 M cc
 M dd
-M r _4
+M r
 s dd
 m cc
 m b -
@@ -22,6 +22,6 @@ M cc
 M : b -
 m cc
 s dd
-M r _4
+M r
 M dd
 *custos cc

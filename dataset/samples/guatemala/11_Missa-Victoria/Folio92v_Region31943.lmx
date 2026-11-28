@@ -6,8 +6,8 @@ m b
 s cc
 M b
 s a
-s r _4
-M r _4
+s r
+M r
 s dd
 M cc
 M b
@@ -15,7 +15,7 @@ m a
 m g \
 s a
 s b
-M r _4
+M r
 M dd
 M dd
 M dd
@@ -25,5 +25,5 @@ m a
 m g \
 s a
 s b
-s r _3
+s r
 *custos g

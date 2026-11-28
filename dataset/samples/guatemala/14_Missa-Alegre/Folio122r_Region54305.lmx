@@ -1,7 +1,7 @@
 *clefF4
 *met(C)
-L r _3
-M r _3
+L r
+M r
 s E
 M D \
 M C
@@ -13,11 +13,11 @@ M GG
 M : C
 m BB
 s AA
-s r _2
-M r _3
+s r
+M r
 s G
 M E
-M r _3
+M r
 s F
 M D \
 *custos G

@@ -1,7 +1,7 @@
 *clefC4
 *k[b-]
-s r _3
-M r _2
+s r
+M r
 M F
 M c
 M c
@@ -15,7 +15,7 @@ M G
 M F
 s G
 S F
-M r _3
+M r
 M c
 s c
 M A \

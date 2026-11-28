@@ -2,7 +2,7 @@
 M g
 s a
 s b
-M r _4
+M r
 M a
 M a
 M g
@@ -18,6 +18,6 @@ M b
 s a
 M g
 S a
-M r _4
+M r
 M a
 *custos a

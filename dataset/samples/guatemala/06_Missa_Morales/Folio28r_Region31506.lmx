@@ -2,9 +2,9 @@
 s E
 s F
 s E
-S r _2
-s r _2
-M r _3
+S r
+s r
+M r
 M A
 M A
 M A
@@ -19,8 +19,8 @@ m F
 m E
 s F
 S C
-S r _2
-M r _3
+S r
+M r
 M A \
 M A \
 *custos A

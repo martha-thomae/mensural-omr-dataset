@@ -6,13 +6,13 @@ M f
 M g \
 M a
 s b -
-S r _3
+S r
 s f
 M b -
 M g \
 s a
 s b -
-M r _4
+M r
 M : cc
 m cc
 m b -
@@ -24,7 +24,7 @@ M dd
 M : cc
 m cc
 s cc
-S r _3
+S r
 M b X#
 M dd
 *custos g

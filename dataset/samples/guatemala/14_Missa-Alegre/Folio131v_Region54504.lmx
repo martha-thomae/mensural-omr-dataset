@@ -10,7 +10,7 @@ M c
 M A \
 s B
 s B
-M r _3
+M r
 s A
 M A \
 M : B -

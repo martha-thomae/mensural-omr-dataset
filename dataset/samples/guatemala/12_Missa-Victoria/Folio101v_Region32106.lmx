@@ -6,8 +6,8 @@ M cc
 M a
 s b -
 s a
-s r _2
-M r _2
+s r
+M r
 M a
 s a
 M d

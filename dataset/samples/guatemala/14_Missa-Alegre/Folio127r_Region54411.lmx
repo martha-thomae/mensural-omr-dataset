@@ -2,8 +2,8 @@
 s BB
 s C
 s GG
-S r _2
-M r _3
+S r
+M r
 s G
 M F
 M F
@@ -14,8 +14,8 @@ M F
 s : G
 M G
 s C
-S r _3
-M r _4
+S r
+M r
 M G
 M G
 M G

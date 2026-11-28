@@ -10,14 +10,14 @@ M f
 M b -
 s g
 s a
-M r _3
+M r
 M : d
 m e \
 M f
 S g
 S g
 =
-L r _3
+L r
 s g
 [ s a
 s b - ]

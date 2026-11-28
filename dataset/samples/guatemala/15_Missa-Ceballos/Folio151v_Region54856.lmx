@@ -2,7 +2,7 @@
 M b
 M a
 s cc
-M r _4
+M r
 s ff
 M dd
 M ff
@@ -10,7 +10,7 @@ s ee
 s dd
 M cc
 s dd
-M r _3
+M r
 s cc
 M b \
 M cc

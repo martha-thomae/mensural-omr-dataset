@@ -6,8 +6,8 @@ M E -
 M D \
 s C
 s G
-S r _3
-M r _4
+S r
+M r
 M G
 M E -
 M A -
@@ -24,7 +24,7 @@ s GG
 s : G
 M C
 s BB X#
-M r _2
+M r
 s C
 M C
 M E -

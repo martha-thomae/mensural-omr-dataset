@@ -1,12 +1,12 @@
 *clefF4
 *k[b-e-]
-M r _2
+M r
 s C
 M BB -
 M : AA
 m BB -
 s C
-M r _2
+M r
 m BB -
 m BB -
 M BB -
@@ -15,7 +15,7 @@ m AA
 M : GG
 m AA
 s BB -
-s r _2
+s r
 M C
 M C
 s E -

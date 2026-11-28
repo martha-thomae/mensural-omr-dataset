@@ -5,8 +5,8 @@ s a
 M d
 M e
 s e
-S r _3
-M r _2
+S r
+M r
 s d
 M B
 M c
@@ -14,7 +14,7 @@ M d
 M e
 M e
 s d
-M r _3
+M r
 s a
 M g
 M a

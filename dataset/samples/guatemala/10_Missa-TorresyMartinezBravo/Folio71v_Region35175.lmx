@@ -1,8 +1,8 @@
 *clefC1
 *met(C|)
-L r _3
-L r _3
-M r _3
+L r
+L r
+M r
 M cc
 M cc
 s dd

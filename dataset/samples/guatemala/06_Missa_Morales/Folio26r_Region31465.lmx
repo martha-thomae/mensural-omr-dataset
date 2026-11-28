@@ -5,8 +5,8 @@ m E
 m F
 m G
 s A
-s r _2
-M r _2
+s r
+M r
 M F
 M C
 m D
@@ -19,7 +19,7 @@ M E
 s F
 S E
 S D
-M r _2
+M r
 M A \
 M B
 M c

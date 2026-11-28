@@ -2,9 +2,9 @@
 s C
 s D
 S GG
-S r _2
-s r _2
-M r _2
+S r
+s r
+M r
 M C
 M F
 M G
@@ -19,7 +19,7 @@ M AA
 s : C
 M GG
 s GG
-s r _2
+s r
 s : C
 M C
 s AA

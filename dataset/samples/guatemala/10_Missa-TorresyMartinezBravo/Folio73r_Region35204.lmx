@@ -1,13 +1,13 @@
 *clefC3
-s r _2
-M r _2
+s r
+M r
 M c \
 M d
 m B
 m B
 M c
 M A
-m r _4
+m r
 m a
 M f
 s g

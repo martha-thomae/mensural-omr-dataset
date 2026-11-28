@@ -5,8 +5,8 @@ s d
 [ s e
 s f ]
 S g
-s r _4
-M r _4
+s r
+M r
 M g
 M c
 M e
@@ -14,7 +14,7 @@ M : d
 m d
 M g
 M c
-M r _2
+M r
 M d
 s c
 M A

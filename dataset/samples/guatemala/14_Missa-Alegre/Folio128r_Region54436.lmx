@@ -6,16 +6,16 @@ M f
 s : e
 M e
 s d
-S r _3
-s r _3
+S r
+s r
 M : f
 m f
 M : e
 m e
 s d
 s e
-s r _3
-M r _3
+s r
+M r
 M e
 M d
 M f

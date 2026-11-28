@@ -6,7 +6,7 @@ M f
 M c \
 s d
 s A
-M r _3
+M r
 s d
 M c \
 M d
@@ -18,7 +18,7 @@ M A
 s : d
 M d
 s d
-M r _3
+M r
 M d
 M d
 M d

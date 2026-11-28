@@ -4,7 +4,7 @@ m A \
 s A
 M G #
 s A
-M r _3
+M r
 M A
 M G #
 M : c
@@ -14,8 +14,8 @@ M G #
 M c
 s B
 S A
-s r _2
-M r _2
+s r
+M r
 M G
 M F
 M : B -

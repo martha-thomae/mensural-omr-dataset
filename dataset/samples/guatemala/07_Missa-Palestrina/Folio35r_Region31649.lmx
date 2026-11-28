@@ -3,7 +3,7 @@ M F \
 M G
 M A
 s E
-M r _3
+M r
 s A
 M G
 M c
@@ -11,7 +11,7 @@ M A
 s B
 s A
 s D
-S r _3
+S r
 s D
 [ s A
 s G ]
@@ -19,6 +19,6 @@ s A
 s F
 [ s E
 s D ]
-M r _4
+M r
 s A
 *custos G

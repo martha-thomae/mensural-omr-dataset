@@ -7,7 +7,7 @@ s a
 M f
 M d
 s e
-M r _3
+M r
 M a
 M g # \
 M : cc
@@ -19,8 +19,8 @@ m b
 s a
 M g \
 S a
-S r _3
-M r _2
+S r
+M r
 M g
 M f #
 *custos b -

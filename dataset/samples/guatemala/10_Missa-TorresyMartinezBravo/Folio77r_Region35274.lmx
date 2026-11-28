@@ -2,7 +2,7 @@
 s g
 M f #
 s g
-s r _3
+s r
 M g
 M g
 M g
@@ -14,7 +14,7 @@ M e
 M f
 s d
 s G
-m r _3
+m r
 m f
 M f
 M : f

@@ -4,8 +4,8 @@ m g
 m f
 s e
 s d
-s r _2
-M r _3
+s r
+M r
 M b
 M cc
 m a
@@ -19,7 +19,7 @@ m dd
 s ee
 s dd
 M cc
-m r _4
+m r
 m cc
 M b
 M g \

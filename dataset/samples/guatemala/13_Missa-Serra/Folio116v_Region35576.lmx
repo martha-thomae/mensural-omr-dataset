@@ -1,7 +1,7 @@
 *clefC4
 *k[b-e-]
 s B -
-M r _2
+M r
 s F
 M E -
 M D
@@ -21,11 +21,11 @@ M B -
 m A
 m G
 s F
-s r _2
-M r _3
+s r
+M r
 M B -
 M A \
 M A \
-M r _4
+M r
 M c
 *custos B

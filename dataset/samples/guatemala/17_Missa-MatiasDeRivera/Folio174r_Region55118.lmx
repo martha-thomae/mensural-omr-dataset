@@ -1,8 +1,8 @@
 *clefC2
 s g
 s e
-L r _3
-M r _3
+L r
+M r
 M : e \
 m e \
 m a
@@ -17,7 +17,7 @@ M a
 s a
 M a
 s a
-M r _4
+M r
 M a
 m f
 m f

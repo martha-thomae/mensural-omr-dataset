@@ -1,5 +1,5 @@
 *clefC4
-M r _3
+M r
 s A
 M B
 M c
@@ -9,9 +9,9 @@ M c
 M d
 M e
 s A
-S r _3
-s r _3
-M r _1
+S r
+s r
+M r
 s D
 M E
 *custos F

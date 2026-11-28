@@ -14,15 +14,15 @@ M f
 M f
 s cc
 s f
-S r _3
-s r _3
+S r
+s r
 s cc
 s a
 M b -
 M f
 s g
 s f
-s r _2
+s r
 s f
 s d
 M f

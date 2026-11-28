@@ -1,7 +1,7 @@
 *clefC3
 *k[b-]
 S c
-M r _3
+M r
 M c \
 M d
 M c \
@@ -17,7 +17,7 @@ s e -
 M d
 M B -
 s c
-M r _3
+M r
 s c
 M c \
 *custos A

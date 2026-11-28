@@ -11,8 +11,8 @@ s : D
 M C
 s D
 s A
-s r _2
-M r _3
+s r
+M r
 s A
 M D
 M A \

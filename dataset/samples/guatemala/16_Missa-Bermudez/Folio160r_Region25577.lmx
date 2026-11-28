@@ -1,5 +1,5 @@
 *clefC4
-s r _3
+s r
 S G
 s D
 s A
@@ -7,7 +7,7 @@ s B -
 s A
 s A
 s D
-s r _2
+s r
 S F
 s D
 s C

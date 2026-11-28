@@ -2,7 +2,7 @@
 U f
 M g
 S a
-M r _3
+M r
 M b
 m a
 m b \
@@ -17,8 +17,8 @@ U b
 U a
 M g
 s a
-S r _3
-M r _3
+S r
+M r
 M dd
 m ee
 m ff

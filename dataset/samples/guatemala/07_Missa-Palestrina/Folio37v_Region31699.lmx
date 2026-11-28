@@ -6,8 +6,8 @@ s A
 M B
 M B
 s A
-S r _3
-s r _3
+S r
+s r
 M : d
 m d
 M c
@@ -22,7 +22,7 @@ M A
 M G
 s F
 S G
-L r _3
-S r _3
-s r _3
+L r
+S r
+s r
 *custos A

@@ -4,8 +4,8 @@ M cc
 M g
 M a
 s g
-s r _4
-M r _4
+s r
+M r
 M a
 M g
 M e \
@@ -18,7 +18,7 @@ M f
 M g
 M a
 s d
-M r _2
+M r
 M d
 M : a
 m a

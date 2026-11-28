@@ -1,7 +1,7 @@
 *clefG2
 s a
 s a
-M r _2
+M r
 M a
 s a
 M a
@@ -9,7 +9,7 @@ M a
 S a
 s a
 ==
-s r _3
+s r
 s cc
 M cc
 M b \

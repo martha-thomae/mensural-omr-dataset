@@ -3,7 +3,7 @@ m a
 m b
 M cc
 s a
-M r _4
+M r
 s a
 M a
 M g
@@ -13,7 +13,7 @@ M f
 m e \
 m d \
 s e
-M r _3
+M r
 s a
 M a
 M b

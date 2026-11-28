@@ -9,7 +9,7 @@ s G
 s C
 s D
 s C
-M r _2
+M r
 M G
 M D
 M D
@@ -17,7 +17,7 @@ M G
 M F
 s E
 s D
-s r _2
+s r
 [ s G
 s A ]
 s : c

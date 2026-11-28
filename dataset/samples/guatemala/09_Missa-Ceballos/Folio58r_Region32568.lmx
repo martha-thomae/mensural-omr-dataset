@@ -3,8 +3,8 @@ M c
 M A \
 s d
 s c
-S r _3
-M r _2
+S r
+M r
 M E
 M F
 M D
@@ -14,5 +14,5 @@ M c
 M d
 s A
 s D
-s r _3
+s r
 *custos d

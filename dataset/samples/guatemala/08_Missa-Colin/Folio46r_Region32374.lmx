@@ -1,11 +1,11 @@
 *clefF4
 *k[b-]
 s C
-M r _3
+M r
 s F
 M F
 s F
-M r _3
+M r
 M C
 M D \
 M F
@@ -14,7 +14,7 @@ M F
 M BB -
 M D \
 s C
-M r _3
+M r
 M F
 s F
 M E

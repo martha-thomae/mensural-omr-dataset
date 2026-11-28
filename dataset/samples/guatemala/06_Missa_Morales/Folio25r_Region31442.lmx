@@ -8,7 +8,7 @@ M f
 m e
 m d
 s e
-s r _3
+s r
 [ s e
 s f ]
 M e
@@ -20,10 +20,10 @@ m a
 m g
 s f
 s e
-L r _3
-S r _3
-s r _3
-M r _2
+L r
+S r
+s r
+M r
 s d
 M c
 *custos f

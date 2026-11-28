@@ -5,14 +5,14 @@ s C
 S F
 s BB -
 S C
-s r _2
+s r
 s GG
 s GG
 s C
 s ~ FF
 S ~ C
 S GG
-s r _1
+s r
 S D
 s AA
 S D
@@ -20,5 +20,5 @@ s E
 S F
 s F
 S E
-s r _3
+s r
 *custos AA

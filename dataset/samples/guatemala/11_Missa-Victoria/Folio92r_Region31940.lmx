@@ -2,14 +2,14 @@
 s G
 M F #
 s G
-S r _3
-s r _3
-M r _2
+S r
+s r
+M r
 M C
 s G
 s A
 s G
-S r _3
+S r
 M : G
 m G
 M G
@@ -22,7 +22,7 @@ M : F
 m E
 s D
 s C
-M r _3
+M r
 M C
 M F
 M G

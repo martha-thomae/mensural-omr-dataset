@@ -3,7 +3,7 @@
 M C
 M F
 s E -
-M r _2
+M r
 s BB -
 M AA
 M GG
@@ -23,7 +23,7 @@ M E -
 m D
 m C
 s BB -
-s r _2
-M r _3
+s r
+M r
 M E -
 *custos D

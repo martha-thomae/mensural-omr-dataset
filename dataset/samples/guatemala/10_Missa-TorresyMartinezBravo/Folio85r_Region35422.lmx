@@ -1,20 +1,20 @@
 *clefC3
 *met(C)
-L r _3
-L r _3
+L r
+L r
 s c
 s c
 S d
 s c
 s f
 S f
-L r _3
-S r _3
+L r
+S r
 M f
 s f
 M f
-S r _4
-s r _4
+S r
+s r
 s f
 s f
 s f

@@ -2,8 +2,8 @@
 m cc
 m b \
 s cc
-s r _3
-M r _4
+s r
+M r
 M ee
 M ff
 M : dd
@@ -11,8 +11,8 @@ m cc
 M b \
 s a
 s a
-S r _3
-M r _3
+S r
+M r
 M dd
 M b \
 M cc

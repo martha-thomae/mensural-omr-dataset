@@ -4,7 +4,7 @@ M BB
 M : AA
 m BB
 s C
-M r _2
+M r
 m GG
 m AA
 m BB
@@ -12,13 +12,13 @@ m C
 s D
 M C #
 s D
-M r _4
+M r
 s G
 M F
 M : E
 m F
 s G
-M r _3
+M r
 m D \
 m E
 m F

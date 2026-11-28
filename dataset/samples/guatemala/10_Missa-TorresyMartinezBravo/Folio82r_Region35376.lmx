@@ -8,7 +8,7 @@ m BB
 M AA
 M GG
 s AA
-M r _3
+M r
 M A
 m D \
 m D \
@@ -20,7 +20,7 @@ s F
 M E
 s D
 s C
-s r _2
+s r
 M : C
 m C
 M C

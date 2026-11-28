@@ -2,9 +2,9 @@
 M e
 s g
 s g
-S r _3
-s r _3
-M r _3
+S r
+s r
+M r
 M g \
 M f
 M d
@@ -14,8 +14,8 @@ M g \
 M e
 M f #
 s g
-S r _3
-M r _3
+S r
+M r
 M g \
 M a
 M b
@@ -26,8 +26,8 @@ M b
 M cc
 M dd
 s g
-L r _3
-M r _3
+L r
+M r
 s g
 M a
 M b

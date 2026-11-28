@@ -1,7 +1,7 @@
 *clefC1
 *k[b-]
 *met(C)
-S r _3
+S r
 M : f \
 m g \
 m a
@@ -13,8 +13,8 @@ M a
 s cc
 s a
 s g
-s r _3
-M r _3
+s r
+M r
 m f \
 m g \
 *custos a

@@ -2,7 +2,7 @@
 M a
 M f
 S e
-S r _3
+S r
 *met(C.)
 M e \
 M a
@@ -11,8 +11,8 @@ s ~ e
 s ~ a
 s ~ g
 s a
-M r _4
-M r _4
+M r
+M r
 M g
 M ~ e \
 s ~ a

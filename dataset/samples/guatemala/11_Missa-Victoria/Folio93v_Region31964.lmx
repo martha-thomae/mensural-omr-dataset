@@ -1,6 +1,6 @@
 *clefC4
 *met(C|3/2)
-L r _3
+L r
 s G
 s E
 s F
@@ -10,7 +10,7 @@ s E
 s C
 s D
 S d
-s r _4
+s r
 s G
 s A
 s A

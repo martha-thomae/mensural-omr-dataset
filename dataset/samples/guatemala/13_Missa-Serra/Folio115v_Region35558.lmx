@@ -4,7 +4,7 @@ M B -
 M B -
 M A \
 M A \
-M r _3
+M r
 M c
 M c
 M c
@@ -12,13 +12,13 @@ M c
 M c
 M B -
 M B -
-s r _3
+s r
 M d
 M d
 M d
 M d
 s c
-M r _4
+M r
 s e -
 m d
 m c

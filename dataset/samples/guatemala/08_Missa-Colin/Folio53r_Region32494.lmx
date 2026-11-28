@@ -1,22 +1,22 @@
 *clefF4
 *k[b-]
 *met(C)
-L r _3
-s r _3
+L r
+s r
 s C
 s : F
 M E
 s D
 s C
-M r _1
+M r
 M FF
 M BB -
 M AA
 M BB -
 M C
 s FF
-s r _2
-M r _2
+s r
+M r
 M C
 M F
 M E

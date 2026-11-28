@@ -4,7 +4,7 @@ m cc
 m b \
 s cc
 s dd
-M r _4
+M r
 s dd
 s cc
 M cc

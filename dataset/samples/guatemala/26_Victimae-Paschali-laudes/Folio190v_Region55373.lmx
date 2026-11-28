@@ -1,6 +1,6 @@
 *clefC4
 *met(C)
-s r _3
+s r
 s A
 s A
 M : G
@@ -14,6 +14,6 @@ s e
 s : d
 M c
 s B
-M r _3
+M r
 s A
 *custos A

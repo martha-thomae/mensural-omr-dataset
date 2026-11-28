@@ -2,8 +2,8 @@
 *k[b-]
 M c
 M C
-s r _2
-M r _3
+s r
+M r
 M G
 s : A
 M : c
@@ -12,7 +12,7 @@ M B X#
 M c
 M C
 S G
-S r _3
+S r
 s C
 s D
 s F

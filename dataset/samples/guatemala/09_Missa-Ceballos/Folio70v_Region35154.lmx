@@ -12,20 +12,20 @@ m b \
 M a
 M b
 s a
-M r _3
+M r
 s dd
 s ff
 m ee
 m dd
 s cc
-M r _3
+M r
 M cc
 M dd
 M cc
 M a
 M b
 s a
-M r _3
+M r
 s ee
 M ff
 *custos ee

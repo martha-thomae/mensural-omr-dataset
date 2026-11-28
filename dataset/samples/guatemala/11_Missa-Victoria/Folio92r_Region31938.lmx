@@ -9,8 +9,8 @@ M E
 M C
 s D
 s GG
-S r _3
-s r _3
+S r
+s r
 s : D
 M AA
 M D \
@@ -24,7 +24,7 @@ M F
 M D
 s F
 s C
-M r _3
+M r
 M C
 M G
 s G

@@ -4,7 +4,7 @@ S g
 S g
 S a
 s b
-M r _3
+M r
 M cc
 M cc
 M dd
@@ -13,7 +13,7 @@ M b \
 M dd
 M ee
 s dd
-M r _4
+M r
 M dd
 M dd
 *custos gg

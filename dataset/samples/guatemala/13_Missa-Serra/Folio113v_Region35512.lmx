@@ -11,7 +11,7 @@ M f
 M : b -
 m b -
 M f
-M r _4
+M r
 M : ee -
 m ee -
 m dd
@@ -20,7 +20,7 @@ s : cc
 M b -
 s a
 s d
-s r _2
+s r
 M g \
 m a
 m b -

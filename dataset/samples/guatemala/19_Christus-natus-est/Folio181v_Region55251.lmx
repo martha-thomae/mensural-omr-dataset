@@ -10,14 +10,14 @@ M g
 M gg
 s ff
 s ff
-M r _4
+M r
 M : gg
 m gg
 M ff
 M ee
 M a
-s r _3
-M r _4
+s r
+M r
 s dd
 M dd
 M dd

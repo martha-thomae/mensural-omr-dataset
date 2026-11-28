@@ -10,7 +10,7 @@ m A
 M B -
 M B -
 S c
-S r _3
+S r
 M : g
 m g
 M g
@@ -26,7 +26,7 @@ M a
 M f
 M g
 S a
-M r _4
+M r
 M g
 M f #
 M f #y

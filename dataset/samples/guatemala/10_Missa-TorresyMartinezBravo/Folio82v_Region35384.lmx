@@ -1,5 +1,5 @@
 *clefC4
-M r _4
+M r
 M c
 M c
 M c
@@ -7,7 +7,7 @@ M B
 M c
 M A
 M G
-S r _3
+S r
 M e
 M f
 m d

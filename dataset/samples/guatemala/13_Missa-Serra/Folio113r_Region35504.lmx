@@ -1,9 +1,9 @@
 *clefF4
 *k[b-e-]
 *met(C)
-S r _3
-s r _3
-M r _4
+S r
+s r
+M r
 M F
 M D
 M G
@@ -17,7 +17,7 @@ M D
 M D
 s G
 s F
-M r _3
+M r
 s E -
 M C
 M D \

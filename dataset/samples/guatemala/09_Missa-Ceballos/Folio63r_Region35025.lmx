@@ -2,8 +2,8 @@
 s c
 s d
 s e
-s r _3
-M r _4
+s r
+M r
 s cc
 M cc
 M a
@@ -11,7 +11,7 @@ M b
 M cc
 M g
 S : a
-s r _4
+s r
 s a
 s b
 *custos a

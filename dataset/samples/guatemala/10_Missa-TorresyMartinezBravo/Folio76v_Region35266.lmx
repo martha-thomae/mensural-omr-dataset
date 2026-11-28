@@ -6,14 +6,14 @@ m A \
 M : B
 m B
 s c
-s r _3
+s r
 S c
 s B
 s c
 M : A
 m A
 s G
-M r _3
+M r
 M c
 M c
 M d
@@ -24,5 +24,5 @@ M B
 s c
 M A \
 s A
-S r _3
+S r
 *custos B -

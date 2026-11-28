@@ -1,5 +1,5 @@
 *clefC3
-M r _2
+M r
 M B -
 M B -y
 m A
@@ -11,12 +11,12 @@ s a
 M g
 M e
 M d
-M r _4
+M r
 s g
 M f
 M d
 M c \
-M r _4
+M r
 s f
 s e
 m d

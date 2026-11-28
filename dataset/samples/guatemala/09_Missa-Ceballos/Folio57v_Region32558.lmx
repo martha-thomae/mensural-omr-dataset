@@ -3,15 +3,15 @@ s dd
 m cc
 m b \
 s cc
-L r _3
-M r _3
+L r
+M r
 M ee
 M ff
 M ee
 M cc
 M dd
 S ee
-M r _3
+M r
 M cc
 M dd
 M cc

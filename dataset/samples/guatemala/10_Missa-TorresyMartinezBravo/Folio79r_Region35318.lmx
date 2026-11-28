@@ -1,7 +1,7 @@
 *clefF4
 M B
 M c
-M r _4
+M r
 M F
 M F
 M F
@@ -14,8 +14,8 @@ M F
 M : E
 m E
 s F
-s r _4
-M r _4
+s r
+M r
 M B -
 M : A
 m A

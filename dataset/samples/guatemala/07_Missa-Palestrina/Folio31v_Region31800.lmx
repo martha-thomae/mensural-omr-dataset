@@ -1,6 +1,6 @@
 *clefC1
 *met(C)
-L r _3
+L r
 S e
 s g
 s f
@@ -17,7 +17,7 @@ s a
 M g \
 s cc
 s b
-S r _3
+S r
 S e
 s g
 *custos f

@@ -6,9 +6,9 @@ s D
 M AA
 M C #
 s D
-S r _3
-s r _3
-M r _4
+S r
+s r
+M r
 s A
 M G #
 m A
@@ -16,8 +16,8 @@ m B nX
 s G
 M F
 s E
-s r _3
-M r _4
+s r
+M r
 s A
 M G #
 *custos A

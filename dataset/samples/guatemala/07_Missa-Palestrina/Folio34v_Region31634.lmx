@@ -3,8 +3,8 @@ M f
 s e
 M d
 S : e
-S r _3
-M r _3
+S r
+M r
 s a
 M g \
 s cc
@@ -14,7 +14,7 @@ m a
 s a
 M g # \
 s a
-M r _3
+M r
 s a
 M g \
 M a

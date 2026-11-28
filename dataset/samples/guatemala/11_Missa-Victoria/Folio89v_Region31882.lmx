@@ -4,7 +4,7 @@ U a (
 U g \ )
 s a
 S b
-S r _2
+S r
 M : g
 m g
 M f
@@ -17,8 +17,8 @@ M : g
 m f
 M e
 s d
-S r _3
-M r _4
+S r
+M r
 M dd
 M cc
 M a
@@ -26,6 +26,6 @@ M b
 s cc
 M b
 s cc
-M r _3
+M r
 M g \
 *custos a

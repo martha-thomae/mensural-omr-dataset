@@ -14,7 +14,7 @@ s dd
 m cc
 m b \
 s cc
-M r _2
+M r
 s a
 M a
 M b \

@@ -1,13 +1,13 @@
 *clefC1
-s r _3
-M r _4
+s r
+M r
 M cc
 M cc
 M b
 s cc
 s b
-S r _3
-M r _4
+S r
+M r
 M dd
 M : ee
 m ee
@@ -24,8 +24,8 @@ m b
 m cc
 M dd
 M ee
-s r _4
-M r _4
+s r
+M r
 M ff
 M ff
 M ff

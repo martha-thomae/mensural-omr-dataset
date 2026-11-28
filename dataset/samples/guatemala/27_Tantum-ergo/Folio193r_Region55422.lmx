@@ -6,7 +6,7 @@ s A
 s B -
 s c
 s F
-M r _3
+M r
 s c
 M B -
 M : c
@@ -20,7 +20,7 @@ M : B -
 m A
 s G
 s F
-M r _3
+M r
 s F
 M F
 M : E

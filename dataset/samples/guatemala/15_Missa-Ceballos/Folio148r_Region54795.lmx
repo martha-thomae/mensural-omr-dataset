@@ -1,7 +1,7 @@
 *clefC4
 *met(C3)
-L r _3
-S r _3
+L r
+S r
 S C
 s D
 s ~ E
@@ -9,7 +9,7 @@ s ~ C
 S ~ F
 S ~ G
 S A
-S r _2
+S r
 S D
 s E
 *custos F

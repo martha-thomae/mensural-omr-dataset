@@ -1,10 +1,10 @@
 *clefC4
 *k[b-e-]
-s r _3
-M r _3
+s r
+M r
 s c
 M B -
-M r _3
+M r
 s A
 M G
 M A
@@ -12,21 +12,21 @@ M D
 s : G
 M G
 s F #
-s r _3
-M r _3
+s r
+M r
 M c
 M c
 M B -
 M B -
 M A \
-s r _3
-M r _3
+s r
+M r
 M : c
 m c
 M B -
 M B -
 M A \
-M r _4
+M r
 M d
 M B -
 M d

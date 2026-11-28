@@ -1,9 +1,9 @@
 *clefC3
 *k[b-]
 S A
-S r _3
-s r _3
-M r _3
+S r
+s r
+M r
 M c \
 M c \
 M c \
@@ -14,7 +14,7 @@ M c \
 M d
 M d
 s c
-L r _3
+L r
 s c
 M d
 M c \

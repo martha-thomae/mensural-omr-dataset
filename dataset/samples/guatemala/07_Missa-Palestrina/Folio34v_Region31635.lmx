@@ -2,7 +2,7 @@
 M b
 s cc
 s b
-M r _3
+M r
 M a
 s a
 M g
@@ -10,8 +10,8 @@ M e
 M f
 M f
 S e
-s r _3
-M r _3
+s r
+M r
 s a
 M a
 M : g \

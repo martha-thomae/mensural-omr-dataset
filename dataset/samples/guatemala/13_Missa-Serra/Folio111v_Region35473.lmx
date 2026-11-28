@@ -3,20 +3,20 @@
 M : g \
 m a
 s b -
-M r _3
+M r
 s a -
 M e -
 M f
 M e -
 s d
-s r _2
-M r _3
+s r
+M r
 s b -
 M a
 M : g \
 m a
 s b -
-S r _3
+S r
 M b -
 m b -
 m cc

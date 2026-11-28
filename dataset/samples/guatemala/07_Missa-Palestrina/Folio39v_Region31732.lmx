@@ -1,5 +1,5 @@
 *clefC1
-s r _2
+s r
 S : e
 s e
 s f
@@ -16,7 +16,7 @@ M : e
 m f
 s g
 s g
-M r _3
+M r
 M g
 M g
 M g

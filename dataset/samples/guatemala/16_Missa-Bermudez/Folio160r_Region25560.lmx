@@ -2,7 +2,7 @@
 S g
 S g
 S g
-s r _4
+s r
 S b -
 s a
 s : a
@@ -10,7 +10,7 @@ M g
 s a
 s a
 s f
-s r _4
+s r
 S a
 s a
 s cc

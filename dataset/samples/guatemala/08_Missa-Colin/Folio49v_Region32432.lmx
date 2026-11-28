@@ -9,8 +9,8 @@ U G (
 U F )
 s G
 s F
-S r _3
-M r _3
+S r
+M r
 s : F
 M E
 M F
@@ -19,7 +19,7 @@ M A \
 M B -
 s G
 s F
-M r _2
+M r
 M G
 m A \
 m B -

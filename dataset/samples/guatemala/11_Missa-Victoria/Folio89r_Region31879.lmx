@@ -6,8 +6,8 @@ m BB
 M AA
 M AA
 s GG
-S r _3
-s r _3
+S r
+s r
 s : G
 M G
 M : F
@@ -22,5 +22,5 @@ m G
 M F
 M E
 s D
-s r _3
+s r
 *custos GG

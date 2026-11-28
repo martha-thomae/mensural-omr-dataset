@@ -3,19 +3,19 @@ s D
 s E
 S F
 S E
-L r _3
-L r _3
-S r _3
+L r
+L r
+S r
 S A
 S G
 s A
 S B
 s G
 S E
-L r _3
-L r _3
-L r _4
-S r _4
+L r
+L r
+L r
+S r
 S : A
 s G #
 S A

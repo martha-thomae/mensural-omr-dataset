@@ -1,7 +1,7 @@
 *clefC4
 M A \
 s D
-s r _2
+s r
 s G
 M C
 M : F
@@ -10,7 +10,7 @@ U D
 M C
 s D
 s G
-M r _2
+M r
 M C
 s F
 M C
@@ -19,7 +19,7 @@ M : F
 m E
 s D
 s C
-s r _2
-M r _2
+s r
+M r
 M C
 *custos F

@@ -6,7 +6,7 @@ M B
 s : A
 M G #
 s A
-M r _4
+M r
 M f
 M e
 M d
@@ -19,7 +19,7 @@ m A
 m G #
 s A
 s D
-M r _3
+M r
 M B -
 M A
 M G

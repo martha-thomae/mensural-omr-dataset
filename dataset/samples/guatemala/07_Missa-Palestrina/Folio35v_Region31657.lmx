@@ -1,5 +1,5 @@
 *clefC1
-s r _2
+s r
 s g
 M g \
 M g \
@@ -8,8 +8,8 @@ M g \
 M a
 s f
 s e
-S r _2
-M r _3
+S r
+M r
 M a
 s dd
 M cc

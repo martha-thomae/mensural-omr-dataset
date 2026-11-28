@@ -1,21 +1,21 @@
 *clefF4
 *k[b-]
 *met(C)
-S r _3
-s r _3
+S r
+s r
 s F
 M BB -
 M D
 s C
-M r _1
+M r
 M FF
 M BB -
 M AA
 M BB -
 M C
 s FF
-s r _3
-M r _2
+s r
+M r
 M C
 M F
 *custos E

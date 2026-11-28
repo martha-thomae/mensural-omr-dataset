@@ -5,8 +5,8 @@ s : d
 m c #
 m B
 s c #
-S r _3
-M r _3
+S r
+M r
 M c
 m c
 m A \

@@ -7,8 +7,8 @@ M a
 M g \
 s a
 s b
-L r _3
-s r _3
+L r
+s r
 s : a
 M a
 M g
@@ -17,8 +17,8 @@ M e
 M e
 *met(C|32)
 S d
-L r _3
-L r _3
+L r
+L r
 S g
 s a
 *custos b

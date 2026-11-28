@@ -7,7 +7,7 @@ s B -
 [ s c
 s d ]
 S c
-M r _4
+M r
 M : c
 m B
 M A \
@@ -16,5 +16,5 @@ M F
 s G
 s A
 S G
-s r _2
+s r
 *custos G

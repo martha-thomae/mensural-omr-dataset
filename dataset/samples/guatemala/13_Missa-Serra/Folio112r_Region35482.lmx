@@ -2,7 +2,7 @@
 *k[b-e-]
 M d
 s c
-s r _3
+s r
 M f
 m f
 m f
@@ -22,15 +22,15 @@ m b -
 m a
 M g
 s f
-s r _3
-M r _4
+s r
+M r
 M : g
 m g
 M d
 M : e -
 m f
 s g
-M r _4
+M r
 s f
 M c \
 M : d

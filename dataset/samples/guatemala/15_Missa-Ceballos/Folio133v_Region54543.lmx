@@ -1,6 +1,6 @@
 *clefC3
 s g
-M r _4
+M r
 s d
 M c
 M B
@@ -14,7 +14,7 @@ m B
 M c
 M d
 s A
-M r _3
+M r
 M a
 M g
 M e

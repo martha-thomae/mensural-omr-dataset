@@ -1,7 +1,7 @@
 *clefC2
 s e
 s a
-M r _4
+M r
 M : a
 m a
 M g
@@ -13,7 +13,7 @@ M : f
 m e \
 M d
 M c
-M r _2
+M r
 M e \
 M a
 M a

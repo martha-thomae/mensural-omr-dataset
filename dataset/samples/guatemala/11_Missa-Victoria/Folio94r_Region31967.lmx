@@ -1,6 +1,6 @@
 *clefC3
 S e
-s r _3
+s r
 s c
 s d
 s d
@@ -10,8 +10,8 @@ s e
 s f
 s d
 S g
-s r _4
-S r _3
+s r
+S r
 s c
 s A
 s B

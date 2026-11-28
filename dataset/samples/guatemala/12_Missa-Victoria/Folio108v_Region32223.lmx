@@ -21,8 +21,8 @@ s : c
 M B -
 s A
 s G
-s r _2
-M r _4
+s r
+M r
 s g
 M g
 *custos f

@@ -1,6 +1,6 @@
 *clefF4
-L r _3
-S r _3
+L r
+S r
 s D
 s : G
 s F
@@ -13,11 +13,11 @@ s D
 M AA
 s BB
 S AA
-L r _3
-L r _4
-L r _3
-L r _2
-S r _3
+L r
+L r
+L r
+L r
+S r
 M : F
 m F
 M F

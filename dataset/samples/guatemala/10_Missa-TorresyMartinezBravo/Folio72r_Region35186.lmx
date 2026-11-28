@@ -1,7 +1,7 @@
 *clefC3
 *met(C|)
-S r _3
-M r _4
+S r
+M r
 s g
 M g
 M : a
@@ -9,8 +9,8 @@ m g
 M f
 M e
 s d
-S r _3
-M r _4
+S r
+M r
 s a
 M g
 s f #

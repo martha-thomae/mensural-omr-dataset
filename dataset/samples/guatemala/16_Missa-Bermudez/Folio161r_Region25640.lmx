@@ -8,8 +8,8 @@ m G \
 M F
 s E
 s D
-s r _2
-M r _1
+s r
+M r
 s D
 M D
 s : A
@@ -17,7 +17,7 @@ M G
 M A
 M F
 s E
-M r _2
+M r
 M A \
 M d
 M d

@@ -6,8 +6,8 @@ s c
 m B
 m A \
 s B
-L r _3
-M r _3
+L r
+M r
 M c
 S f
 M e
@@ -18,6 +18,6 @@ M G
 M F
 s E
 s F
-M r _3
+M r
 M B
 *custos e

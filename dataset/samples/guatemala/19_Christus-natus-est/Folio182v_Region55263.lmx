@@ -1,9 +1,9 @@
 *clefG2
 *k[b-]
 *met(C)
-S r _2
-s r _2
-M r _3
+S r
+s r
+M r
 s dd
 s ee
 M ff #
@@ -13,13 +13,13 @@ s : gg
 M ff
 s ee
 s dd
-s r _3
-M r _3
+s r
+M r
 M cc
 s gg
 s gg
-s r _4
-M r _3
+s r
+M r
 M g
 M b - \
 M cc

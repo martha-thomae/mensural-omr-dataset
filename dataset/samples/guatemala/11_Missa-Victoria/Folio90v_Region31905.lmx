@@ -1,12 +1,12 @@
 *clefC1
-s r _2
+s r
 s : e
 M e
 s f #
 S g
-S r _4
-s r _4
-M r _3
+S r
+s r
+M r
 M g
 M e
 M f #

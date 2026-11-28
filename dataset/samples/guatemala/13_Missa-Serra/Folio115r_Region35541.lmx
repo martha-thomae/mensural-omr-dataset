@@ -1,12 +1,12 @@
 *clefC3
 *k[b-e-]
 *met(C)
-S r _2
+S r
 s B -
 s G
 M B -
 M F
-M r _2
+M r
 M : A
 m A
 m G
@@ -21,7 +21,7 @@ M g
 M f
 M e -
 M e -
-M r _4
+M r
 s f
 M e -
 *custos d

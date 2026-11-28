@@ -12,12 +12,12 @@ s : f
 M e
 s d
 s e
-M r _4
+M r
 M g #
 s g #y
 s a
 S e
-M r _3
+M r
 M e
 M e
 M f

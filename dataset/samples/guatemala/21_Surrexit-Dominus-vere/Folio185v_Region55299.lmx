@@ -1,6 +1,6 @@
 *clefC4
 *k[b-]
-M r _3
+M r
 M : A
 m E
 M G
@@ -9,7 +9,7 @@ M c
 M A \
 M A \
 s G
-M r _3
+M r
 M c
 s A
 M c

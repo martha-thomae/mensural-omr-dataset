@@ -3,11 +3,11 @@ M cc #
 M cc #y
 s dd
 S b
-M r _3
+M r
 M g \
 s a
 S g
-S r _3
+S r
 M a
 M b
 M cc

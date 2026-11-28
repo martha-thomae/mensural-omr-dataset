@@ -1,12 +1,12 @@
 *clefC1
 s cc
 s dd
-s r _3
-M r _4
+s r
+M r
 M cc
 s b
 s a
-M r _3
+M r
 M g \
 s cc
 M dd
@@ -19,5 +19,5 @@ M f
 S e
 *met(C|32)
 S f #
-s r _2
+s r
 *custos g

@@ -5,7 +5,7 @@ m c
 m B
 m A \
 s B
-M r _3
+M r
 M A
 M G #
 M A
@@ -14,5 +14,5 @@ S d
 S c
 S B
 S A
-s r _3
+s r
 *custos d

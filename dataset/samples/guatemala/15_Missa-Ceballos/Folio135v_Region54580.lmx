@@ -1,5 +1,5 @@
 *clefG2
-M r _3
+M r
 s cc
 M b
 M a
@@ -12,5 +12,5 @@ M dd
 M cc
 M b \
 S a
-s r _2
+s r
 *custos ff

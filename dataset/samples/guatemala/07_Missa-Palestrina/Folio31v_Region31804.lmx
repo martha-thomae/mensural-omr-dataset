@@ -1,9 +1,9 @@
 *clefC4
 *met(C)
-L r _3
-L r _4
-L r _3
-s r _3
+L r
+L r
+L r
+s r
 S E
 s G
 s F

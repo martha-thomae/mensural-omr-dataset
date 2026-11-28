@@ -1,7 +1,7 @@
 *clefF4
 *met(C)
-L r _3
-S r _3
+L r
+S r
 s C
 M D \
 s F
@@ -14,7 +14,7 @@ m E
 M F
 M G
 s C
-M r _3
+M r
 M C
 M F
 M G
