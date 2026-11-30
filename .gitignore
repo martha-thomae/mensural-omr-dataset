@@ -2,3 +2,4 @@
 .venv
 retrieve-samples-all.py
 split.py
+comparing.txt
