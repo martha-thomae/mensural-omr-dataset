@@ -13,9 +13,9 @@ import shutil
 
 
 input_file = Path("../dataset/samples.test.txt")
-output_file = Path("../ground-truth/groundtruth.fulltokens.test.lmx")
+output_file = Path("../ground-truth/test-set/groundtruth.fulltokens.test.lmx")
 
-dst_dir = "../ground-truth/samples-test-images"
+dst_dir = "../ground-truth/test-set/samples-test-images"
 os.makedirs(dst_dir, exist_ok=True)
 
 with input_file.open("r", encoding="utf-8") as infile, \
