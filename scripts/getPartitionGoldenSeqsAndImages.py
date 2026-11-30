@@ -30,7 +30,7 @@ with input_file.open("r", encoding="utf-8") as infile, \
 
 		outfile.write(result + "\n")
 
-		sample_imagepath = "../" + sample.strip() + ".jpg"
+		sample_imagepath = "../dataset/" + sample.strip() + ".jpg"
 		path = Path(sample.strip()+".jpg")
 		result = f"{path.parent.name}-{path.name}"
 		dst = os.path.join(dst_dir, f"out{n+1}_{result}")
