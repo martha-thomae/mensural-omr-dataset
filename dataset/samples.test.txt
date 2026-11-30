@@ -98,7 +98,7 @@ samples/guatemala/13_Missa-Serra/Folio116r_Region35567
 samples/guatemala/13_Missa-Serra/Folio115v_Region35552
 samples/guatemala/16_Missa-Bermudez/Folio155r_Region25910
 samples/guatemala/08_Missa-Colin/Folio49r_Region32418
-samples/seils/isnardi_apiendun/isnardi_apiedun_A_staff1
+samples/seils/isnardi_apiedun/isnardi_apiedun_A_staff1
 samples/seils/manara_chiama/manara_chiama_Q_staff7
 samples/guatemala/06_Missa_Morales/Folio19r_Region31341
 samples/guatemala/06_Missa_Morales/Folio21r_Region31373
@@ -140,7 +140,7 @@ samples/guatemala/16_Missa-Bermudez/Folio155v_Region25929
 samples/guatemala/10_Missa-TorresyMartinezBravo/Folio79r_Region35310
 samples/seils/vecchi_fummofelici/vecchi_fummofelici_A_staff5
 samples/guatemala/14_Missa-Alegre/Folio130r_Region54476
-samples/seils/isnardi_apiendun/isnardi_apiedun_Q_staff3
+samples/seils/isnardi_apiedun/isnardi_apiedun_Q_staff3
 samples/guatemala/12_Missa-Victoria/Folio103v_Region32145
 samples/guatemala/02_Asperges-me/Folio6r_Region31134
 samples/seils/fronti_comehor/fronti_comehor_T_staff7
@@ -322,7 +322,7 @@ samples/seils/manara_chiama/manara_chiama_T_staff8
 samples/guatemala/09_Missa-Ceballos/Folio63v_Region35040
 samples/guatemala/15_Missa-Ceballos/Folio147r_Region54786
 samples/guatemala/06_Missa_Morales/Folio24v_Region31435
-samples/seils/isnardi_apiendun/isnardi_apiedun_Q_staff6
+samples/seils/isnardi_apiedun/isnardi_apiedun_Q_staff6
 samples/guatemala/16_Missa-Bermudez/Folio154v_Region25893
 samples/guatemala/12_Missa-Victoria/Folio96r_Region32004
 samples/guatemala/04_Vidi-aquam/Folio12v_Region31248
@@ -362,7 +362,7 @@ samples/guatemala/10_Missa-TorresyMartinezBravo/Folio77v_Region35283
 samples/guatemala/03_Vidi-aquam/Folio10v_Region31215
 samples/seils/pigna_giustodis/pigna_giustodis_Q_staff5
 samples/guatemala/10_Missa-TorresyMartinezBravo/Folio80r_Region35330
-samples/seils/isnardi_apiendun/isnardi_apiedun_C_staff7
+samples/seils/isnardi_apiedun/isnardi_apiedun_C_staff7
 samples/guatemala/13_Missa-Serra/Folio117r_Region35583
 samples/guatemala/02_Asperges-me/Folio6v_Region31141
 samples/guatemala/15_Missa-Ceballos/Folio152r_Region54862

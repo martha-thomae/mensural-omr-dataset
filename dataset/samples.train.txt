@@ -362,7 +362,7 @@ samples/seils/gabrielli_oinprimavera/gabrielli_oinprimavera_B_staff4
 samples/seils/bardi_lauroohi/bardi_lauroohi_T_staff3
 samples/guatemala/06_Missa_Morales/Folio31r_Region31540
 samples/guatemala/21_Surrexit-Dominus-vere/Folio185r_Region55291
-samples/seils/isnardi_apiendun/isnardi_apiedun_C_staff3
+samples/seils/isnardi_apiedun/isnardi_apiedun_C_staff3
 samples/guatemala/14_Missa-Alegre/Folio127v_Region54424
 samples/guatemala/15_Missa-Ceballos/Folio141v_Region54686
 samples/seils/ingegneri_gianon/ingegneri_gianon_A_staff6
@@ -488,7 +488,7 @@ samples/guatemala/14_Missa-Alegre/Folio122v_Region54316
 samples/seils/bardi_lauroohi/bardi_lauroohi_T_staff7
 samples/seils/correggio_mentreil/correggio_mentreil_C_staff2
 samples/guatemala/16_Missa-Bermudez/Folio166v_Region26182
-samples/seils/isnardi_apiendun/isnardi_apiedun_Q_staff9
+samples/seils/isnardi_apiedun/isnardi_apiedun_Q_staff9
 samples/guatemala/12_Missa-Victoria/Folio98r_Region32038
 samples/guatemala/08_Missa-Colin/Folio45r_Region32344
 samples/seils/gabrielli_oinprimavera/gabrielli_oinprimavera_A_staff4
@@ -522,7 +522,7 @@ samples/guatemala/11_Missa-Victoria/Folio87v_Region31844
 samples/seils/luzzaschi_sellauro/luzzaschi_sellauro_T_staff2
 samples/guatemala/09_Missa-Ceballos/Folio70v_Region35154
 samples/guatemala/10_Missa-TorresyMartinezBravo/Folio83v_Region35400
-samples/seils/isnardi_apiendun/isnardi_apiedun_A_staff4
+samples/seils/isnardi_apiedun/isnardi_apiedun_A_staff4
 samples/seils/mosto_seccoe/mosto_seccoe_A_staff9
 samples/guatemala/06_Missa_Morales/Folio25r_Region31448
 samples/guatemala/05_Asperges-me/Folio17r_Region31310
@@ -536,7 +536,7 @@ samples/guatemala/12_Missa-Victoria/Folio101r_Region32104
 samples/guatemala/08_Missa-Colin/Folio52r_Region32478
 samples/guatemala/05_Asperges-me/Folio15v_Region31294
 samples/seils/fronti_comehor/fronti_comehor_T_staff6
-samples/seils/isnardi_apiendun/isnardi_apiedun_T_staff7
+samples/seils/isnardi_apiedun/isnardi_apiedun_T_staff7
 samples/guatemala/11_Missa-Victoria/Folio86r_Region31826
 samples/guatemala/09_Missa-Ceballos/Folio63r_Region35026
 samples/guatemala/09_Missa-Ceballos/Folio65v_Region35087
@@ -554,9 +554,9 @@ samples/guatemala/12_Missa-Victoria/Folio105r_Region32182
 samples/guatemala/19_Christus-natus-est/Folio182v_Region55259
 samples/guatemala/07_Missa-Palestrina/Folio36v_Region31674
 samples/guatemala/08_Missa-Colin/Folio46v_Region32380
-samples/seils/isnardi_apiendun/isnardi_apiedun_C_staff5
+samples/seils/isnardi_apiedun/isnardi_apiedun_C_staff5
 samples/seils/marenzio_mentrelaura/marenzio_mentrelaura_C_staff5
-samples/seils/isnardi_apiendun/isnardi_apiedun_Q_staff5
+samples/seils/isnardi_apiedun/isnardi_apiedun_Q_staff5
 samples/seils/virchi_arsimentre/virchi_arsimentre_B_staff1
 samples/seils/correggio_mentreil/correggio_mentreil_B_staff1
 samples/seils/stabile_fullauro/stabile_fullauro_A_staff8
@@ -586,7 +586,7 @@ samples/guatemala/09_Missa-Ceballos/Folio56v_Region32540
 samples/guatemala/08_Missa-Colin/Folio44r_Region32328
 samples/guatemala/16_Missa-Bermudez/Folio160r_Region25577
 samples/seils/bertani_moviil/bertani_moviil_B_staff5
-samples/seils/isnardi_apiendun/isnardi_apiedun_C_staff6
+samples/seils/isnardi_apiedun/isnardi_apiedun_C_staff6
 samples/guatemala/09_Missa-Ceballos/Folio70r_Region35146
 samples/seils/pigna_giustodis/pigna_giustodis_B_staff3
 samples/guatemala/12_Missa-Victoria/Folio103r_Region32139
@@ -606,7 +606,7 @@ samples/guatemala/08_Missa-Colin/Folio49v_Region32428
 samples/seils/stabile_fullauro/stabile_fullauro_Q_staff2
 samples/guatemala/14_Missa-Alegre/Folio129v_Region54465
 samples/guatemala/19_Christus-natus-est/Folio182r_Region48240
-samples/seils/isnardi_apiendun/isnardi_apiedun_Q_staff2
+samples/seils/isnardi_apiedun/isnardi_apiedun_Q_staff2
 samples/guatemala/27_Tantum-ergo/Folio192v_Region55414
 samples/seils/ingegneri_gianon/ingegneri_gianon_T_staff1
 samples/guatemala/10_Missa-TorresyMartinezBravo/Folio82v_Region35386
@@ -622,7 +622,7 @@ samples/guatemala/07_Missa-Palestrina/Folio34r_Region31631
 samples/seils/fronti_comehor/fronti_comehor_T_staff8
 samples/guatemala/06_Missa_Morales/Folio23r_Region31408
 samples/guatemala/02_Asperges-me/Folio6r_Region31133
-samples/seils/isnardi_apiendun/isnardi_apiedun_Q_staff4
+samples/seils/isnardi_apiedun/isnardi_apiedun_Q_staff4
 samples/guatemala/13_Missa-Serra/Folio118v_Region35612
 samples/seils/bardi_lauroohi/bardi_lauroohi_B_staff3
 samples/seils/correggio_mentreil/correggio_mentreil_C_staff3
@@ -643,7 +643,7 @@ samples/guatemala/01_Asperges-me/Folio2r_Region25101
 samples/guatemala/06_Missa_Morales/Folio20r_Region31353
 samples/guatemala/15_Missa-Ceballos/Folio150r_Region54824
 samples/guatemala/12_Missa-Victoria/Folio104r_Region32159
-samples/seils/isnardi_apiendun/isnardi_apiedun_A_staff2
+samples/seils/isnardi_apiedun/isnardi_apiedun_A_staff2
 samples/guatemala/10_Missa-TorresyMartinezBravo/Folio75r_Region32762
 samples/guatemala/15_Missa-Ceballos/Folio138r_Region54622
 samples/guatemala/11_Missa-Victoria/Folio91r_Region31918
@@ -760,7 +760,7 @@ samples/guatemala/09_Missa-Ceballos/Folio64v_Region35065
 samples/guatemala/11_Missa-Victoria/Folio89r_Region31876
 samples/guatemala/08_Missa-Colin/Folio45v_Region32362
 samples/seils/dalocca_perose/dalocca_perose_C_staff4
-samples/seils/isnardi_apiendun/isnardi_apiedun_B_staff5
+samples/seils/isnardi_apiedun/isnardi_apiedun_B_staff5
 samples/seils/belli_amorcon/belli_amorcon_T_staff5
 samples/seils/dalocca_perose/dalocca_perose_A_staff8
 samples/guatemala/13_Missa-Serra/Folio118v_Region35616
@@ -1084,14 +1084,14 @@ samples/guatemala/10_Missa-TorresyMartinezBravo/Folio76v_Region35259
 samples/guatemala/09_Missa-Ceballos/Folio68r_Region35125
 samples/guatemala/06_Missa_Morales/Folio24v_Region31429
 samples/guatemala/13_Missa-Serra/Folio118r_Region35600
-samples/seils/isnardi_apiendun/isnardi_apiedun_A_staff7
+samples/seils/isnardi_apiedun/isnardi_apiedun_A_staff7
 samples/guatemala/17_Missa-MatiasDeRivera/Folio174r_Region55115
 samples/guatemala/14_Missa-Alegre/Folio128v_Region54448
 samples/guatemala/06_Missa_Morales/Folio18v_Region31332
 samples/seils/luzzaschi_sellauro/luzzaschi_sellauro_Q_staff5
 samples/guatemala/07_Missa-Palestrina/Folio42r_Region31779
 samples/guatemala/08_Missa-Colin/Folio48r_Region32401
-samples/seils/isnardi_apiendun/isnardi_apiedun_B_staff4
+samples/seils/isnardi_apiedun/isnardi_apiedun_B_staff4
 samples/guatemala/17_Missa-MatiasDeRivera/Folio176r_Region55153
 samples/guatemala/13_Missa-Serra/Folio112v_Region35497
 samples/seils/strigio_conlaura/strigio_conlaura_Q_staff1
@@ -1225,7 +1225,7 @@ samples/guatemala/08_Missa-Colin/Folio50v_Region32450
 samples/guatemala/07_Missa-Palestrina/Folio40r_Region31742
 samples/guatemala/15_Missa-Ceballos/Folio145v_Region54762
 samples/seils/bardi_lauroohi/bardi_lauroohi_C_staff1
-samples/seils/isnardi_apiendun/isnardi_apiedun_B_staff1
+samples/seils/isnardi_apiedun/isnardi_apiedun_B_staff1
 samples/guatemala/17_Missa-MatiasDeRivera/Folio171v_Region55057
 samples/seils/virchi_arsimentre/virchi_arsimentre_B_staff7
 samples/guatemala/15_Missa-Ceballos/Folio150v_Region54837
@@ -1279,7 +1279,7 @@ samples/guatemala/09_Missa-Ceballos/Folio65r_Region35078
 samples/guatemala/16_Missa-Bermudez/Folio165v_Region26144
 samples/seils/porta_lopensai/porta_lopensai_B_staff3
 samples/guatemala/15_Missa-Ceballos/Folio145r_Region54753
-samples/seils/isnardi_apiendun/isnardi_apiedun_T_staff3
+samples/seils/isnardi_apiedun/isnardi_apiedun_T_staff3
 samples/guatemala/22_Lumen-ad-revelationem/Folio187r_Region25799
 samples/guatemala/13_Missa-Serra/Folio110r_Region35455
 samples/guatemala/12_Missa-Victoria/Folio102v_Region32128
@@ -1312,7 +1312,7 @@ samples/seils/porta_lopensai/porta_lopensai_Q_staff2
 samples/seils/gabrielli_oinprimavera/gabrielli_oinprimavera_C_staff3
 samples/seils/spontone_tamai/spontone_tamai_A_staff1
 samples/guatemala/15_Missa-Ceballos/Folio136v_Region54602
-samples/seils/isnardi_apiendun/isnardi_apiedun_B_staff7
+samples/seils/isnardi_apiedun/isnardi_apiedun_B_staff7
 samples/guatemala/12_Missa-Victoria/Folio105v_Region32185
 samples/guatemala/11_Missa-Victoria/Folio88r_Region31859
 samples/guatemala/15_Missa-Ceballos/Folio139v_Region54648
@@ -1443,7 +1443,7 @@ samples/guatemala/04_Vidi-aquam/Folio13v_Region31262
 samples/guatemala/16_Missa-Bermudez/Folio153v_Region25857
 samples/guatemala/07_Missa-Palestrina/Folio43r_Region31794
 samples/guatemala/16_Missa-Bermudez/Folio166r_Region26167
-samples/seils/isnardi_apiendun/isnardi_apiedun_C_staff9
+samples/seils/isnardi_apiedun/isnardi_apiedun_C_staff9
 samples/guatemala/05_Asperges-me/Folio17r_Region31314
 samples/seils/belli_amorcon/belli_amorcon_C_staff6
 samples/seils/porta_lopensai/porta_lopensai_B_staff4
@@ -1758,7 +1758,7 @@ samples/guatemala/06_Missa_Morales/Folio19v_Region31348
 samples/guatemala/09_Missa-Ceballos/Folio64r_Region35056
 samples/guatemala/11_Missa-Victoria/Folio92r_Region31937
 samples/guatemala/07_Missa-Palestrina/Folio37v_Region31697
-samples/seils/isnardi_apiendun/isnardi_apiedun_C_staff8
+samples/seils/isnardi_apiedun/isnardi_apiedun_C_staff8
 samples/seils/vecchi_fummofelici/vecchi_fummofelici_B_staff2
 samples/guatemala/19_Christus-natus-est/Folio183r_Region55267
 samples/guatemala/15_Missa-Ceballos/Folio152r_Region54865
@@ -1830,7 +1830,7 @@ samples/seils/strigio_conlaura/strigio_conlaura_B_staff7
 samples/guatemala/11_Missa-Victoria/Folio88v_Region31868
 samples/guatemala/16_Missa-Bermudez/Folio152v_Region25818
 samples/guatemala/06_Missa_Morales/Folio28r_Region31500
-samples/seils/isnardi_apiendun/isnardi_apiedun_A_staff9
+samples/seils/isnardi_apiedun/isnardi_apiedun_A_staff9
 samples/seils/dalocca_perose/dalocca_perose_Q_staff4
 samples/guatemala/12_Missa-Victoria/Folio99r_Region32061
 samples/guatemala/08_Missa-Colin/Folio45r_Region32339
@@ -1919,7 +1919,7 @@ samples/guatemala/15_Missa-Ceballos/Folio138v_Region54635
 samples/guatemala/25_Surrexit-Dominus-vere/Folio190r_Region55367
 samples/guatemala/07_Missa-Palestrina/Folio34v_Region31639
 samples/guatemala/03_Vidi-aquam/Folio7v_Region31165
-samples/seils/isnardi_apiendun/isnardi_apiedun_B_staff8
+samples/seils/isnardi_apiedun/isnardi_apiedun_B_staff8
 samples/guatemala/16_Missa-Bermudez/Folio168v_Region26248
 samples/guatemala/13_Missa-Serra/Folio111v_Region35474
 samples/seils/eremita_merpur/eremita_merpur_T_staff3
@@ -1972,7 +1972,7 @@ samples/seils/bardi_lauroohi/bardi_lauroohi_B_staff6
 samples/guatemala/09_Missa-Ceballos/Folio60v_Region32603
 samples/seils/alberti_dalmio/alberti_dalmio_A_staff2
 samples/guatemala/04_Vidi-aquam/Folio11v_Region31233
-samples/seils/isnardi_apiendun/isnardi_apiedun_A_staff5
+samples/seils/isnardi_apiedun/isnardi_apiedun_A_staff5
 samples/seils/mosto_seccoe/mosto_seccoe_B_staff6
 samples/guatemala/13_Missa-Serra/Folio119r_Region35620
 samples/guatemala/13_Missa-Serra/Folio117r_Region35586
@@ -2026,7 +2026,7 @@ samples/guatemala/15_Missa-Ceballos/Folio143r_Region54713
 samples/seils/bertani_moviil/bertani_moviil_T_staff3
 samples/seils/giovannelli_nelfoco/giovannelli_nelfoco_C_staff3
 samples/guatemala/23_Lumen-ad-revelationem/Folio188r_Region55338
-samples/seils/isnardi_apiendun/isnardi_apiedun_T_staff8
+samples/seils/isnardi_apiedun/isnardi_apiedun_T_staff8
 samples/seils/massaino_lafiamma/massaino_lafiamma_B_staff6
 samples/seils/porta_lopensai/porta_lopensai_Q_staff1
 samples/seils/dalocca_perose/dalocca_perose_C_staff2
@@ -2091,11 +2091,11 @@ samples/guatemala/13_Missa-Serra/Folio116v_Region35577
 samples/seils/mileville_tramille/mileville_tramille_A_staff3
 samples/seils/porta_lopensai/porta_lopensai_A_staff3
 samples/guatemala/15_Missa-Ceballos/Folio142r_Region54700
-samples/seils/isnardi_apiendun/isnardi_apiedun_A_staff6
+samples/seils/isnardi_apiedun/isnardi_apiedun_A_staff6
 samples/guatemala/12_Missa-Victoria/Folio108v_Region32217
 samples/guatemala/10_Missa-TorresyMartinezBravo/Folio83r_Region35393
 samples/guatemala/17_Missa-MatiasDeRivera/Folio174v_Region55124
-samples/seils/isnardi_apiendun/isnardi_apiedun_A_staff8
+samples/seils/isnardi_apiedun/isnardi_apiedun_A_staff8
 samples/guatemala/09_Missa-Ceballos/Folio69r_Region35134
 samples/seils/massaino_lafiamma/massaino_lafiamma_B_staff4
 samples/seils/manara_chiama/manara_chiama_Q_staff2
@@ -2131,7 +2131,7 @@ samples/guatemala/12_Missa-Victoria/Folio105v_Region32190
 samples/guatemala/08_Missa-Colin/Folio52v_Region32481
 samples/guatemala/10_Missa-TorresyMartinezBravo/Folio71v_Region35176
 samples/guatemala/13_Missa-Serra/Folio115v_Region35558
-samples/seils/isnardi_apiendun/isnardi_apiedun_Q_staff8
+samples/seils/isnardi_apiedun/isnardi_apiedun_Q_staff8
 samples/guatemala/13_Missa-Serra/Folio110v_Region35457
 samples/guatemala/14_Missa-Alegre/Folio131r_Region54498
 samples/guatemala/09_Missa-Ceballos/Folio57r_Region32552
@@ -2148,7 +2148,7 @@ samples/guatemala/16_Missa-Bermudez/Folio167v_Region26214
 samples/guatemala/02_Asperges-me/Folio5v_Region31125
 samples/seils/fiorino_delanima/fiorino_delanima_T_staff1
 samples/guatemala/02_Asperges-me/Folio5v_Region31130
-samples/seils/isnardi_apiendun/isnardi_apiedun_B_staff6
+samples/seils/isnardi_apiedun/isnardi_apiedun_B_staff6
 samples/seils/wert_horfuggi/wert_horfuggi_A_staff2
 samples/guatemala/06_Missa_Morales/Folio27v_Region31495
 samples/guatemala/12_Missa-Victoria/Folio107r_Region25275
@@ -2248,14 +2248,14 @@ samples/seils/massaino_lafiamma/massaino_lafiamma_A_staff6
 samples/seils/vecchi_fummofelici/vecchi_fummofelici_C_staff9
 samples/guatemala/06_Missa_Morales/Folio20r_Region31357
 samples/guatemala/06_Missa_Morales/Folio27r_Region31488
-samples/seils/isnardi_apiendun/isnardi_apiedun_Q_staff1
+samples/seils/isnardi_apiedun/isnardi_apiedun_Q_staff1
 samples/guatemala/07_Missa-Palestrina/Folio40r_Region31746
 samples/guatemala/11_Missa-Victoria/Folio87r_Region31839
 samples/seils/alberti_dalmio/alberti_dalmio_A_staff1
 samples/guatemala/01_Asperges-me/Folio3v_Region25736
 samples/guatemala/20_Christus-natus-est/Folio184r_Region55277
 samples/guatemala/15_Missa-Ceballos/Folio150r_Region54825
-samples/seils/isnardi_apiendun/isnardi_apiedun_C_staff4
+samples/seils/isnardi_apiedun/isnardi_apiedun_C_staff4
 samples/seils/giovannelli_nelfoco/giovannelli_nelfoco_Q_staff1
 samples/seils/virchi_arsimentre/virchi_arsimentre_T_staff2
 samples/seils/bardi_lauroohi/bardi_lauroohi_Q_staff2
@@ -2342,7 +2342,7 @@ samples/guatemala/15_Missa-Ceballos/Folio140v_Region54667
 samples/guatemala/10_Missa-TorresyMartinezBravo/Folio85r_Region35431
 samples/seils/bertani_moviil/bertani_moviil_A_staff7
 samples/seils/eremita_merpur/eremita_merpur_C_staff6
-samples/seils/isnardi_apiendun/isnardi_apiedun_C_staff2
+samples/seils/isnardi_apiedun/isnardi_apiedun_C_staff2
 samples/guatemala/08_Missa-Colin/Folio49v_Region32429
 samples/guatemala/08_Missa-Colin/Folio46r_Region32366
 samples/guatemala/13_Missa-Serra/Folio115v_Region35556
@@ -2381,13 +2381,13 @@ samples/guatemala/10_Missa-TorresyMartinezBravo/Folio84r_Region35404
 samples/guatemala/15_Missa-Ceballos/Folio143r_Region54714
 samples/seils/belli_amorcon/belli_amorcon_B_staff2
 samples/guatemala/07_Missa-Palestrina/Folio33v_Region31615
-samples/seils/isnardi_apiendun/isnardi_apiedun_A_staff3
+samples/seils/isnardi_apiedun/isnardi_apiedun_A_staff3
 samples/guatemala/15_Missa-Ceballos/Folio151r_Region54844
 samples/guatemala/08_Missa-Colin/Folio50v_Region32447
 samples/guatemala/13_Missa-Serra/Folio113r_Region35501
 samples/seils/vecchi_fummofelici/vecchi_fummofelici_Q_staff1
 samples/guatemala/14_Missa-Alegre/Folio132r_Region54512
-samples/seils/isnardi_apiendun/isnardi_apiedun_T_staff5
+samples/seils/isnardi_apiedun/isnardi_apiedun_T_staff5
 samples/guatemala/09_Missa-Ceballos/Folio57r_Region32555
 samples/guatemala/16_Missa-Bermudez/Folio168r_Region26233
 samples/guatemala/08_Missa-Colin/Folio48r_Region32403
@@ -2569,7 +2569,7 @@ samples/guatemala/14_Missa-Alegre/Folio119v_Region54256
 samples/seils/mosto_seccoe/mosto_seccoe_A_staff3
 samples/guatemala/15_Missa-Ceballos/Folio138r_Region54628
 samples/guatemala/07_Missa-Palestrina/Folio42v_Region31789
-samples/seils/isnardi_apiendun/isnardi_apiedun_T_staff2
+samples/seils/isnardi_apiedun/isnardi_apiedun_T_staff2
 samples/guatemala/16_Missa-Bermudez/Folio163r_Region26065
 samples/guatemala/15_Missa-Ceballos/Folio136r_Region54586
 samples/guatemala/20_Christus-natus-est/Folio184r_Region55279
@@ -2607,7 +2607,7 @@ samples/guatemala/14_Missa-Alegre/Folio122v_Region54314
 samples/guatemala/16_Missa-Bermudez/Folio162v_Region26040
 samples/seils/pigna_giustodis/pigna_giustodis_C_staff7
 samples/guatemala/15_Missa-Ceballos/Folio139r_Region54641
-samples/seils/isnardi_apiendun/isnardi_apiedun_T_staff1
+samples/seils/isnardi_apiedun/isnardi_apiedun_T_staff1
 samples/guatemala/04_Vidi-aquam/Folio13v_Region31266
 samples/guatemala/08_Missa-Colin/Folio46r_Region32367
 samples/guatemala/13_Missa-Serra/Folio110v_Region35461
@@ -2653,7 +2653,7 @@ samples/seils/alberti_dalmio/alberti_dalmio_A_staff7
 samples/guatemala/15_Missa-Ceballos/Folio134r_Region54561
 samples/guatemala/23_Lumen-ad-revelationem/Folio187v_Region55326
 samples/seils/zoilo_invano/zoilo_invano_T_staff4
-samples/seils/isnardi_apiendun/isnardi_apiedun_B_staff3
+samples/seils/isnardi_apiedun/isnardi_apiedun_B_staff3
 samples/seils/stabile_fullauro/stabile_fullauro_T_staff7
 samples/guatemala/06_Missa_Morales/Folio18v_Region31334
 samples/seils/fronti_comehor/fronti_comehor_T_staff5
@@ -2770,10 +2770,10 @@ samples/guatemala/16_Missa-Bermudez/Folio159r_Region25493
 samples/guatemala/17_Missa-MatiasDeRivera/Folio178r_Region55192
 samples/guatemala/06_Missa_Morales/Folio30r_Region31530
 samples/seils/massaino_lafiamma/massaino_lafiamma_Q_staff2
-samples/seils/isnardi_apiendun/isnardi_apiedun_T_staff6
+samples/seils/isnardi_apiedun/isnardi_apiedun_T_staff6
 samples/guatemala/12_Missa-Victoria/Folio99v_Region32069
 samples/guatemala/08_Missa-Colin/Folio53r_Region32495
-samples/seils/isnardi_apiendun/isnardi_apiedun_T_staff9
+samples/seils/isnardi_apiedun/isnardi_apiedun_T_staff9
 samples/guatemala/11_Missa-Victoria/Folio92r_Region31940
 samples/guatemala/07_Missa-Palestrina/Folio41v_Region31762
 samples/guatemala/01_Asperges-me/Folio4r_Region25759
@@ -2821,7 +2821,7 @@ samples/seils/fiorino_delanima/fiorino_delanima_Q_staff2
 samples/seils/massaino_lafiamma/massaino_lafiamma_T_staff3
 samples/guatemala/09_Missa-Ceballos/Folio65r_Region35080
 samples/guatemala/15_Missa-Ceballos/Folio135r_Region54568
-samples/seils/isnardi_apiendun/isnardi_apiedun_T_staff4
+samples/seils/isnardi_apiedun/isnardi_apiedun_T_staff4
 samples/seils/luzzaschi_sellauro/luzzaschi_sellauro_A_staff8
 samples/guatemala/06_Missa_Morales/Folio20r_Region31352
 samples/guatemala/11_Missa-Victoria/Folio90v_Region31909
@@ -2929,7 +2929,7 @@ samples/guatemala/16_Missa-Bermudez/Folio165r_Region26137
 samples/guatemala/19_Christus-natus-est/Folio181v_Region55249
 samples/guatemala/09_Missa-Ceballos/Folio63v_Region35037
 samples/guatemala/07_Missa-Palestrina/Folio32r_Region31815
-samples/seils/isnardi_apiendun/isnardi_apiedun_Q_staff7
+samples/seils/isnardi_apiedun/isnardi_apiedun_Q_staff7
 samples/guatemala/09_Missa-Ceballos/Folio61v_Region32622
 samples/guatemala/01_Asperges-me/Folio3v_Region25748
 samples/guatemala/09_Missa-Ceballos/Folio59r_Region32583
@@ -3308,7 +3308,7 @@ samples/seils/pigna_giustodis/pigna_giustodis_T_staff2
 samples/guatemala/06_Missa_Morales/Folio19v_Region31350
 samples/guatemala/12_Missa-Victoria/Folio104r_Region32162
 samples/guatemala/15_Missa-Ceballos/Folio151v_Region54851
-samples/seils/isnardi_apiendun/isnardi_apiedun_B_staff2
+samples/seils/isnardi_apiedun/isnardi_apiedun_B_staff2
 samples/guatemala/17_Missa-MatiasDeRivera/Folio180r_Region55219
 samples/guatemala/26_Victimae-Paschali-laudes/Folio190v_Region55376
 samples/guatemala/14_Missa-Alegre/Folio132r_Region54515
@@ -3426,7 +3426,7 @@ samples/seils/porta_lopensai/porta_lopensai_T_staff6
 samples/seils/wert_horfuggi/wert_horfuggi_C_staff2
 samples/guatemala/03_Vidi-aquam/Folio8v_Region31181
 samples/guatemala/06_Missa_Morales/Folio18v_Region31336
-samples/seils/isnardi_apiendun/isnardi_apiedun_C_staff1
+samples/seils/isnardi_apiedun/isnardi_apiedun_C_staff1
 samples/guatemala/16_Missa-Bermudez/Folio158r_Region26026
 samples/guatemala/10_Missa-TorresyMartinezBravo/Folio84v_Region35421
 samples/seils/spontone_tamai/spontone_tamai_A_staff6
