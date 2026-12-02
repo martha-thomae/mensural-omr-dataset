@@ -1,6 +1,6 @@
 *clefC4
 *met(C)
-Lr_3
+Lr
 s:G
 MF
 ME
@@ -8,8 +8,8 @@ MD
 MF
 ME
 sD
-Sr_3
-Mr_4
+Sr
+Mr
 Md
 Mc
 MB
@@ -18,5 +18,5 @@ Mc
 MB
 MA\
 sG
-sr_3
+sr
 *custosA

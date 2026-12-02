@@ -1,6 +1,6 @@
 *clefC1
 *met(C)
-sr_3
+sr
 sa
 scc
 sdd
@@ -8,7 +8,7 @@ S:a
 sg
 sa
 sa
-sr_4
+sr
 sa
 sg
 s:a
@@ -16,5 +16,5 @@ sg
 Mf\
 se
 S:d
-sr_2
+sr
 *custosf

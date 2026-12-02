@@ -1,6 +1,6 @@
 *clefC1
 *met(C|32)
-Lr_3
+Lr
 sg
 sg
 sa
@@ -10,7 +10,7 @@ sb
 scc
 sa
 Sg
-sr_3
+sr
 sg
 se
 sf#
