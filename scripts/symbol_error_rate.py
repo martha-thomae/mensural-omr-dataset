@@ -112,4 +112,8 @@ with golden_file.open("r", encoding="utf-8") as goldseqs_file, \
     prediction_file.open("r", encoding="utf-8") as predseqs_file:
     goldseqs = goldseqs_file.readlines()
     predseqs = predseqs_file.readlines()
-print(symbol_error_rate(goldseqs, predseqs, None))
+ser = symbol_error_rate(goldseqs, predseqs, None)
+print(ser)
+
+with Path("metricsBackToMens.yaml").open("w", encoding="utf-8") as f:
+    f.write(f"SER: {round(ser, 3)}")
