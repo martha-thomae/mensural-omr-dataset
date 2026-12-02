@@ -1,0 +1,440 @@
+*clefC3 *k[b-] m c m d M f M f M r m c m d m e m f m g m a m g M f m e s f m r m e s g M g s f s : e M e M g M g *custos f
+*clefG2 *k[b-] *met(C|) S r s r s g s dd s ee S ff s ff s ee s cc s ee s ff M ee M dd M ee M ff s : gg M ff s ee S dd s cc *custos b
+*clefG2 *k[b-] m g m FF s GG s f S r s r S f s g s a s g S f s e S f S r s r s f s a S cc s cc s dd *custos dd
+*clefC4 s c [ s F s G ] S A S G ==
+*clefC2 *k[b-] M f M f M e M d M c s d s r s : a M g s g *custos a
+*clefC4 M B s c M r M F M F M C M : D m E m F m G M : A m G M F M E M F s G s D s r M r M G M G M G s E *custos C
+*clefG2 M ee s dd M b \ M cc # s dd M cc # M dd M cc M cc M cc s cc s a s a M r s a M b \ s cc M : b \ m cc M dd *custos cc
+*clefG2 *k[b-] M b - M g S dd S cc s r s cc s dd s ff M ee M dd M ee M ff s gg s cc M ff M ee M dd M cc s b - s cc s a S : b X# ==
+*clefC3 s d M r m d m d m e m e M f M d m e m e m f # m f #y M g M e M f m g m f m e m d s e M A M r M : f m f *custos e
+*clefF4 *k[b-] s D s GG S r M r M D m C m BB m C m D m : E - U D M C s BB m C m AA M GG s C S r M r m F m G M A m : AA U BB m C *custos GG
+*clefF4 *met(C) S D s A M r M A M A M A s : B - M A s G s A M r M A M G M F s A *custos G
+*clefC2 M g ## s a M g ## s a s a m f m d m e m a M a m a m e m f ## m g M a m b m b m cc U b U a M : g m g m a m b *custos cc
+*clefC4 *k[b-] M F M D s E - s D s C M G M F # M : G m F m D m E M F s C M r M F M D M F s G M F M c M A \ M c *custos d
+*clefF4 m : A U G U F U E U F U E U D U C U D U C U BB - U AA m BB - M AA M D [ s C s D ] s C s r L r M C M D M E m F m F M D M C M r M GG M AA M BB m C m C *custos AA
+*clefC4 *met(C) s r S G s A s B s : c M B s A s G s C s : F M F s D s G s F *custos A
+*clefC3 s c M : G m G s : c M c M A M c s c s A S A s A M e m : d U d m f m f M e M g M r s r M F s c M G M G m G M c *custos B
+*clefC4 *k[b-] M G M A m F M E M F m r m E m F m G m : A U G m F m C s C M r m : c U c m G m A m G M c m F m A m B *custos c
+*clefC1 s r M r s e M e M e M r s ee M : ff m ee M dd M dd M : ee m dd M cc M cc M : dd m cc s b M e M cc M a s cc M b M cc *custos b
+*clefC2 *met(C) s : g M f M e M d M f M e \ s d S r M r s g M f M e M d M f M e \ s d *custos g
+*clefC4 M : G # m A \ m B m G # M A M : E m F m G m A m B m G m A \ m B m c m d m e m c s d s c s B s r M A m D m D M E M C *custos D
+=|| *clefG2 *met(C|) s r M g m g m cc U b U a U g U f m e m ee M ee M ee M r M gg m : ff U ff m : ee U ee M dd *custos b
+*clefC4 *k[b-] M r M G M G M G s F s G S r s D M D M D s C M : F m G m A \ m B - M c *custos G
+*clefC3 M c \ M : f m d M f M e M r M d M d M c \ M f M f s e M r M : f m d M e M f m g m f m e m d M : d m c \ M c \ *custos d
+*clefC2 *met(C) m e \ m e \ m e \ m e \ M : e \ m e \ m e \ m e \ m e \ m d s e m g m g m g m g *custos g
+*clefC3 M e m f m f M e s f s r M r M f M e m f m f M g M a S r s a M g M f *custos e
+*clefC4 m E m E m F M G M A s r M r m r m : A U A m A m A m B M c M F M : c m B M A M G M : F U E U D s E s D s r M r M F *custos c
+*clefC4 *k[b-] m c m c M B ## s c M r m r m c m c m d M c M B m r m f m f m d M f M d M r m r m d M c M d m r m d M c M B *custos d
+*clefC4 *met(C) L r S r M r M e M A M c M B M A \ M G # s B s A M G # s r M r M A M B M B s c M A \ M c *custos B
+*clefC3 *met(C|) M r M A m A m B m c m d M : e U d U c m B m A m B m c m d m e M f M d M A m A m B m c m d m e m f *custos e
+*clefF4 M A M G # M A M B M G # M A s E s r M r M A M A M G # M A M B M G # M A s E M r M F M F M E M F M G *custos E
+*clefC3 M B M A M G s A M r M c \ M A M G M A M : G m G M A M G M c \ M d s e M f M g s g M f M g m f m e S d s G M r M d M c \ M d M : e m e s e s d *custos B
+*clefC4 s A s G S r M r s D M E M C M D s E S D s r M r s G M A M F M G s A S G ==
+*clefC2 *k[b-] m cc m f M a M a m : f U e m d m e M g M e m : f U g M a M a M r M a m b m b M a M g m r m c m f M e - *custos e
+*clefF4 s C s C s D s D S AA M r M A M F M G s A s G s r s : C M AA M BB M C s D s C *custos C
+*clefC3 *met(C) S r [ s e s f ] s : e M d M c \ M d s B M A M e M e M e M f M f M e *custos A
+*clefC4 M B - M A \ M B M c s G M r M e M e M d M d M c M B M : B m B s c M A \ M r M d M d M B *custos e
+*clefC4 m F m G S A s r M r M F M F M C m D m E m F m G s A S r M r s F M C *custos D
+*clefC2 *met(C) s a s a s g M e \ s cc M b M b M b [ s a s b ] S a s a M cc s b m a m g s a *custos b
+*clefC3 M : A m G m A m B M c M A s d M c \ s f M e M A M c \ M d M : e m f M : g m f M e m d m c \ M d *custos e
+*clefC3 s r M e M f s g S g s r M B M c s d M G s g s f s e s d M c \ s d s d s e M f # M g M r M a M a M A S d S c # ==
+*clefC1 *k[b-] M : d m c s f M e s f M e m d m c s d [ s e s f ] S r s r M r M f s cc M a M f \ M b - M a s g s f *custos a
+*clefG2 *met(C) s cc M cc M b \ M cc M dd s b M cc M cc M dd M dd s cc M dd M dd s ee M a s dd M cc # *custos dd
+*clefC4 *k[b-] m c m A M d m d M d m c M c M B M : A U G U F M G s A m r m d m B m G m d m A m d m d M c m r m c s d M d *custos d
+*clefC3 M g M f # M : g U f U e M f # s g s d M : c m B m A m G M : A m A s d m c m B M c # \ s e M f *custos d
+*clefC2 *k[b-] M : d m e m f m g M a M d M : a m g m a m b - M cc M g M r M : c m d m e \ m f M g M d M f M e \ S d S d ==
+*clefC4 *met(C) m A \ m A \ m A \ m A \ M : E m E m E m A \ m E m F s E m C m C m C m C M : G m G *custos G
+*clefF4 *met(C) L r s E M D \ M E m F m E s D M C s BB s r M : E m E M D \ M E M F m E m D \ s : E M E *custos AA
+*clefC4 *met(C) L r L r M r M A \ M A \ M A \ m D m E m F m G m A \ m B M : c m B M A \ s G s F *custos G
+*clefC3 M e M f M e M a M f # s g M f s e M r M B M G M A M B M c M B M : e m d M : c \ m B M A M r M d M d *custos c
+*clefC2 m g m e \ M f s g M f s g M r M d M d s e M d M e M : f m e \ M e \ M f M g M r s g M e \ M g *custos a
+*clefF3 *met(C) s r s G s F s E s F s G M F \ M A s G s C s D s E M D M F *custos G
+*clefF3 *met(C) M : E m E M E M E M G M G M F \ M F \ M E s A M G M c M B M : A m G *custos F
+*clefC4 *met(C) M r s A M B M : c m B M A \ m G m F M G M A \ s D s A s r M r M A \ *custos A
+*clefC1 *k[b-e-] m cc m b - m a m g \ M f M b - m a m b - s cc M b X# M cc M : cc m cc s b - s a - M g \ S f S f ==
+*clefC2 M a M f M g s a M r M g M g M g M f M a M g M a s e [ s f s e ] S e ==
+*clefG2 M b M a s cc M r s ff M dd M ff s ee s dd M cc s dd M r s cc M b \ M cc M a s b M cc s dd *custos cc
+*clefC3 *k[b-] M c \ s d S r M r s a M d S f M g M : d m d M e M c s g M f # s g S r M r s d M B - M : c m B - s A M G M d s d *custos G
+*clefC4 *k[b-] m B - m A \ M G M C S D s G s d M c M C s G M D M : d m d M d M c M A \ M : B - m c M d M D *custos G
+*clefG2 M r M cc M cc M cc m a m b \ m cc m dd m ee m ff s dd m cc m b \ M a M b M a M b s a M r M ee M ee M ee M ff M : ee m dd *custos cc
+*clefG2 M cc M b \ M cc M : a m g s g M f # s g M : gg m ff s ee S dd ==
+*clefC3 s e M r M d M c # \ M : f m e s d M c # \ S d S r M r M c M B M : e m d M c \ M B M e s d M r M c \ M c \ M c \ *custos f
+*clefC3 M d M f M f U d U e M f m e s f S r s A M A M r s r M r m r M f ## m g M a M b M a s d M d M d M B - M A M f *custos e
+*clefC2 *k[b-] M e s a M g M cc M a m a m a s g M f L g =||
+*clefC3 M e M e M c # \ s d s e s d M c \ s d M r M e M d s g M g M : f m g M a M e M a s g M f s e *custos d
+*clefF4 *k[b-e-] s AA s GG S r M r s G M F # M G M A M : B - m B - s A s r M r s G M F M F M E - s D s C M BB - M : D m D M E - M F M D \ M E - M E - s BB - s E - *custos F
+*clefC2 M : d m e s f M e M d s e M d s e M e M d M d s : g M f M f s g M f S e *met(C.) s e *custos a
+*clefC4 m E M D s : C M C m : c U d m e m c m r m : G U G m E M F M G s D M : G m G m : B U c m d U G U G m : A U B *custos c
+*clefC3 M : B m A s G # s c s B S r M r M e M f M c # \ M d M d s d M r M d M e M B M c \ M c \ M c \ M r M : d m d *custos c
+*clefG2 s cc M r s cc M b \ s a M b \ M cc s dd s g M r s gg M ff M ee M dd M ff M ee M dd M cc s : ee M dd s cc S b ==
+*clefC4 M E M C M D s E s A s r M r M A \ M B M A \ s d s c M r M C M D M C M : F m D S A ==
+*clefC3 M d M d M c \ s f M e s g M f M e M e s d M r s c M B M c M c s d s G M r M g M f *custos d
+*clefC1 M a s b s a M g # \ s a M r M ee M ee M dd M dd M cc M cc m b m a M g \ M a M f # M g s d M r M g *custos g
+*clefC3 *k[b-] m d m e M f m e m : a u g u f m g M a M A M F M G s A M B M c M c M d M d s d *met(C) s d s r M d m e m f ## *custos g
+*clefC4 s d M r M c M d M e M f M A M B M c s d M r s d M c M B - M d M d M c M c M B s A M r s A M F # s G *custos A
+*clefF4 s D s E M r M A s A M r M : F m E M D \ s : G M G M C M C M C M D S E M r m D m C *custos D
+*clefF3 M F \ M G M A s E M r s A M G M c M A s B s A s D S r s D [ s A s G ] s A s F [ s E s D ] M r s A *custos G
+*clefC3 M : c \ m G M A s G M B M : A m B M A s B M B s c M A *met(C) s B s c S B ==
+*clefC3 M f M e m e m e M e M e M e s d s c s f s e s d M : f m e M d M c \ s B nX s c M r M c \ M : f m e M d *custos c
+*clefC1 M b - m e m d M : f m f M : e m e s d S r M r M ee s dd M cc s ee s dd s cc M : b - m b M a s a s g s f s e S d ==
+*clefC1 *k[b-] *met(C) s r s : cc M cc s : a M a m f m g m a m f M g s f M e S : f s r *custos cc
+*clefF4 m A m AA M C s FF s r S r M r M D m D m AA m D m D m D m D m D m GG M D M D m r m F m F m G *custos F
+*clefC3 *k[b-] *met(C) s F s : B - M c \ M : d m c \ m d m e s f M e M : f U e ( U d ) M c \ M G M A M B - *custos c
+*clefG2 M a M dd M dd M dd s g M a s cc m b m a s b M g M gg M gg M gg s cc M dd M ff M ff *custos ee
+*clefF3 *k[b-] m F m G M D M G m r M G m C m F M BB m C M D s G M r m r m G m F m D M A m D M F m C m G m G M D s G *custos G
+*clefC3 M c \ M d s f M e s d s c s d s B S A ==
+*clefC4 *k[b-] M A m A m d M G M d m B U A U B U c U F U G U A m : B U c m d m e - m c m d M G S r m d U e - U d U c U A *custos B
+*clefC4 *met(C) s G M c s c M B M : c m B M A M G s F M G M C M F M G s A s G s G *custos D
+*clefC2 M f M f s e S r M r M a M a M g M f M e s d m r m a m cc m b s a M g m r m c m e m d m c U G U g m a m g M f M e *custos g
+*clefC2 M r M : a m a M a M g M e \ s g M f M d S g M r M e \ m a m a m a m a m g m f M e \ s d S r *custos a
+*clefC4 *k[b-] M e M e s r U F U G M A M G m F m G m D m E M F m E M F m r m : c U c m A m c m d M G ## M F M r m r m : c U c *custos G
+*clefC3 M c \ M d s A M B M : A m B M c \ M : d m c \ s e m d m c \ m B m A M B M A M c \ M d M e M : A m B M c M d s e M c \ M d *custos c
+*clefC2 *met(C) S r s r s : a M d s a M d s a M b M : cc m b M g s a M g S a M r M e \ *custos d
+*clefC4 *met(C) S r s r s A M D s A M B - s A M r M d M d M c M d M e s f s e s A s r *custos A
+*clefC3 *k[b-] m c \ m d M : e - m d m c \ m B - \ s c M A M d M c \ s B - M c \ S d S c ==
+*clefC1 s e s : g M f s g s e s d M : g \ m a m b m cc M : dd m cc M b M a M : cc m b s a M g \ S a S r M : cc m cc M cc M cc s dd s : cc *custos b
+*clefC3 m g m f m e m d M c M f m e m d m c m d m e m f M : g U f ## U e M f M g m d M g M e m : a U g M f m c *custos e
+*clefF4 *k[b-e-] M r s C M BB - M : AA m BB - s C M r m BB - m BB - M BB - m AA m AA M : GG m AA s BB - s r M C M C s E - M D \ M D \ M : F m F s E - M E - *custos E
+*clefC1 *k[b-e-] s g s a M g m g m g M g m d m d s f s g s f M r s f M e - M g M g M r M f M : a m a s g M r s b - M b - *custos dd
+*clefC2 M : a m a M g s a M g M a M e \ *custos e
+*clefC3 *k[b-] M r s f M f M : d m d M e M : f m e m e U d ( U c \ ) s d s c M r s f M f M f M f *custos e
+*clefC1 *met(C|) S r M r M e m f m g M a M a M r m : f U f m e m f U g U e M a m g s a S r s r M r m r m g *custos e
+*clefC3 *k[b-] m d m g m c m B m : d U B m c m g M a M d m r M d m e m f M d m G M d m d m d M g m e M f m g s a M a *custos A
+*clefC4 s r M r M E m F m G m A m B M c M C s G s r M r M C m D m E m F m G M A \ M E *custos D
+*clefC2 S r M r M d M d M d s : a M g M a M cc m b m a s a M g s a S a s a S g *custos c
+*clefC4 *met(C) L r S r s C M : D m E m F m G s A M A \ s G M D s F M E M F M D *custos E
+*clefC3 M f m e m d M c \ M d s e M d M e M A M d M e M c \ M d M G M A m G m F s E M B M c s : A M B S c L B ==
+*clefC2 *k[b-] *met(C) s f ## m r m g s g m b m a M a m r m a s e s r M r M d M e m f ## M g m f M g s r M r m g m g M g m f ## M g *custos g
+*clefC4 M r M G M A s c M B M A M G s : E M D M E M C s D S C ==
+*clefC3 M A M c M B M A s G M r M g M f M e M d M f M e M d *custos e
+*clefC1 *k[b-] *met(C) s a m r m b ## s cc M : dd m cc ## M cc ## m r m a s a M r M r m r M dd M cc m b M a M g s r M r m b m b M b m a *custos b
+*clefC3 s g m r m c \ M : d m d M c \ M B M A s c s r M r M e m f m d m A m A M c M B m A m e M d m c \ m e M d M c \ m B M A m r m g m : g U g *custos f #
+*clefC1 M a M b M g # \ M a M f # s g M f s e s r M : c m c M d M e M f M g S f S e ==
+*clefC2 m cc m a m g m e M a m d m d m f ## m g M f ## M g M r M r M d M e m d M c m c M B M : c m c m : e U f *custos g
+*clefC4 s e s A s r M r s d M c M A \ M B M c M d S e L r s G M G M G M : c m d M e M e M A \ M B M : c U B ( U A \ ) *custos B
+*clefC4 S G s r s A s A s G S G s F *met(C) M G M : d m d M d M B M : c m c M A \ M B M : c m A \ s d M c s d s r M r s c M B M G M A \ M B s c M B *custos c
+*clefG2 M r M a m cc m cc m b m cc M dd s cc M r m r m dd U cc U dd U ee U ff m gg m dd M ee M dd m ee M ff m ee M ff m r M ee m ee M cc *custos dd
+*clefC1 M : g \ m d M f M : e m d s d M c # s d s r M r M g M f M d M e s f M e M f M g s c L r s r M r M g \ M f M d M e M f # M g \ M a *custos a
+*clefC1 M dd m b M cc m b m cc m cc m b m g M a M r M g m a m cc M b m r m e m e m f m : g U a M b M cc M r *custos cc
+*clefC1 *k[b-] M r s a M a M g \ M f M f M e M : f m g M a M : b - m a s a M g \ M a s a M g \ M f M f *custos e
+*clefC4 M r M G M A M E M F # M G M : A m A s G M r M : B m B m A m G S A s G M : A m A M G M G M r M : B m B m A m G *custos A
+*clefF4 s r M r M E M F M C M D M E M D \ M AA M : A m G s F s E s : AA M GG s AA S E ==
+*clefC3 M B s : c M B M c \ M d s e S r M r s B M B M c \ M d M : e m d m c \ m B \ s c M B M c M A s B M : c \ m c \ *custos c
+*clefC3 s e M c M d M e m f m f M e M c M d M e M f ## m g m g M e M d s r M : d M B M c ## M d m d M e M c ## m r m e m e m e *custos e
+*clefC1 M : a U g U f m e M f m e s f S r s r M r M a m g m a m f m g M : a U g U f m e M f m e s f M r M : cc M cc m dd *custos cc
+*clefC3 M G M c M r M c m d m d m : e U e m e m d m c m e M g M g M f s f M c M c m c M c m B M c M G M r M B M B *custos A
+*clefC4 M G M F M G M B - s A M D s d M d M : e m d M c M c s B s A S r M r s G M G *custos A
+*clefC1 m d m c M : d m e s f s g s r S cc s b s a M : g m f s e M d M dd s cc s b M a s g M f # S g ==
+*clefG2 s r M r M cc M : b \ m a M g M g M a M a s g M a M : cc m cc m b \ m b \ M a M a M g M g s g M g s cc M dd s cc M cc M a *custos a
+*clefC4 *k[b-] s B - M A M F M c M c M c M c s A s F s : B - M A \ s G M : F m G s A s G M r M C M F m E m E M F M G *custos A
+*clefF3 *k[b-] M C M D s E - M D M BB - S C s F M r s F M D M F M G M A s B - M A s G M : F m E M C M E - M D M BB - s D s C S : F L r S r M r *custos C
+*clefC1 s e L r L r M dd M dd s ee s cc s r s dd s b L r L r s r M g \ M g \ S : a s f s g s e S r L a S a ==
+*clefC4 M G M E s D M C M : c m B m A \ m G \ M F M D s G s D S G ==
+*clefG2 *k[b-] M b X# \ M b \ s cc M a s cc M b - \ M cc M dd M a M g s a S b - s a S cc s cc s b - M a M : a m g s g M f # s g M r M g M dd M dd M ee - s dd M cc M dd M a M b X# \ *custos cc
+*clefC3 *k[b-] m g m a m a M g M f s e m d m a m g m f M e m d m d m c m B M A L B ## / =||
+*clefC2 *met(C) M r M g M e \ M f m g m f m e m d M c M B M : c m B M A M G s c M r M c M : g m f *custos e
+*clefC1 s g s g s g S a s f S e s r s d s d s e s ~ f S ~ e s ~ d S ~ f s ~ f # s ~ e S ~ f s ~ e s ~ d *custos e
+*clefF3 s A s A s A S G s E S F s F s ~ E S ~ D s C s C s F s ~ D S ~ C S ~ D *met(C) S C s G M F \ M G M A M B *custos c
+*clefC3 *met(C) s : A M A M c \ M c \ M d M e M : A m B M c \ M d s e M r s e M e M d M e *custos f
+*clefG2 s b s r M b \ m b \ m b \ M : ee m dd m cc m b \ m a m a m a m a M : dd m cc m b m a m g M a m g *custos a
+*clefC3 *met(C) S r M r s d M c # \ [ s d s e ] s d S r s : e M d m e m f s d M c M B s e *custos a
+*clefC3 *k[b-] m d M d m d m a m a m g m f m e m r U d U e m f m f m g m d M r m r U d U e m f m f m g m d M r m r m g *custos g
+*clefC3 M d M g M f # M g M e M f M e M f M d M e M d M e M c \ M d M c \ M d M B M c M B m c \ m d *custos e
+*clefC2 M r M r m r m e m : f U f M e s d m r M f m g M a m a m g ## m a m A M e m r m : c U d U e U f U g U a U f U g M f m f m a M g ## s a *custos d
+*clefG2 *k[b-] *met(C) M : b - m b - M b - M b - s a M : b - \ m cc m dd m ee M ff M ee s dd m cc # m b X# \ M cc # M cc S dd *custos dd
+*clefG2 s dd M r M ee M dd M dd m ee m dd m ee m ff M gg M : gg m ff s ff m ee m dd M ee M ff M dd M : gg m ff *custos ff
+*clefC4 *k[b-] M B M c s c s c m r m c s d M d s d M c M A M G M G S d M c s c M c M d M G s G M G s A *custos A
+*clefF4 *k[b-e-] M BB - M BB - M r M BB - M C M D m : E - U E - M E - M r M E - M F M G M A - M F M E - M D \ s E - M BB - M C s D s D M r M D M G M G M G M F # s G M r M C M F *custos F
+*clefC4 m D m E m G m : F ## U F M G M A m G m B M A M A s B M A m B m c M B M : A m F m E m F M E L F ## / =||
+*clefC1 *met(C) s b M : cc m b s a M : b m a m g m f M g s a M r M dd M b M g \ M : cc m b s a s b M r M ee *custos cc #
+*clefC3 s e M f M : d m d M d M c \ s e M d M e s e M c \ s d M A M A M : e m e M A M : c \ m d m e m f *custos e
+*clefF4 s D s G s C M : F m F s E M r M E M C # M F M E M AA *custos D
+*clefG2 M r M dd M ee M cc s ee s dd s r M r M g M a M f M : a m b M cc M a M b M : a m g s g M f S g ==
+*clefF4 *k[b-e-] M G M F s G s r M r m G m G M G M F M F M E X# s F S r s r M r M BB - m D \ m E - s F M E - M D \ s E - M D \ s E - s F S BB - ==
+*clefC4 M E s c M d M c M : A \ m G M F s E s : D M C s D s A s r M r s A M D M A \ M D M A \ M B *custos c
+*clefC4 s : c M B s A s G M r s c M B M : A \ m G M F M E s D s C s r S C s F s D s : A M A \ *custos E
+*clefC1 U a U b m : cc u b u a U g \ M f m e m : e U f m g m e m f m g m g M c M d S a L a =||
+*clefC2 m a m g M a M d s e M d S e ==
+*clefC2 M e \ M f s e M r M e \ M f M e \ M d M : f m g m a m b s cc M r M cc m cc m b m a m g M f M d s e S e ==
+*clefC3 *k[b-] M r M : e m e M e M f M e M d M e M f m e m d M c \ s d m c m B - s c M r M : c \ m c \ M c \ M d M c \ M d M c \ M : d m e M f M e S e ==
+*clefG2 m cc m b \ M a M cc s b M r M cc M cc M cc m b \ m a m g m f M e s a M g # S a ==
+*clefF4 m D \ m E M F M D \ M A M r M G M F M F [ s BB s C ] S F s r M r M E M F M D \ M G M C \ M F M F *custos C
+*clefC2 s d M e \ s d M r M e \ M g m f m e \ M d M : g m f s f m e m d M e \ M g s : a M b S a M r M A *custos B
+*clefC3 M e M c \ M d s c M B M c M A s c s G M r s c M d M B M c s d s c M r M d M e *custos f
+*clefC4 s r M r M e s e M r M : c m B M A \ M : d m c M B s c M B s c s r M r M G M G M A s B - M r m A m G *custos A
+*clefC1 *k[b-] M : g m a m f m f M g m a m : g U g m cc M a s g m r m c m : e U f m g m g M a S g m r m cc s cc M cc M : g m g M a *custos a
+*clefC3 M g M e s d s c M : B m c M d M B M c \ M A s e M A s a s g M f M : e m f s g s g *custos e
+*clefG2 M b \ s a M g M a M : cc m cc m dd m dd s cc M dd M ee s ff s ee M r M b \ M b \ M b \ s dd M a M b *custos cc
+*clefC3 s B *met(C.) s A M r M e M e M e s e M e s e M e s e M e s c M c \ M ~ d s ~ B s A *custos c
+*clefC3 *met(C) L r s r M r M A M A s c M G M c \ M d M e M e M : f m e M d M c \ s d s r M r M c \ M d M e M A *custos d
+*clefC2 U g U g m a m e M f m d m e m : c U d m e m g M f M e m d U d U d m e m c M f M e M c M f M f *custos f
+*clefF3 *k[b-] s r m D m : E - U D m E - m C m : BB U AA U BB U C m D m D s F M D S G s A L r S r s r s : G M G *custos E
+*clefC2 *k[b-] *met(C) s d [ s e s f ] S g s r M r M g M c M e M : d m d M g M c M r M d s c M c s a M a s b X# M cc *custos g
+*clefC4 M : c m B M A M G M A s F M E M A M G # M A M E M c M B M A \ M G # M A M E s c M B S A S G ==
+*clefC1 m a m g m a m a m g ## M a s r M r M : cc m b M b M a M a M g M a M r m r m a M f M e m f m a M : b ## M a m a U f U g *custos a
+*clefC4 *met(C) L r L r s r M r M C M G M A M F M G s A s G M r s c M c s c S F M r M : c m c M B *custos A
+*clefC3 m g m g m d M a U g U f M e M : f ## m f M : g m f ## m g m e M f ## M : g m g M : a m g m e m e M d m c m : c U d *custos e
+*clefC2 M g M a M e \ M g s a m g m f S e ==
+*clefG2 M cc M cc M cc M dd s cc M b \ M cc s ee M dd M : cc m dd M ee M dd M : ff m ee M dd s cc M b \ s cc s dd *custos g
+*clefC3 *met(C) M : G m A M B M c M d M e M d M c \ s f M e M e M f M g M f *custos e
+*clefC1 *k[b-] M : b - m cc M : dd m dd M b - s cc M : b - m cc M dd M d m f m g m a m b - s cc s : a s dd M dd M cc M : dd m cc *custos cc
+*clefG2 m ff m ee M dd M cc M dd M b \ M cc M b \ M : cc m cc M b \ M b \ M a M a s g # s : b M b \ *custos b
+*clefG2 M dd M cc M r M cc M ee M dd M : ff m ee M dd M cc M cc M b \ S cc ==
+*clefG2 s r S cc s b s a s g s f s e s : g M g M a M cc M b \ s a m g m f s g S a ==
+*clefC3 M d s e M : f m e M d M c \ s d M c \ M : c \ m d M e M e M e M f s d M c \ M d s d M e s d M e M e *custos c
+*clefC4 *k[b-] M d M A \ M d M G \ M : c U B - ( U A \ ) m G m A M : B - m c s d s c M G M : B - m c s d M c M c *custos A
+*clefC2 s : b M g s a s g s b s cc s a s g s f s : e M f s g s c s B s c s : g M e \ s f *custos g
+*clefF3 *k[b-] M c M C s r M r M G s : A M : c m c M B X# M c M C S G S r s C s D s F M F M E *custos D
+*clefC4 *met(C) s A M B M c M d M e M c s d M c M B m A m G M A \ M B s c M B s e M d s e *custos B
+*clefC3 M d M B M r s c M B M A m c m c M G m B - U A U G m A m G m A m B M c M d M B M c M A M e s d M c M g M g M g *custos f
+*clefG2 M : dd m dd M dd s cc M cc s cc L r M r M : cc m cc m cc m cc M dd M b \ M cc s cc M cc s b M a M cc M cc M b \ *custos ee
+*clefC4 *met(C) L r L r s : c M B M A \ m G m F s G M A \ M F S c s F s r M r s d M c M B m A \ m G \ s A M B M G *custos d
+*clefC2 *k[b-] *met(C) M r M d M g s a m a m g M f M r m : f U g U a U b m a m a M b m a M b m a *custos a
+*clefC3 M e M : f m e s e s d M c \ s d s r M r s A M G M c \ s d M e s f s e s r M r s A M G M c \ M d M e M c \ s B S A ==
+*clefC4 M D M A s r L r M A m G m F M E M : A m A M A M F M B L A =||
+*clefC4 M c M G M c s c M B M : c m B M A \ M G s d M c M C M F M G s A M F M E m D m E m F m G m A \ m B s c M B s G M r M D M G s G M F # M G M G *custos E
+*clefF4 M D \ M E M C # M D M C M D s AA L r M r m F m G M A M F M r m G m A M B s G m F m G M A s F *custos E
+*clefC3 M g m a m a m : f U f m e m e M d m c m c M d M e M B M c M G M c s r M r s c M G M d s d M d s c ## s r M r M : e m A *custos e
+*clefC2 *met(C) S r M : a m a M a M a s g s f M e \ m g m g M g M a M : cc m b *custos a
+*clefG2 M a M g M f s ff M ee M : dd m ee M ff M ee M cc M : dd m cc s cc M b \ S cc s r M r M cc M cc *custos b
+*clefG2 *k[b-] m cc U cc U cc m cc m b s a M a s r s dd M dd M dd s ee m ff M cc m b M : a m dd m cc ## M dd m cc ## s dd s r *custos cc
+*clefC3 M c \ M e M f s e M d s e M g M e s f M : e m d s d M c \ s d M g M c s d s e s d M r M B s d *custos d
+*clefC2 m c U B U A M B M c M c M c M : cc m cc M b M cc M cc m b m b M : a U g U f M g S a s r S r s r M r M : a m a M a M b ## m a *custos d
+*clefC1 *k[b-] *met(C) s r m r M b m a m g m f ## m g m e s r m g m f ## m g m g M e M e m a m b M cc *custos cc
+*clefC3 *met(C) s : a M g M f M a M g M f M e m d m c \ M d M e s f s r M : g m g M f # M g M e *custos d
+*clefC4 M A \ s G M E M E M F M C s G M C s F M E M F M C S D S A ==
+*clefC4 s c M B M : c U B ( U A \ ) s G M r s G m F # m E M F M F s G M : G m G M G M G s c s B s A s G M r M d s d M A \ M d M c M A \ s c M : B U A ( U G ) *custos A
+*clefC2 *k[b-] *met(C) M f M f M g M : a U g U f m e m f m g m d M f M e s d M r S r s r S r S r m r m d m f m : b U b m cc m a m a m cc *custos b
+*clefC3 *k[b-] s r *met(3) M d M c M B m f U e U d m c m d M e M d M d M c ## s d M r M f M f M g M f m e m d M e M d M A M A *met(C) M r *custos c
+*clefC4 s : e s f m e m d M c M B s c M d M d s e s d M r s A M B M c M d M e s e M d M e m d m c M B M G *custos A
+*clefC2 M cc M g s : g M f M e \ M : d U c U B M c M d M f M g M c M e \ M : g m f M : f U e ( U d ) M e \ M f M d *custos B
+*clefC4 M A M : c m B s A M A s D s A m r m d m c m B M A M G ## S A S E m r m A M A m A M A m d s B s E S F s E s r s r *custos c
+*clefC3 M c M r M e M : f m g m f m d M : c m d M e m d m d M : g m a m g m f s g M e M r M d M : e m e m A m B *custos c
+*clefC1 m e m e m f m f M e s d s r M r s a M g m f M c m d M e M e M r m r m e m f m d M e M d M r M r M a m f *custos e
+*clefG2 m r m ee m ee m b U cc U dd U ee U ff m gg m gg m r m gg m : ee U dd M : cc m g M r m r m cc m cc m ff U ee U dd U cc U b \ m : a U b *custos cc
+*clefC3 m d m e M f M d M e s d M c \ M g s f [ s e s d ] M c \ M e m e m d M c \ m B m G M A M B M c *custos A
+*clefC4 *k[b-] M G m A \ m B - m c m A \ m B - m A \ m G m F s G S F ==
+*clefC3 M G M G S F s r [ s F s A ] M : c \ m c \ M B s e m d m c \ m B \ m c \ m d m B \ M c \ M d M A M d M c \ m A m B m c m d m e m c \ M d *custos B
+*clefC3 *k[b-] S : c s r M r M c \ M f M e M f M d M c \ s f M f M d M d M c \ M c \ *custos A
+*clefG2 s ee M dd s cc s b M r M ee s ee M ee M : ff m ee M : ee U dd U cc M dd s ee L r M dd m dd m dd M ee M ff ## M gg M ee m cc m cc *custos b
+*clefC4 s A s F s G S C s r s c s A s B S c s B S A s G # S A s r s A s F s G S A s G S G s F # S G ==
+*clefC4 *k[b-] M F M c m A m B M c m c M c M d m B m A m B M A L B =||
+*clefC3 M : e m d m e m c \ s d s c s r s c M c \ M c \ M d s f M e M : d m c \ m A m B s c m B m A M B *custos c
+*clefC3 *k[b-] s c M A s c m B X# m A s B - M c M G M : c m c M d M e s f s e M r M G M : c \ m c \ M d M e s f s c s r s B - s A s c *custos d
+*clefC1 U ee U dd m cc m cc M b m a U ee U dd m cc m cc M : b m b m cc U b U a m g ## m a U b U a m : a U g U g u f u g *custos a
+*clefC2 m d M e m d M c m g m G M d M G S r M r m r m cc m cc m b m a m g M cc m b m : a U a m cc M b m r m g m : cc U b U a U g M f *custos g
+*clefC2 *k[b-] s d M r M g M f M d s e - S d M r M G M A M B - s c M B - M A M : d m e m f m g s f M e M d M c *custos d
+*clefF4 s : C M BB s AA S GG S r s r M r M GG M AA M BB s : C M C s AA s AA S GG S C ==
+*clefC3 m c m d M e m d m e M f S e M e m : g U g m f m e M d m g m g m : g U g m f m e M g m g m g m : g U g *custos f
+*clefC3 M d M e s c S d s r S e s d s e s e s : f M f M e M d s c M c \ M : d m c \ m B m A s G *custos d
+*clefC3 *met(C) S r M r M : G m A M B M c M d s G M r M : c \ m d m e m f M g s c M B *custos c
+*clefG2 M r m cc m dd m ee M cc m a m : b U a m b m cc s dd L ee =||
+*clefF4 *k[b-] M r M C s GG M C m C m C s F M c M F m F m A M B s F M BB M BB m FF M C m GG s D s GG s r s r M r M G m F m E *custos F
+*clefF4 s E S AA M r M : D \ m D \ M D \ M A s AA M AA M : D m C s BB s : AA M D \ M F M D \ s E S D ==
+*clefG2 *k[b-] s a s cc M dd M dd s g s a s b - s a s g s f s a S cc s a s b - s a S g S g # ==
+*clefG2 m ee s dd m cc m b \ M a M b s a M r M dd M ff M ee M : gg m ff M dd M ff M ee M dd s cc *custos dd
+*clefG2 *k[b-] *met(C) L r S r s r S g [ s a s b - ] S cc S dd s cc [ s dd s cc S dd ] [ s ee s ff ] *custos ee
+*clefC3 *k[b-] s A S G s ~ F S ~ A S : c S A S B S : G ==
+*clefG2 *k[b-] S : cc s a M b - m a m g M a M f s : g m f # m e s f # S g ==
+*clefC2 M g M g M g M a m g m f M e \ s g M : b - m a m g m f M g M f # s g S g ==
+*clefG2 M a s b S r M r M dd M gg m gg M gg m ff m ee m dd m cc m b M a s g m r m cc m dd m dd m : ee U ee m ee m dd *custos cc
+*clefC3 *met(C) s : G M A M B M : c \ m d s e m d m c \ M d M c \ s f s : e M A M d m c \ *custos B
+*clefC3 *met(C) L r s r M r M G M c \ M d M e M : g m f M e s d M : c m B s G s r M r s g *custos f
+*clefF3 M c M B M A M G M A s E M A M E M G s D M E s F S E ==
+*clefC4 [ s E s D ] s G s r M r M B m c m d m e m c m d m c m B m A \ M : G m F M E M E M D M D m E m F m G m E *custos D
+*clefG2 s : cc M dd M ee M ff s gg s ee M dd M cc s b s : ee M dd s cc s : b M a s g s : gg M ff s ee s dd *custos cc
+*clefC2 M e \ M d M e M r M e \ s : a M g M f M d S g s r s a s a s g s f s a s a s g s g s f *custos g
+*clefC3 s r S e s d s c s B s A s G s : c M B s c s d S B S A ==
+*clefC4 *k[b-] M r m r M d m c m e - M d m c M d M G m A M F m E M F M r M G M G M B ## m c m c M c S c s r M r M F M : F m B m A *custos G
+*clefF4 *k[b-] L r L r L r M r M F M D \ M F M BB - M BB - M C M D M BB - M C s FF M r M F M E M D \ M C *custos C
+*clefC1 *k[b-] m e m g m : b U cc m b m b M cc M a M r m r m cc U b U a U b U cc M dd M b m r m cc U b U a U b U cc s dd M dd s b s a M r *custos g
+*clefC3 [ S A S A ] [ S G S A S c ] [ S G S A S G ] S A [ S G S A L G ] S A [ S G S A S c ] [ S c S B S c ] [ S A S A ] *custos G
+*clefC2 M a M a s g s a L r S r M r s g M e \ s f M e \ M a M : g m g M a M : e \ m e \ m a m a M a *custos a
+*clefC4 s : d s c S B *met(C) S A L r M r M G M G M F s G s A s G s r M r M d M : e m e M e M d M c M B M c M c M c *custos c
+*clefC4 M : e m d M c M c M : d m c M B M B M : c m B s A M : B m A \ M G M G s A M r s c m B m A \ s B S A ==
+*clefC2 M : f m g M a M g s g M r s g M g s g [ s a s : g ] m f m e \ s f S g ==
+*clefC1 *k[b-] s f M e m f m g m a m b - m cc m a s dd M cc s : b - m a m g \ S a ==
+*clefC3 U e U f M g m e m c U c U d U e U f M : g U f ## U e M f ## s g M r m r m : G U A U B U c M d m B m G m : g U f *custos e
+*clefC4 M F M E s F s C s r M r s c M B M A \ M c M : G m F M E M F m C m D m E m F *custos G
+*clefC1 M a M g \ M a M dd M : ff m ee s dd M : ee m dd M cc M cc M : dd m cc s b M e M cc M dd M b M a *custos cc
+*clefC3 *k[b-] *met(C) s : d M d M : G m A M B - M c M d M B - s e - s d M r s d M d M A M B - s c s d *custos d
+*clefC2 *k[b-] m d m f m d m a U g U f m e M f m e m f m a m f m : f U f m g U a U g U f U e \ M f m g m g m f m : a U a *custos g
+*clefC4 *met(C) s c s B s A M B M c s A s B s c s d s e s d s B *custos d
+*clefG2 M cc M cc M g s a m d m dd M b M ee m r m cc M : ff m ee m gg m ee m dd m dd m r m ee m ff m ee M dd m cc ## m dd M : dd m cc *custos cc
+*clefC3 *k[b-e-] m g m f m e - m d M e - M : e - m e - M c \ m f m e - m d m c \ M d M : d m d M B - m e - m d m c m B - s c M f s B - *custos g
+*clefF3 *met(C|) S r s r M r M G M : E m D m E m G M D M G M G M : E m D m C m E M D M G s C *custos BB
+*clefC2 M f s e S d M r s c M d s e M A M : d m c M d s B s e S d ==
+*clefC1 s a S r M dd M dd M dd M dd m ee m dd s cc M b s a M r M dd s dd s dd M r s a M g # \ s a M b s g M e m a m b *custos cc
+*clefC4 *k[b-] M : c m B - M : A \ m G \ M F s c M B - M c M G M A M G M F M E s : F M E M F s A *custos G
+*clefC3 M : d m c \ M : c \ m B m B m A s c s g M e M f s d M G M A M B M c s A S G ==
+*clefC1 *k[b-e-] s g M f M a s b - M a M : cc m b - m a m g \ s f M f M f s cc s f S r s r s cc s a M b - M f s g s f s r s f s d M f *custos cc
+*clefC3 *k[b-] M f M : c m c m d m c M B m A m : e U e m c M f m e m c m : e U f m g m g m : c U d m e m e *custos f
+*clefC1 S d s c M r M g \ M g \ M g \ M a s cc M b M : a m g \ M e M : g m f M d *custos f
+*clefC1 M cc # M cc s dd S b M r M g \ s a S g S r M a M b M cc M a M b M cc s dd M cc # M : dd m dd M cc M : b m b *custos a
+*clefF4 *met(C) s C M F M G M : A m G M F M E s D s C S r M r M GG M C s C *custos BB
+*clefC3 M c M B s c M r M g M f M e M d M d S c ==
+*clefC1 *met(C) L r S r s r s b s cc # M cc # s dd M ee s ee M ee M e M : g m e [ s a s g ] s a M r M a *custos a
+*clefC2 M f s g M : a m a M d s g m f m e \ M d s e M d M e s g M g [ s g s a ] M g M : g m f m e m d s e *custos g
+*clefC1 M c M c m e m f m g m a M g s : f m r m : a U b M cc U a U b U cc U b U a U g \ M f m e m : g U f U e U d m c *custos c
+*clefC2 m r m f m e m e M a M g ## M r M a s f ## s g M g m g m g M a M g m e m e m a m a M g ## M a s r s a M f *custos e
+*clefC3 *met(C) s r s e M d M e m f m e s d M c \ s B s r M : e m e M d M e M f m e m d s e M f *custos e
+*clefC4 M A \ s D s r s G M C M : F U E ( U D ) M C s D s G M r M C s F M C M C M : F m E s D s C s r M r M C *custos F
+*clefC2 M cc m cc M a m b - m a m : f U g M a M a m r m a m f m g s a M r m r M a m g M cc M b M b s a s a m r m f m e *custos d
+*clefF4 *met(C) s r s C M C M D M E M F s G M D \ M G M G M G s E M C M E M F s G M F # S G S r s r M : C m C M C *custos AA
+*clefC3 S G S A [ S G S A S c ] S c [ S c S B ] S c [ S c S B ] [ S c S d S c L d ] [ S c S d S c L d ] ==
+*clefC1 M a M : f m e M d M c M d M e s f S e s d M c M : e m f s g M f S g ==
+*clefF4 *k[b-] m E m C m D \ m E s F M E S F L r M r s F M F M F M F M BB - M BB - s C M r M F M F M F M BB - M BB - *custos C
+*clefC3 s A M r M d M f M g M d M e M f s g M : f m e s d M c \ s d M r M a M a M d M e *custos f
+*clefC2 *met(C) s r s e s a M a s g ## M g ## s a M e s g M r M e s a M d M : g m g s cc M b M r M d s e *custos f
+*clefC1 M a M cc M b m a m g \ M a M a M b s b M b s cc s dd s g s r M r M e M f M g M : a m g \ m f m e m e U d ( U c ) M d *custos d
+*clefC4 *k[b-] M : B - m B - M B - M G [ s B - s A ] s G s d M e - M e - M e - M e - s f s e - [ s d s c ] s B - M r M c M c M : c m c M B - M c s A M G s E - *custos F
+*clefC4 s B M G M G M c M c M B s A M G # M A \ M B M c M A \ M B M c s d M c M : d m d M c M : B m B s A *custos B
+*clefC2 M g M f S e S e == *met(C) s g m g m g M : a m g M f M e \ M g M f M d M e s g M g *custos a
+*clefC4 *k[b-] m A m A m G m G M F ## M G M r M G m F m E - m : B U B m B m G m A - m F M G M C m r m c m : c U d m B M B *custos A
+*clefC3 *k[b-e-] M : f m g M a - m g m f s e - M r M d M c \ M d M e - M f M g M e - M d M g M f M f M e - M e - *custos d
+*clefG2 M d m FF M ff m cc m ff m ee m dd m dd M ee M ee s r M r m r m g m : a U a m g m a M b m b m g M dd m b M g m f ## *custos g
+*clefC1 s r M r M d M : g m g M g M f M e M d M c M g \ M a M cc M cc M b s cc M r s cc M b s a *custos g
+*clefG2 m cc m cc m a m dd M cc ## s dd s r S r s r M r m r m a M cc M b M a M g ## M a m r m ee m ff m dd M ee m a m dd M cc ## M dd *custos a
+*clefC4 M G M G M C M F M G M C s c s B - M c M G \ M A \ s G S C ==
+*clefC3 s g M a s g s r s a s : g M f # s a s g s f s e s d M : g m f m e m d m c \ m e m d m c \ m B m A m G # m A m B m c *custos d
+*clefC1 *k[b-e-] M ee - M dd M cc M cc S dd s dd M r s d m c m B - M c M c s d s r s cc M dd M dd s cc s b - s cc M dd M dd s cc s b - *custos b
+*clefC2 *met(C) s r M r M c m d m e m f m g M a M g M : e \ m f s g M r M a M a M a *custos f
+*clefG2 M cc M b \ M cc m b m g M a m r m ee M ff M ee M ff m ee m cc M : dd m cc s cc M b \ s cc *custos cc
+*clefG2 M : cc U ee U ff M gg m ee U ee U dd m cc m a m ee U ee U dd m cc m a M r M ee s dd s ee m r M ff m ff M ff M ff m r m dd m dd m a M b - *custos a
+*clefC4 M : d m c M B s G s c M B M c s c M B - M A s A s G M F # M G M G M B M d s : e M d s r M G m A \ m B M c M c *custos c
+*clefC2 M d s e *met(C) s e m r m g m b m b m cc m cc m cc m cc m cc m cc m cc m cc M cc m g m g M f *custos d
+*clefC2 S g S g S g s r [ s b s a ] s : a M g s a s a s f s r S a s a s cc s a s a L a ==
+*clefC4 M A \ M : c m B M G \ s A s G S r s r M r M D M E M : G m F M D s E s D s r M r M G M A *custos c
+*clefG2 *k[b-] M : ff m ee s dd M dd m r m dd m gg m ff M dd M ff M ee m dd M cc m cc m : b ## U cc M dd L dd =||
+*clefC4 *met(C) s G M G M G M A \ M B s c M B M d M d M d s B M G M B s : c M B s A M : B m B M B M B s c M A \ M A \ *custos G
+*clefF3 *k[b-] m r m A m B m c M d m r m c M B M A *met(3) M F M D M E s F M G M F M F M D M G s D L G =||
+*clefC2 M a M g s a M f s a m g m f s e M r M a M a M g M a s g M f S e ==
+*clefC3 m c m B s : c m B m A s : B m A m G M : A m B M c # \ s d M c \ s : f m e m d L e ==
+*clefC1 *k[b-] M g s f s r m r m : cc U cc m f m a m g M cc M f M r m r m : cc U cc m g m a m g M : f m g m e m c M g M c s r *custos cc
+*clefG2 *k[b-] m b m : dd U dd m ee s ff s r S r M r m r m dd M cc M b s a L g / =||
+*clefC3 *k[b-e-] M d M B - M c \ M d M e - M f s e - s r M r M B - M c \ M d M e - M f m : g U g M g M g M g M f # s : g m f m e - M f nX M f M b - M b - *custos b
+*clefC2 M f M g s a M g s a M a M g s a m g m f M e \ s d M c s d M a M a s a S a s r S a *custos b
+*clefG2 m ee m dd M ee M dd M r s cc M a M b \ M : cc m cc M dd M b \ M ee m dd m cc m b m a M g s cc M b \ s cc M r M g M b \ M cc M dd M b \ s : cc M b \ *custos g
+*clefC1 *k[b-] s dd m b m cc s ~ a M b ## M cc s b M a m a m b m cc U b U a m g m a m b M a m g M a M r s r s cc s b M a M r *custos b
+*clefG2 M dd s ee M r M cc M : cc m dd M ee s dd M cc s dd s r *custos ee
+*clefC3 M e M d M c # \ M d M c \ M d s e M : d m d M d M d s c M B M d M : e m d M c \ M c \ M d M c \ *custos B
+*clefC3 *k[b-] m c m d M B M A m r m A M A m A m G m G M g m f m g m g M g m e M f m g U a U g U f U d m e m e *custos f
+*clefC3 *met(C) s e M A s e M c \ M d M e s A M B M A s d s c M r M c \ M d M e s : f M e M : d m c \ *custos A
+*clefC4 S G s r M r M : C m D M E M F M G S C S r s C M C M D M E M C M F M G s A M r M F *custos F
+*clefC3 S c s r s G s : A M B S c s d s d s e s r S c s A s d M c m B m A s B M A s f M f M e m d m c \ s : d m c m B S c ==
+*clefC2 m g U f U e M d m r m f m g m b - M a m d M f m e m f U e U d M c M r M g m a m cc M b M cc M r m r m g m : g U f *custos e
+*clefC3 M B M c s d s c M r M c \ M f M e M : f m f M e M c \ M d M e M r M A *custos c
+*clefC4 *k[b-] *met(C) L r S r s : G M G M : D m E M F M G s A M G M B - M G M : B - m A \ s G M C *custos G
+*clefC3 M e M : f m e M c \ s d M c \ M A s c s G S c M r M d M d M d M c \ M : d m c \ M A M B M c s A S G ==
+*clefC2 M g M : a m a M a s g M f M g M g s e M f M f M : e \ m e \ M a s g M e \ M f M f S e S e ==
+*clefC1 s r s g M g \ M g \ s a M g \ M a s f s e S r M r M a s dd M cc s b s a M g \ S a *custos a
+*clefC4 *k[b-] M A m F m G m A \ m B - M : c m B - m A m G s A s G M F M C S D S G ; ==
+*clefC4 M F M G M A M F M : c m B M A \ M A \ M G M C s G s F s C S r M r s G M A M F M G
+*clefC1 *k[b-] m : cc U cc m b m b m a m a m f m d S dd L b =||
+*clefC3 M r s a M g M f m e m d M e s g M f S g M r M g M a M g M e s f M e *custos e
+*clefG2 *k[b-] M : a m g s g m f # m e s f s g s r S g S dd s : ee M cc s dd M ee M ff s : gg M ff S ee s dd M r M dd *custos dd
+*clefC1 s r M r s b - M f s g S a s g M a s cc M cc s a s cc s b s a M r s g M g M f # M f S g s f # ==
+*clefG2 M dd s ee M dd s ee m dd m cc s b M r s ee M ee M dd M : cc m a s dd M cc s dd S r M r M dd M dd M cc M : ff m dd M ff s ee *custos dd
+*clefC1 *k[b-] S r M f M b m a m : cc U b U a U b s cc M r M : cc m b M a m a m b m cc m cc s a s g m a M g m f ## L g =||
+*clefC4 M : A m G M F M E M G M : D m E M F s C M r M D m E m F m G m E m F m E m D m C M D M F *custos E
+*clefG2 M cc M dd M ee [ s ff s ee ] M dd s ee s r M r s cc M b \ M cc M cc s dd M g M cc M b \ M a m g m a m b m cc *custos dd
+*clefG2 *k[b-] m ff m dd m dd m ff m ee - m dd M cc M dd M r M r m r M gg M ff m ee M : dd m cc M b m a m : b U b m a M dd s dd s r *custos dd
+*clefF4 *met(C) s G M F M E M D M C s G s C M r M E m F m G m A m c s G M C s F M E s F *custos C
+*clefC4 M e s f M e s f M r M c M : A \ m B s c s r M r M f M : d m e s f s r M A \ M B s c M B s e s d s c m B m c M d m G m A *custos B
+*clefC4 M c s G M G S A M D M F M E M F s C M : D m D s A M r s A M G s A M E M E M F M E *custos F
+*clefG2 s cc M b \ s cc M r M g M : cc m b \ M cc M dd S ee S r *met(C.) M ee M ee M dd s ee M r m cc m b \ *custos a
+*clefC3 S r M r M G M A M B M c \ s c M B M c \ M d s e S r M r M g M f M d M : e m e M e M d M : f m f s e S r s r M r s d M d M e M f M g M e M f M f *custos e
+*clefC2 *k[b-] *met(C) s r s d s a M b - M g M a M b - m cc m b - m a m g M f M g M c M d m e m d m c m B - *custos A
+*clefG2 S cc M r M gg M ee M ee M : ff m ee M dd M dd s cc M a M b S cc M r M : ee m dd M cc M b \ M : a m g *custos g
+*clefC4 *k[b-] s A s G M r M A \ M c M G M B - M B - s A s G s G s D s F s C s G M F M F s E - s : D M D S G ; ==
+*clefF3 *k[b-] *met(C) L r M r s d M c ## M d s G M F ## s : G m D m D m : B U A m : G U F M E - M D *custos D
+*clefG2 *met(C) L r L r s ee M dd M ee M a M ee M ee M ff M ee M : cc m dd M ee M a m a m b m cc m dd *custos ee
+*clefC4 *k[b-] m F ## m G m B M A M G M r m r m G m : G U A m F m F M E s F M r m r m F m F m G M A M B m F M G M c m B ## M c M d M e *custos c
+*clefC3 *met(C) M : d m d M d M d s e s A M c \ s c M B s c M : e m e M e M e s f M e s c M A s B M G M : c \ m B M B M c \ *custos d
+*clefC3 *k[b-] M B - M G m A m B - s c M B X# s c s r s G M d M d M e M c \ m d m c \ m d m e M f m e m d M e M f s g M a s d M e - s d M G M g M g M f # *custos g
+*clefG2 s g M a M cc M : dd m cc M b \ M cc M b \ s a M g s a M r M ee s ff s ee M dd M cc *custos b
+*clefC2 M : a m g M f M c M d M e M f M : a m g M g M a m g m f M e \ M d \ *custos c
+*clefF4 m C M BB M : AA m BB s C M r m GG m AA m BB m C s D M C # s D M r s G M F M : E m F s G m D \ m E m F m G *custos A
+*clefC2 M A M B M c M d S e ==
+*clefG2 M dd M b \ M : cc m dd m ee m cc M : dd m cc s cc m b \ m a M b \ m g m a m b \ m cc M : dd m cc s cc M b \ S cc s r *custos cc
+*clefF4 *k[b-] m : D U C M BB M AA M FF s C s FF M F M D M G m E m F M D M C s r M r M G M F M G m F m E M D M C m AA m BB M GG M FF *custos C
+*clefC1 *k[b-] M : b - m b - M a s g s a M r M : dd m cc M : b - m b - M a s g S a M cc M cc M a M cc M b - *custos a
+*clefC3 *met(C|) S A S c S c S c S c S c S c S c S c S c [ S c S B ] *custos c
+*clefG2 M g M g M r m r m g m a m g m f m e M : d m e m f ## m g m a M g m f ## M g m r m dd m : b U cc m dd m dd *custos ee
+*clefC3 *met(C) s c # s d M : e m e s e s r M r s g m f m e m f m e m d m c \ M B M c M : f m f *custos e
+*clefG2 s dd M dd M ee M cc M cc s dd s ee M r M g M a M b m cc m dd m ee m ee m ee U dd U cc m b m a M b M a M r m r m dd m b m a *custos b
+*clefC3 *k[b-e-] s r M c s f M f M : g U f ( U e ) s d M r s e - M d s c S d ==
+*clefG2 M ff M dd s gg m ff m ee s ff # M dd M : ff m ee m dd m cc s : b - m a m g M a M f M g M cc s a M a s ee M ee *custos ff
+*clefC2 M : g m a M b M a M g M r M g M a M cc M b M : g m f M d \ S e ==
+*clefF3 m : C U D m E m F M C m C m D m E m F m G m E m F m G m A m B M c m B m c s d s c s r s r *custos G
+*clefC2 *met(C) S r s g M f M e \ M f M g M e \ M f M g M e \ M d M e s : e M c s d M f M a *custos a
+*clefC1 *k[b-] m dd U cc U b m a m d m r m dd m cc ## m cc m dd U cc U b m a U g U f M e M f ## m r M a M cc m b m g m a *custos b
+*clefC3 *k[b-e-] L r s r M r M e - M d M c \ M b - M a - s g s f M e - M d M e - M d M c \ s e - M d s e - s r s f s d M f M B - *custos c
+*clefC2 M g # M a s a M g # s a L r M r s a M g M a M g S f S e ==
+*clefC2 *met(C) S e s g s a s : g M g s a s g M f M : a m g s g M f S g s r *custos g
+*clefC3 s f M e s f s g s c M r M d M e M f M : g m f M e M d s d M r M : d m c \ s c M B M c *custos d
+*clefC3 *met(C) s r M r M : A m d m c U c U d m e m f m e U e U d m c m d M r s r m c M c U B U A *custos B
+*clefC4 *k[b-] s F M r M c M c M B - M c M A \ M G M B - M A M F s G S F ==
+*clefF4 s A s G s F s E s D M C # M D M C # M D s AA S D ==
+*clefF4 *met(C) s D M : G m F m E m D \ M : C m BB m AA m GG s AA S GG S C s AA M GG s G *custos D
+*clefF3 *k[b-] M : c m B - s A M G M A M B - M F \ M r M D s : A M A M A M E M F M D S E ==
+*clefG2 M dd s cc M b \ s cc M r M gg M ee M ff s gg M cc s ff M ee M dd s cc M b \ s cc M r M g *custos a
+*clefC2 M f M g s f S e M d M e M c s f M e \ s d M c M : g m f m g m e \ s : a M g *custos f
+*clefC2 M : a m a M g s g M a s g M r s a M g M f M e \ M : f m f M e \ M : a m a m a m a M a M g M g s g M a *custos g
+*clefC2 *met(C) M : e \ m e \ M e \ M e \ M f M e \ M f M g s a M : e \ m f M g s a M g M a M g *custos a
+*clefC2 M g s a M r M a M a s a M g s a S a ==
+*clefF4 M F M F s G s E s C s D s E s r M E M F M G M E M F # M G s A M G M : A m A M G M G M F *custos E
+*clefC2 *met(C) L r S r s r s g M e \ M c M e \ M f M d M d M c M : B U A U G M : g m e \ s g M f M g M g *custos e
+*clefG2 M dd M ee M a s dd m cc m b \ M cc M b \ s a M g m a m b m cc m dd s ee M dd S ee s r M r M gg *custos gg
+*clefF4 M : C m BB M GG M BB s AA M : C m BB [ s AA s GG ] L C ==
+*clefC1 s e s f s d S : g s r s cc s dd s dd S ee s dd s cc s dd s b S : a s r s cc s a s b S cc s b s ~ cc S ~ a S b ==
+*clefF3 *k[b-] M F m F m F m : D U E M F m BB m D m : G U F m G m E - M D m r m D m D m D m : BB U C M D L G =||
+*clefC4 s F M G M C M c M A \ M A \ M e s c M d M A M A M F M F s G M E M E *custos F
+*clefC1 *k[b-] *met(C) s d S f S : g S b - S : cc S a S : f s b - s a s g s a [ s f s : g ] M f L g \ ==
+*clefC1 M a s g M f # s g M f s g s f M e M r s b s a m g # m f # s g # ==
+*clefC1 *k[b-] M g s f M e S f S r s r M r M f M b - M g \ m a m g \ m f \ m g \ m a m b - s cc M b X# *custos cc
+*clefC2 M r M cc M b M g s a s g S g ==
+*clefC1 m g ## m g M : a M b ## M a m g ## s : a M a m cc m ee M b M cc m r U a U b m cc m a s a M a M r M a s : a M cc ## M dd *custos a
+*clefF4 M G M E M F M D \ m E m D \ m C m C M BB s AA m A M G m F M A M G M F M E M D \ M GG S AA S D ==
+*clefG2 *k[b-] s ff s r M r m r m ff M : ff m dd m : dd U cc m b m g s dd L b ## =||
+*clefC1 *k[b-] M r s cc M cc M b - M a M g \ M : b - m a m a U g \ ( U f \ ) M g \ M g \ S a S r s r M r s cc M b - s a *custos g
+*clefC3 s e M r M d s d m r m g M a M f M g m e m e M f M d M r L r s r M r M d s d s r S r m r m f m e m d M c M d m e *custos c
+*clefC3 s c M B s e S d s r M e M c \ M : f m e m d m c \ M B M : e m d m c m B M A s d M : e m d M c M r M a M f M : g m f *custos g
+*clefF4 *met(C) L r s r s E M E M E M : F m E M D \ M D \ M : E m D \ s C s BB s AA s r M r M D \ M E M E s F *custos D
+*clefF3 m F m E s F s C s : G M A S G s F s : C M E s D s AA S r s F M F \ M F \ s G M F \ *custos D
+*clefC1 *k[b-] m dd m a m b m a M g M f ## M r M dd M ee - M : dd M cc m b ## M cc M a s b s ~ b m a m a s a M a M b ## s cc *custos dd
+*clefC2 S e s r S g s g s e s e s c s c s e s d S f S e S e ==
+*clefC3 M B M c \ M d M B M B M A M e M f M f s e M e M c \ s d s e M r M a M : g m f M e *custos e
+*clefC1 *met(C) S r s r s a M g # \ M a m b m a s g M f s e s r M : a m a M g # \ M a M b m a m g \ *custos a
+*clefC4 M f m d m A M e m A M d m d M d m d m d M G M A M : d m d M d m : c U B m A m A m F m G s A M D m r M D *custos G
+*clefC2 s f M c m d m e m f m g s a M g M f M e \ M r M G m A m B m c m d s e S e ==
+*clefC3 *k[b-] M : f U e U d M e L f =||
+*clefC1 M g M f M f M e M e M d s e s a M g # s a m g # m f s g M : a m a s f # s g M b M b M g # \ s a *custos a
+*clefC3 M : e m e m c m B M A M : B m d M : g m g m e m d M c ## M d M r M r m r M a M g m f M e m f m c M d M e M B *custos c
+*clefC3 *k[b-] L r S r s r M : d m d M d M d M e m c \ m d m e m f s g m f # m e M f M g s c M : e m e M f M e M g M : g m f m e m d M e M c M : d m e *custos f
+*clefG2 M cc M a s : g M g M a s g M f s g M r s gg M ff M ee M dd M ff M ee M dd s cc M b M a s g M f S g s r *custos cc
+*clefC4 M r s G M A \ M B M G M c M d M : e m d M c M B s A S : G s r M r s c M A \ M B M : c m c M d M B M c s F *custos G
+*clefC3 m d m c \ s d M c M B M : c m B s d M c \ s d M r M A M A M A s e M d M e m d m c \ *custos B
+*clefG2 s cc L r M r s gg s ff M ee m gg m gg M dd m ff U ee U dd m cc m dd M ee m ee m cc s dd s cc s r M r M dd M ee M cc M dd m b m b *custos cc
+*clefF4 s D s AA s r M E M E s : F M E s D s E S r M E M C M : D \ m D \ s E s : D M D \ s C s E M F M G *custos A
+*clefC4 M d M d M : e m d s c M : d m c m B m A \ M G M : c m B s A s B M r M e M c M : f m e m d m c M B M : e m d m c m B M A \ *custos d
+*clefC3 *met(C) L r S r [ s c s d ] s B s c s d M d M d M d M d [ s d s e ] s f [ s e s d ] [ s c s B ] *custos A
+*clefC3 *met(C) L r s e M f M e M c \ M d s e M r M c \ M d M : f m e s d m c m B *custos c
+*clefC2 M c s d s e M r M g M a s cc m b m a s b M r M cc M cc M b M : cc m b M a M g s a *custos a
+*clefF4 *k[b-] M E M F M G M C s F M E M F M D \ s C S FF S r S r s C M D \ M D \ s E s F M BB - *custos D
+*clefC4 M A \ M F M G S A M r M A M G M A s B - S A ==
+*clefC4 M A M G M E M F M G M A M D s E *custos e
+*clefC3 M a m A m B M c m d M e m d M e L r M r m r m d m : g U g m g m f ## M g M d m r m G m : c U c m c m B M c m c m d *custos e
+*clefG2 M ff M ff s ee M : cc m b \ m cc m dd M ee m dd M cc m b \ M cc s a m g m f *custos g
+*clefC1 *k[b-] M : a m g \ s g m f m e M f # M a M d M : dd m dd M cc s b - s dd M r s dd M cc *custos cc
+*clefC4 *met(C) M : A \ m G M F M G M A \ M D M E M E M A \ s A M A \ M E M F s G M C M C *custos F
+*clefF4 *k[b-] *met(C) S r M r m D U D U D M C M D m E - m E M D m r m GG M D M GG M r S r m r m G m : F U F *custos E
+*clefC1 m g m f m g m a m b m cc m b m a m a m g ## M a s cc M cc L r s r M r M dd m cc m a m b U b U b m a m a *custos g
+*clefC2 M g m e m e m c m c m g m g M d M e m r M e m e m a M cc m b m cc M g m cc M a m g m f M e s e M : g m G m : c U d *custos e
+*clefC3 [ S G S A S B [ S A S c S B ] S A [ L A L G ] ==
+*clefF4 M D M GG M r M r M GG M C m AA m AA M A M F M : G m C M G M C m r m C m AA m FF M C M r m r m C m E m G m C m C m C m D *custos G
+*clefC3 S r M : e m e M d M e M f M d M c \ s f M e M r M f M c \ M d M r M B M : d m d *custos e
+*clefC4 *met(C) S r s r s A s : A M A M G M G s A s B - M G M G M : F m G *custos G
+*clefC4 s E s F s E S r s r M r M A M A M A m G m F m E m D M C M : A \ m G m F m E s F S C S r M r M A \ M A \ *custos A
+*clefC3 M d M f m e M a m g M : a m a M a M d m r m a m : g U f m e m d m c m B m : A U B m c U B U A M B M A *custos a
+*clefC1 *met(C) L r M : d m e m f m g m a m f m g \ m a m b m cc m dd m ee s ff m ee m dd s cc s cc s ee *custos dd
