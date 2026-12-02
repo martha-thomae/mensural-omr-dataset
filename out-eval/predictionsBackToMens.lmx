@@ -1,0 +1,440 @@
+*clefC3 *k[b-] mc md Mf Mf Mr mc md me mf mg ma mg Mf me sf mr me sg Mg sf s:e Me Mg Mg *custosf
+*clefG2 *k[b-] *met(C|) Sr sr sg sdd see Sff sff see scc see sff Mee Mdd Mee Mff s:gg Mff see Sdd scc *custosb
+*clefG2 *k[b-] mg mFF sGG sf Sr sr Sf sg sa sg Sf se Sf Sr sr sf sa Scc scc sdd *custosdd
+*clefC4 sc [sF sG] SA SG ==
+*clefC2 *k[b-] Mf Mf Me Md Mc sd sr s:a Mg sg *custosa
+*clefC4 MB sc Mr MF MF MC M:D mE mF mG M:A mG MF ME MF sG sD sr Mr MG MG MG sE *custosC
+*clefG2 Mee sdd Mb\ Mcc# sdd Mcc# Mdd Mcc Mcc Mcc scc sa sa Mr sa Mb\ scc M:b\ mcc Mdd *custoscc
+*clefG2 *k[b-] Mb- Mg Sdd Scc sr scc sdd sff Mee Mdd Mee Mff sgg scc Mff Mee Mdd Mcc sb- scc sa S:bX# ==
+*clefC3 sd Mr md md me me Mf Md me me mf# mf#y Mg Me Mf mg mf me md se MA Mr M:f mf *custose
+*clefF4 *k[b-] sD sGG Sr Mr MD mC mBB mC mD m:E- UD MC sBB mC mAA MGG sC Sr Mr mF mG MA m:AA UBB mC *custosGG
+*clefF4 *met(C) SD sA Mr MA MA MA s:B- MA sG sA Mr MA MG MF sA *custosG
+*clefC2 Mg## sa Mg## sa sa mf md me ma Ma ma me mf## mg Ma mb mb mcc Ub Ua M:g mg ma mb *custoscc
+*clefC4 *k[b-] MF MD sE- sD sC MG MF# M:G mF mD mE MF sC Mr MF MD MF sG MF Mc MA\ Mc *custosd
+*clefF4 m:A UG UF UE UF UE UD UC UD UC UBB- UAA mBB- MAA MD [sC sD] sC sr Lr MC MD ME mF mF MD MC Mr MGG MAA MBB mC mC *custosAA
+*clefC4 *met(C) sr SG sA sB s:c MB sA sG sC s:F MF sD sG sF *custosA
+*clefC3 sc M:G mG s:c Mc MA Mc sc sA SA sA Me m:d Ud mf mf Me Mg Mr sr MF sc MG MG mG Mc *custosB
+*clefC4 *k[b-] MG MA mF ME MF mr mE mF mG m:A UG mF mC sC Mr m:c Uc mG mA mG Mc mF mA mB *custosc
+*clefC1 sr Mr se Me Me Mr see M:ff mee Mdd Mdd M:ee mdd Mcc Mcc M:dd mcc sb Me Mcc Ma scc Mb Mcc *custosb
+*clefC2 *met(C) s:g Mf Me Md Mf Me\ sd Sr Mr sg Mf Me Md Mf Me\ sd *custosg
+*clefC4 M:G# mA\ mB mG# MA M:E mF mG mA mB mG mA\ mB mc md me mc sd sc sB sr MA mD mD ME MC *custosD
+=||*clefG2 *met(C|) sr Mg mg mcc Ub Ua Ug Uf me mee Mee Mee Mr Mgg m:ff Uff m:ee Uee Mdd *custosb
+*clefC4 *k[b-] Mr MG MG MG sF sG Sr sD MD MD sC M:F mG mA\ mB- Mc *custosG
+*clefC3 Mc\ M:f md Mf Me Mr Md Md Mc\ Mf Mf se Mr M:f md Me Mf mg mf me md M:d mc\ Mc\ *custosd
+*clefC2 *met(C) me\ me\ me\ me\ M:e\ me\ me\ me\ me\ md se mg mg mg mg *custosg
+*clefC3 Me mf mf Me sf sr Mr Mf Me mf mf Mg Ma Sr sa Mg Mf *custose
+*clefC4 mE mE mF MG MA sr Mr mr m:A UA mA mA mB Mc MF M:c mB MA MG M:F UE UD sE sD sr Mr MF *custosc
+*clefC4 *k[b-] mc mc MB## sc Mr mr mc mc md Mc MB mr mf mf md Mf Md Mr mr md Mc Md mr md Mc MB *custosd
+*clefC4 *met(C) Lr Sr Mr Me MA Mc MB MA\ MG# sB sA MG# sr Mr MA MB MB sc MA\ Mc *custosB
+*clefC3 *met(C|) Mr MA mA mB mc md M:e Ud Uc mB mA mB mc md me Mf Md MA mA mB mc md me mf *custose
+*clefF4 MA MG# MA MB MG# MA sE sr Mr MA MA MG# MA MB MG# MA sE Mr MF MF ME MF MG *custosE
+*clefC3 MB MA MG sA Mr Mc\ MA MG MA M:G mG MA MG Mc\ Md se Mf Mg sg Mf Mg mf me Sd sG Mr Md Mc\ Md M:e me se sd *custosB
+*clefC4 sA sG Sr Mr sD ME MC MD sE SD sr Mr sG MA MF MG sA SG ==
+*clefC2 *k[b-] mcc mf Ma Ma m:f Ue md me Mg Me m:f Ug Ma Ma Mr Ma mb mb Ma Mg mr mc mf Me- *custose
+*clefF4 sC sC sD sD SAA Mr MA MF MG sA sG sr s:C MAA MBB MC sD sC *custosC
+*clefC3 *met(C) Sr [se sf] s:e Md Mc\ Md sB MA Me Me Me Mf Mf Me *custosA
+*clefC4 MB- MA\ MB Mc sG Mr Me Me Md Md Mc MB M:B mB sc MA\ Mr Md Md MB *custose
+*clefC4 mF mG SA sr Mr MF MF MC mD mE mF mG sA Sr Mr sF MC *custosD
+*clefC2 *met(C) sa sa sg Me\ scc Mb Mb Mb [sa sb] Sa sa Mcc sb ma mg sa *custosb
+*clefC3 M:A mG mA mB Mc MA sd Mc\ sf Me MA Mc\ Md M:e mf M:g mf Me md mc\ Md *custose
+*clefC3 sr Me Mf sg Sg sr MB Mc sd MG sg sf se sd Mc\ sd sd se Mf# Mg Mr Ma Ma MA Sd Sc# ==
+*clefC1 *k[b-] M:d mc sf Me sf Me md mc sd [se sf] Sr sr Mr Mf scc Ma Mf\ Mb- Ma sg sf *custosa
+*clefG2 *met(C) scc Mcc Mb\ Mcc Mdd sb Mcc Mcc Mdd Mdd scc Mdd Mdd see Ma sdd Mcc# *custosdd
+*clefC4 *k[b-] mc mA Md md Md mc Mc MB M:A UG UF MG sA mr md mB mG md mA md md Mc mr mc sd Md *custosd
+*clefC3 Mg Mf# M:g Uf Ue Mf# sg sd M:c mB mA mG M:A mA sd mc mB Mc#\ se Mf *custosd
+*clefC2 *k[b-] M:d me mf mg Ma Md M:a mg ma mb- Mcc Mg Mr M:c md me\ mf Mg Md Mf Me\ Sd Sd ==
+*clefC4 *met(C) mA\ mA\ mA\ mA\ M:E mE mE mA\ mE mF sE mC mC mC mC M:G mG *custosG
+*clefF4 *met(C) Lr sE MD\ ME mF mE sD MC sBB sr M:E mE MD\ ME MF mE mD\ s:E ME *custosAA
+*clefC4 *met(C) Lr Lr Mr MA\ MA\ MA\ mD mE mF mG mA\ mB M:c mB MA\ sG sF *custosG
+*clefC3 Me Mf Me Ma Mf# sg Mf se Mr MB MG MA MB Mc MB M:e md M:c\ mB MA Mr Md Md *custosc
+*clefC2 mg me\ Mf sg Mf sg Mr Md Md se Md Me M:f me\ Me\ Mf Mg Mr sg Me\ Mg *custosa
+*clefF3 *met(C) sr sG sF sE sF sG MF\ MA sG sC sD sE MD MF *custosG
+*clefF3 *met(C) M:E mE ME ME MG MG MF\ MF\ ME sA MG Mc MB M:A mG *custosF
+*clefC4 *met(C) Mr sA MB M:c mB MA\ mG mF MG MA\ sD sA sr Mr MA\ *custosA
+*clefC1 *k[b-e-] mcc mb- ma mg\ Mf Mb- ma mb- scc MbX# Mcc M:cc mcc sb- sa- Mg\ Sf Sf ==
+*clefC2 Ma Mf Mg sa Mr Mg Mg Mg Mf Ma Mg Ma se [sf se] Se ==
+*clefG2 Mb Ma scc Mr sff Mdd Mff see sdd Mcc sdd Mr scc Mb\ Mcc Ma sb Mcc sdd *custoscc
+*clefC3 *k[b-] Mc\ sd Sr Mr sa Md Sf Mg M:d md Me Mc sg Mf# sg Sr Mr sd MB- M:c mB- sA MG Md sd *custosG
+*clefC4 *k[b-] mB- mA\ MG MC SD sG sd Mc MC sG MD M:d md Md Mc MA\ M:B- mc Md MD *custosG
+*clefG2 Mr Mcc Mcc Mcc ma mb\ mcc mdd mee mff sdd mcc mb\ Ma Mb Ma Mb sa Mr Mee Mee Mee Mff M:ee mdd *custoscc
+*clefG2 Mcc Mb\ Mcc M:a mg sg Mf# sg M:gg mff see Sdd ==
+*clefC3 se Mr Md Mc#\ M:f me sd Mc#\ Sd Sr Mr Mc MB M:e md Mc\ MB Me sd Mr Mc\ Mc\ Mc\ *custosf
+*clefC3 Md Mf Mf Ud Ue Mf me sf Sr sA MA Mr sr Mr mr Mf## mg Ma Mb Ma sd Md Md MB- MA Mf *custose
+*clefC2 *k[b-] Me sa Mg Mcc Ma ma ma sg Mf Lg=||
+*clefC3 Me Me Mc#\ sd se sd Mc\ sd Mr Me Md sg Mg M:f mg Ma Me Ma sg Mf se *custosd
+*clefF4 *k[b-e-] sAA sGG Sr Mr sG MF# MG MA M:B- mB- sA sr Mr sG MF MF ME- sD sC MBB- M:D mD ME- MF MD\ ME- ME- sBB- sE- *custosF
+*clefC2 M:d me sf Me Md se Md se Me Md Md s:g Mf Mf sg Mf Se *met(C.) se *custosa
+*clefC4 mE MD s:C MC m:c Ud me mc mr m:G UG mE MF MG sD M:G mG m:B Uc md UG UG m:A UB *custosc
+*clefC3 M:B mA sG# sc sB Sr Mr Me Mf Mc#\ Md Md sd Mr Md Me MB Mc\ Mc\ Mc\ Mr M:d md *custosc
+*clefG2 scc Mr scc Mb\ sa Mb\ Mcc sdd sg Mr sgg Mff Mee Mdd Mff Mee Mdd Mcc s:ee Mdd scc Sb ==
+*clefC4 ME MC MD sE sA sr Mr MA\ MB MA\ sd sc Mr MC MD MC M:F mD SA ==
+*clefC3 Md Md Mc\ sf Me sg Mf Me Me sd Mr sc MB Mc Mc sd sG Mr Mg Mf *custosd
+*clefC1 Ma sb sa Mg#\ sa Mr Mee Mee Mdd Mdd Mcc Mcc mb ma Mg\ Ma Mf# Mg sd Mr Mg *custosg
+*clefC3 *k[b-] md me Mf me m:a ug uf mg Ma MA MF MG sA MB Mc Mc Md Md sd *met(C) sd sr Md me mf## *custosg
+*clefC4 sd Mr Mc Md Me Mf MA MB Mc sd Mr sd Mc MB- Md Md Mc Mc MB sA Mr sA MF# sG *custosA
+*clefF4 sD sE Mr MA sA Mr M:F mE MD\ s:G MG MC MC MC MD SE Mr mD mC *custosD
+*clefF3 MF\ MG MA sE Mr sA MG Mc MA sB sA sD Sr sD [sA sG] sA sF [sE sD] Mr sA *custosG
+*clefC3 M:c\ mG MA sG MB M:A mB MA sB MB sc MA *met(C) sB sc SB ==
+*clefC3 Mf Me me me Me Me Me sd sc sf se sd M:f me Md Mc\ sBnX sc Mr Mc\ M:f me Md *custosc
+*clefC1 Mb- me md M:f mf M:e me sd Sr Mr Mee sdd Mcc see sdd scc M:b- mb Ma sa sg sf se Sd ==
+*clefC1 *k[b-] *met(C) sr s:cc Mcc s:a Ma mf mg ma mf Mg sf Me S:f sr *custoscc
+*clefF4 mA mAA MC sFF sr Sr Mr MD mD mAA mD mD mD mD mD mGG MD MD mr mF mF mG *custosF
+*clefC3 *k[b-] *met(C) sF s:B- Mc\ M:d mc\ md me sf Me M:f Ue( Ud) Mc\ MG MA MB- *custosc
+*clefG2 Ma Mdd Mdd Mdd sg Ma scc mb ma sb Mg Mgg Mgg Mgg scc Mdd Mff Mff *custosee
+*clefF3 *k[b-] mF mG MD MG mr MG mC mF MBB mC MD sG Mr mr mG mF mD MA mD MF mC mG mG MD sG *custosG
+*clefC3 Mc\ Md sf Me sd sc sd sB SA ==
+*clefC4 *k[b-] MA mA md MG Md mB UA UB Uc UF UG UA m:B Uc md me- mc md MG Sr md Ue- Ud Uc UA *custosB
+*clefC4 *met(C) sG Mc sc MB M:c mB MA MG sF MG MC MF MG sA sG sG *custosD
+*clefC2 Mf Mf se Sr Mr Ma Ma Mg Mf Me sd mr ma mcc mb sa Mg mr mc me md mc UG Ug ma mg Mf Me *custosg
+*clefC2 Mr M:a ma Ma Mg Me\ sg Mf Md Sg Mr Me\ ma ma ma ma mg mf Me\ sd Sr *custosa
+*clefC4 *k[b-] Me Me sr UF UG MA MG mF mG mD mE MF mE MF mr m:c Uc mA mc md MG## MF Mr mr m:c Uc *custosG
+*clefC3 Mc\ Md sA MB M:A mB Mc\ M:d mc\ se md mc\ mB mA MB MA Mc\ Md Me M:A mB Mc Md se Mc\ Md *custosc
+*clefC2 *met(C) Sr sr s:a Md sa Md sa Mb M:cc mb Mg sa Mg Sa Mr Me\ *custosd
+*clefC4 *met(C) Sr sr sA MD sA MB- sA Mr Md Md Mc Md Me sf se sA sr *custosA
+*clefC3 *k[b-] mc\ md M:e- md mc\ mB-\ sc MA Md Mc\ sB- Mc\ Sd Sc ==
+*clefC1 se s:g Mf sg se sd M:g\ ma mb mcc M:dd mcc Mb Ma M:cc mb sa Mg\ Sa Sr M:cc mcc Mcc Mcc sdd s:cc *custosb
+*clefC3 mg mf me md Mc Mf me md mc md me mf M:g Uf## Ue Mf Mg md Mg Me m:a Ug Mf mc *custose
+*clefF4 *k[b-e-] Mr sC MBB- M:AA mBB- sC Mr mBB- mBB- MBB- mAA mAA M:GG mAA sBB- sr MC MC sE- MD\ MD\ M:F mF sE- ME- *custosE
+*clefC1 *k[b-e-] sg sa Mg mg mg Mg md md sf sg sf Mr sf Me- Mg Mg Mr Mf M:a ma sg Mr sb- Mb- *custosdd
+*clefC2 M:a ma Mg sa Mg Ma Me\ *custose
+*clefC3 *k[b-] Mr sf Mf M:d md Me M:f me me Ud( Uc\) sd sc Mr sf Mf Mf Mf *custose
+*clefC1 *met(C|) Sr Mr Me mf mg Ma Ma Mr m:f Uf me mf Ug Ue Ma mg sa Sr sr Mr mr mg *custose
+*clefC3 *k[b-] md mg mc mB m:d UB mc mg Ma Md mr Md me mf Md mG Md md md Mg me Mf mg sa Ma *custosA
+*clefC4 sr Mr ME mF mG mA mB Mc MC sG sr Mr MC mD mE mF mG MA\ ME *custosD
+*clefC2 Sr Mr Md Md Md s:a Mg Ma Mcc mb ma sa Mg sa Sa sa Sg *custosc
+*clefC4 *met(C) Lr Sr sC M:D mE mF mG sA MA\ sG MD sF ME MF MD *custosE
+*clefC3 Mf me md Mc\ Md se Md Me MA Md Me Mc\ Md MG MA mG mF sE MB Mc s:A MB Sc LB ==
+*clefC2 *k[b-] *met(C) sf## mr mg sg mb ma Ma mr ma se sr Mr Md Me mf## Mg mf Mg sr Mr mg mg Mg mf## Mg *custosg
+*clefC4 Mr MG MA sc MB MA MG s:E MD ME MC sD SC ==
+*clefC3 MA Mc MB MA sG Mr Mg Mf Me Md Mf Me Md *custose
+*clefC1 *k[b-] *met(C) sa mr mb## scc M:dd mcc## Mcc## mr ma sa Mr Mr mr Mdd Mcc mb Ma Mg sr Mr mb mb Mb ma *custosb
+*clefC3 sg mr mc\ M:d md Mc\ MB MA sc sr Mr Me mf md mA mA Mc MB mA me Md mc\ me Md Mc\ mB MA mr mg m:g Ug *custosf#
+*clefC1 Ma Mb Mg#\ Ma Mf# sg Mf se sr M:c mc Md Me Mf Mg Sf Se ==
+*clefC2 mcc ma mg me Ma md md mf## mg Mf## Mg Mr Mr Md Me md Mc mc MB M:c mc m:e Uf *custosg
+*clefC4 se sA sr Mr sd Mc MA\ MB Mc Md Se Lr sG MG MG M:c md Me Me MA\ MB M:c UB( UA\) *custosB
+*clefC4 SG sr sA sA sG SG sF *met(C) MG M:d md Md MB M:c mc MA\ MB M:c mA\ sd Mc sd sr Mr sc MB MG MA\ MB sc MB *custosc
+*clefG2 Mr Ma mcc mcc mb mcc Mdd scc Mr mr mdd Ucc Udd Uee Uff mgg mdd Mee Mdd mee Mff mee Mff mr Mee mee Mcc *custosdd
+*clefC1 M:g\ md Mf M:e md sd Mc# sd sr Mr Mg Mf Md Me sf Me Mf Mg sc Lr sr Mr Mg\ Mf Md Me Mf# Mg\ Ma *custosa
+*clefC1 Mdd mb Mcc mb mcc mcc mb mg Ma Mr Mg ma mcc Mb mr me me mf m:g Ua Mb Mcc Mr *custoscc
+*clefC1 *k[b-] Mr sa Ma Mg\ Mf Mf Me M:f mg Ma M:b- ma sa Mg\ Ma sa Mg\ Mf Mf *custose
+*clefC4 Mr MG MA ME MF# MG M:A mA sG Mr M:B mB mA mG SA sG M:A mA MG MG Mr M:B mB mA mG *custosA
+*clefF4 sr Mr ME MF MC MD ME MD\ MAA M:A mG sF sE s:AA MGG sAA SE ==
+*clefC3 MB s:c MB Mc\ Md se Sr Mr sB MB Mc\ Md M:e md mc\ mB\ sc MB Mc MA sB M:c\ mc\ *custosc
+*clefC3 se Mc Md Me mf mf Me Mc Md Me Mf## mg mg Me Md sr M:d MB Mc## Md md Me Mc## mr me me me *custose
+*clefC1 M:a Ug Uf me Mf me sf Sr sr Mr Ma mg ma mf mg M:a Ug Uf me Mf me sf Mr M:cc Mcc mdd *custoscc
+*clefC3 MG Mc Mr Mc md md m:e Ue me md mc me Mg Mg Mf sf Mc Mc mc Mc mB Mc MG Mr MB MB *custosA
+*clefC4 MG MF MG MB- sA MD sd Md M:e md Mc Mc sB sA Sr Mr sG MG *custosA
+*clefC1 md mc M:d me sf sg sr Scc sb sa M:g mf se Md Mdd scc sb Ma sg Mf# Sg ==
+*clefG2 sr Mr Mcc M:b\ ma Mg Mg Ma Ma sg Ma M:cc mcc mb\ mb\ Ma Ma Mg Mg sg Mg scc Mdd scc Mcc Ma *custosa
+*clefC4 *k[b-] sB- MA MF Mc Mc Mc Mc sA sF s:B- MA\ sG M:F mG sA sG Mr MC MF mE mE MF MG *custosA
+*clefF3 *k[b-] MC MD sE- MD MBB- SC sF Mr sF MD MF MG MA sB- MA sG M:F mE MC ME- MD MBB- sD sC S:F Lr Sr Mr *custosC
+*clefC1 se Lr Lr Mdd Mdd see scc sr sdd sb Lr Lr sr Mg\ Mg\ S:a sf sg se Sr La Sa ==
+*clefC4 MG ME sD MC M:c mB mA\ mG\ MF MD sG sD SG ==
+*clefG2 *k[b-] MbX#\ Mb\ scc Ma scc Mb-\ Mcc Mdd Ma Mg sa Sb- sa Scc scc sb- Ma M:a mg sg Mf# sg Mr Mg Mdd Mdd Mee- sdd Mcc Mdd Ma MbX#\ *custoscc
+*clefC3 *k[b-] mg ma ma Mg Mf se md ma mg mf Me md md mc mB MA LB##/=||
+*clefC2 *met(C) Mr Mg Me\ Mf mg mf me md Mc MB M:c mB MA MG sc Mr Mc M:g mf *custose
+*clefC1 sg sg sg Sa sf Se sr sd sd se s~f S~e s~d S~f s~f# s~e S~f s~e s~d *custose
+*clefF3 sA sA sA SG sE SF sF s~E S~D sC sC sF s~D S~C S~D *met(C) SC sG MF\ MG MA MB *custosc
+*clefC3 *met(C) s:A MA Mc\ Mc\ Md Me M:A mB Mc\ Md se Mr se Me Md Me *custosf
+*clefG2 sb sr Mb\ mb\ mb\ M:ee mdd mcc mb\ ma ma ma ma M:dd mcc mb ma mg Ma mg *custosa
+*clefC3 *met(C) Sr Mr sd Mc#\ [sd se] sd Sr s:e Md me mf sd Mc MB se *custosa
+*clefC3 *k[b-] md Md md ma ma mg mf me mr Ud Ue mf mf mg md Mr mr Ud Ue mf mf mg md Mr mr mg *custosg
+*clefC3 Md Mg Mf# Mg Me Mf Me Mf Md Me Md Me Mc\ Md Mc\ Md MB Mc MB mc\ md *custose
+*clefC2 Mr Mr mr me m:f Uf Me sd mr Mf mg Ma ma mg## ma mA Me mr m:c Ud Ue Uf Ug Ua Uf Ug Mf mf ma Mg## sa *custosd
+*clefG2 *k[b-] *met(C) M:b- mb- Mb- Mb- sa M:b-\ mcc mdd mee Mff Mee sdd mcc# mbX#\ Mcc# Mcc Sdd *custosdd
+*clefG2 sdd Mr Mee Mdd Mdd mee mdd mee mff Mgg M:gg mff sff mee mdd Mee Mff Mdd M:gg mff *custosff
+*clefC4 *k[b-] MB Mc sc sc mr mc sd Md sd Mc MA MG MG Sd Mc sc Mc Md MG sG MG sA *custosA
+*clefF4 *k[b-e-] MBB- MBB- Mr MBB- MC MD m:E- UE- ME- Mr ME- MF MG MA- MF ME- MD\ sE- MBB- MC sD sD Mr MD MG MG MG MF# sG Mr MC MF *custosF
+*clefC4 mD mE mG m:F## UF MG MA mG mB MA MA sB MA mB mc MB M:A mF mE mF ME LF##/=||
+*clefC1 *met(C) sb M:cc mb sa M:b ma mg mf Mg sa Mr Mdd Mb Mg\ M:cc mb sa sb Mr Mee *custoscc#
+*clefC3 se Mf M:d md Md Mc\ se Md Me se Mc\ sd MA MA M:e me MA M:c\ md me mf *custose
+*clefF4 sD sG sC M:F mF sE Mr ME MC# MF ME MAA *custosD
+*clefG2 Mr Mdd Mee Mcc see sdd sr Mr Mg Ma Mf M:a mb Mcc Ma Mb M:a mg sg Mf Sg ==
+*clefF4 *k[b-e-] MG MF sG sr Mr mG mG MG MF MF MEX# sF Sr sr Mr MBB- mD\ mE- sF ME- MD\ sE- MD\ sE- sF SBB- ==
+*clefC4 ME sc Md Mc M:A\ mG MF sE s:D MC sD sA sr Mr sA MD MA\ MD MA\ MB *custosc
+*clefC4 s:c MB sA sG Mr sc MB M:A\ mG MF ME sD sC sr SC sF sD s:A MA\ *custosE
+*clefC1 Ua Ub m:cc ub ua Ug\ Mf me m:e Uf mg me mf mg mg Mc Md Sa La=||
+*clefC2 ma mg Ma Md se Md Se ==
+*clefC2 Me\ Mf se Mr Me\ Mf Me\ Md M:f mg ma mb scc Mr Mcc mcc mb ma mg Mf Md se Se ==
+*clefC3 *k[b-] Mr M:e me Me Mf Me Md Me Mf me md Mc\ sd mc mB- sc Mr M:c\ mc\ Mc\ Md Mc\ Md Mc\ M:d me Mf Me Se ==
+*clefG2 mcc mb\ Ma Mcc sb Mr Mcc Mcc Mcc mb\ ma mg mf Me sa Mg# Sa ==
+*clefF4 mD\ mE MF MD\ MA Mr MG MF MF [sBB sC] SF sr Mr ME MF MD\ MG MC\ MF MF *custosC
+*clefC2 sd Me\ sd Mr Me\ Mg mf me\ Md M:g mf sf me md Me\ Mg s:a Mb Sa Mr MA *custosB
+*clefC3 Me Mc\ Md sc MB Mc MA sc sG Mr sc Md MB Mc sd sc Mr Md Me *custosf
+*clefC4 sr Mr Me se Mr M:c mB MA\ M:d mc MB sc MB sc sr Mr MG MG MA sB- Mr mA mG *custosA
+*clefC1 *k[b-] M:g ma mf mf Mg ma m:g Ug mcc Ma sg mr mc m:e Uf mg mg Ma Sg mr mcc scc Mcc M:g mg Ma *custosa
+*clefC3 Mg Me sd sc M:B mc Md MB Mc\ MA se MA sa sg Mf M:e mf sg sg *custose
+*clefG2 Mb\ sa Mg Ma M:cc mcc mdd mdd scc Mdd Mee sff see Mr Mb\ Mb\ Mb\ sdd Ma Mb *custoscc
+*clefC3 sB *met(C.) sA Mr Me Me Me se Me se Me se Me sc Mc\ M~d s~B sA *custosc
+*clefC3 *met(C) Lr sr Mr MA MA sc MG Mc\ Md Me Me M:f me Md Mc\ sd sr Mr Mc\ Md Me MA *custosd
+*clefC2 Ug Ug ma me Mf md me m:c Ud me mg Mf Me md Ud Ud me mc Mf Me Mc Mf Mf *custosf
+*clefF3 *k[b-] sr mD m:E- UD mE- mC m:BB UAA UBB UC mD mD sF MD SG sA Lr Sr sr s:G MG *custosE
+*clefC2 *k[b-] *met(C) sd [se sf] Sg sr Mr Mg Mc Me M:d md Mg Mc Mr Md sc Mc sa Ma sbX# Mcc *custosg
+*clefC4 M:c mB MA MG MA sF ME MA MG# MA ME Mc MB MA\ MG# MA ME sc MB SA SG ==
+*clefC1 ma mg ma ma mg## Ma sr Mr M:cc mb Mb Ma Ma Mg Ma Mr mr ma Mf Me mf ma M:b## Ma ma Uf Ug *custosa
+*clefC4 *met(C) Lr Lr sr Mr MC MG MA MF MG sA sG Mr sc Mc sc SF Mr M:c mc MB *custosA
+*clefC3 mg mg md Ma Ug Uf Me M:f## mf M:g mf## mg me Mf## M:g mg M:a mg me me Md mc m:c Ud *custose
+*clefC2 Mg Ma Me\ Mg sa mg mf Se ==
+*clefG2 Mcc Mcc Mcc Mdd scc Mb\ Mcc see Mdd M:cc mdd Mee Mdd M:ff mee Mdd scc Mb\ scc sdd *custosg
+*clefC3 *met(C) M:G mA MB Mc Md Me Md Mc\ sf Me Me Mf Mg Mf *custose
+*clefC1 *k[b-] M:b- mcc M:dd mdd Mb- scc M:b- mcc Mdd Md mf mg ma mb- scc s:a sdd Mdd Mcc M:dd mcc *custoscc
+*clefG2 mff mee Mdd Mcc Mdd Mb\ Mcc Mb\ M:cc mcc Mb\ Mb\ Ma Ma sg# s:b Mb\ *custosb
+*clefG2 Mdd Mcc Mr Mcc Mee Mdd M:ff mee Mdd Mcc Mcc Mb\ Scc ==
+*clefG2 sr Scc sb sa sg sf se s:g Mg Ma Mcc Mb\ sa mg mf sg Sa ==
+*clefC3 Md se M:f me Md Mc\ sd Mc\ M:c\ md Me Me Me Mf sd Mc\ Md sd Me sd Me Me *custosc
+*clefC4 *k[b-] Md MA\ Md MG\ M:c UB-( UA\) mG mA M:B- mc sd sc MG M:B- mc sd Mc Mc *custosA
+*clefC2 s:b Mg sa sg sb scc sa sg sf s:e Mf sg sc sB sc s:g Me\ sf *custosg
+*clefF3 *k[b-] Mc MC sr Mr MG s:A M:c mc MBX# Mc MC SG Sr sC sD sF MF ME *custosD
+*clefC4 *met(C) sA MB Mc Md Me Mc sd Mc MB mA mG MA\ MB sc MB se Md se *custosB
+*clefC3 Md MB Mr sc MB MA mc mc MG mB- UA UG mA mG mA mB Mc Md MB Mc MA Me sd Mc Mg Mg Mg *custosf
+*clefG2 M:dd mdd Mdd scc Mcc scc Lr Mr M:cc mcc mcc mcc Mdd Mb\ Mcc scc Mcc sb Ma Mcc Mcc Mb\ *custosee
+*clefC4 *met(C) Lr Lr s:c MB MA\ mG mF sG MA\ MF Sc sF sr Mr sd Mc MB mA\ mG\ sA MB MG *custosd
+*clefC2 *k[b-] *met(C) Mr Md Mg sa ma mg Mf Mr m:f Ug Ua Ub ma ma Mb ma Mb ma *custosa
+*clefC3 Me M:f me se sd Mc\ sd sr Mr sA MG Mc\ sd Me sf se sr Mr sA MG Mc\ Md Me Mc\ sB SA ==
+*clefC4 MD MA sr Lr MA mG mF ME M:A mA MA MF MB LA=||
+*clefC4 Mc MG Mc sc MB M:c mB MA\ MG sd Mc MC MF MG sA MF ME mD mE mF mG mA\ mB sc MB sG Mr MD MG sG MF# MG MG *custosE
+*clefF4 MD\ ME MC# MD MC MD sAA Lr Mr mF mG MA MF Mr mG mA MB sG mF mG MA sF *custosE
+*clefC3 Mg ma ma m:f Uf me me Md mc mc Md Me MB Mc MG Mc sr Mr sc MG Md sd Md sc## sr Mr M:e mA *custose
+*clefC2 *met(C) Sr M:a ma Ma Ma sg sf Me\ mg mg Mg Ma M:cc mb *custosa
+*clefG2 Ma Mg Mf sff Mee M:dd mee Mff Mee Mcc M:dd mcc scc Mb\ Scc sr Mr Mcc Mcc *custosb
+*clefG2 *k[b-] mcc Ucc Ucc mcc mb sa Ma sr sdd Mdd Mdd see mff Mcc mb M:a mdd mcc## Mdd mcc## sdd sr *custoscc
+*clefC3 Mc\ Me Mf se Md se Mg Me sf M:e md sd Mc\ sd Mg Mc sd se sd Mr MB sd *custosd
+*clefC2 mc UB UA MB Mc Mc Mc M:cc mcc Mb Mcc Mcc mb mb M:a Ug Uf Mg Sa sr Sr sr Mr M:a ma Ma Mb## ma *custosd
+*clefC1 *k[b-] *met(C) sr mr Mb ma mg mf## mg me sr mg mf## mg mg Me Me ma mb Mcc *custoscc
+*clefC3 *met(C) s:a Mg Mf Ma Mg Mf Me md mc\ Md Me sf sr M:g mg Mf# Mg Me *custosd
+*clefC4 MA\ sG ME ME MF MC sG MC sF ME MF MC SD SA ==
+*clefC4 sc MB M:c UB( UA\) sG Mr sG mF# mE MF MF sG M:G mG MG MG sc sB sA sG Mr Md sd MA\ Md Mc MA\ sc M:B UA( UG) *custosA
+*clefC2 *k[b-] *met(C) Mf Mf Mg M:a Ug Uf me mf mg md Mf Me sd Mr Sr sr Sr Sr mr md mf m:b Ub mcc ma ma mcc *custosb
+*clefC3 *k[b-] sr *met(3) Md Mc MB mf Ue Ud mc md Me Md Md Mc## sd Mr Mf Mf Mg Mf me md Me Md MA MA *met(C) Mr *custosc
+*clefC4 s:e sf me md Mc MB sc Md Md se sd Mr sA MB Mc Md Me se Md Me md mc MB MG *custosA
+*clefC2 Mcc Mg s:g Mf Me\ M:d Uc UB Mc Md Mf Mg Mc Me\ M:g mf M:f Ue( Ud) Me\ Mf Md *custosB
+*clefC4 MA M:c mB sA MA sD sA mr md mc mB MA MG## SA SE mr mA MA mA MA md sB sE SF sE sr sr *custosc
+*clefC3 Mc Mr Me M:f mg mf md M:c md Me md md M:g ma mg mf sg Me Mr Md M:e me mA mB *custosc
+*clefC1 me me mf mf Me sd sr Mr sa Mg mf Mc md Me Me Mr mr me mf md Me Md Mr Mr Ma mf *custose
+*clefG2 mr mee mee mb Ucc Udd Uee Uff mgg mgg mr mgg m:ee Udd M:cc mg Mr mr mcc mcc mff Uee Udd Ucc Ub\ m:a Ub *custoscc
+*clefC3 md me Mf Md Me sd Mc\ Mg sf [se sd] Mc\ Me me md Mc\ mB mG MA MB Mc *custosA
+*clefC4 *k[b-] MG mA\ mB- mc mA\ mB- mA\ mG mF sG SF ==
+*clefC3 MG MG SF sr [sF sA] M:c\ mc\ MB se md mc\ mB\ mc\ md mB\ Mc\ Md MA Md Mc\ mA mB mc md me mc\ Md *custosB
+*clefC3 *k[b-] S:c sr Mr Mc\ Mf Me Mf Md Mc\ sf Mf Md Md Mc\ Mc\ *custosA
+*clefG2 see Mdd scc sb Mr Mee see Mee M:ff mee M:ee Udd Ucc Mdd see Lr Mdd mdd mdd Mee Mff## Mgg Mee mcc mcc *custosb
+*clefC4 sA sF sG SC sr sc sA sB Sc sB SA sG# SA sr sA sF sG SA sG SG sF# SG ==
+*clefC4 *k[b-] MF Mc mA mB Mc mc Mc Md mB mA mB MA LB=||
+*clefC3 M:e md me mc\ sd sc sr sc Mc\ Mc\ Md sf Me M:d mc\ mA mB sc mB mA MB *custosc
+*clefC3 *k[b-] sc MA sc mBX# mA sB- Mc MG M:c mc Md Me sf se Mr MG M:c\ mc\ Md Me sf sc sr sB- sA sc *custosd
+*clefC1 Uee Udd mcc mcc Mb ma Uee Udd mcc mcc M:b mb mcc Ub Ua mg## ma Ub Ua m:a Ug Ug uf ug *custosa
+*clefC2 md Me md Mc mg mG Md MG Sr Mr mr mcc mcc mb ma mg Mcc mb m:a Ua mcc Mb mr mg m:cc Ub Ua Ug Mf *custosg
+*clefC2 *k[b-] sd Mr Mg Mf Md se- Sd Mr MG MA MB- sc MB- MA M:d me mf mg sf Me Md Mc *custosd
+*clefF4 s:C MBB sAA SGG Sr sr Mr MGG MAA MBB s:C MC sAA sAA SGG SC ==
+*clefC3 mc md Me md me Mf Se Me m:g Ug mf me Md mg mg m:g Ug mf me Mg mg mg m:g Ug *custosf
+*clefC3 Md Me sc Sd sr Se sd se se s:f Mf Me Md sc Mc\ M:d mc\ mB mA sG *custosd
+*clefC3 *met(C) Sr Mr M:G mA MB Mc Md sG Mr M:c\ md me mf Mg sc MB *custosc
+*clefG2 Mr mcc mdd mee Mcc ma m:b Ua mb mcc sdd Lee=||
+*clefF4 *k[b-] Mr MC sGG MC mC mC sF Mc MF mF mA MB sF MBB MBB mFF MC mGG sD sGG sr sr Mr MG mF mE *custosF
+*clefF4 sE SAA Mr M:D\ mD\ MD\ MA sAA MAA M:D mC sBB s:AA MD\ MF MD\ sE SD ==
+*clefG2 *k[b-] sa scc Mdd Mdd sg sa sb- sa sg sf sa Scc sa sb- sa Sg Sg# ==
+*clefG2 mee sdd mcc mb\ Ma Mb sa Mr Mdd Mff Mee M:gg mff Mdd Mff Mee Mdd scc *custosdd
+*clefG2 *k[b-] *met(C) Lr Sr sr Sg [sa sb-] Scc Sdd scc [sdd scc Sdd] [see sff] *custosee
+*clefC3 *k[b-] sA SG s~F S~A S:c SA SB S:G ==
+*clefG2 *k[b-] S:cc sa Mb- ma mg Ma Mf s:g mf# me sf# Sg ==
+*clefC2 Mg Mg Mg Ma mg mf Me\ sg M:b- ma mg mf Mg Mf# sg Sg ==
+*clefG2 Ma sb Sr Mr Mdd Mgg mgg Mgg mff mee mdd mcc mb Ma sg mr mcc mdd mdd m:ee Uee mee mdd *custoscc
+*clefC3 *met(C) s:G MA MB M:c\ md se md mc\ Md Mc\ sf s:e MA Md mc\ *custosB
+*clefC3 *met(C) Lr sr Mr MG Mc\ Md Me M:g mf Me sd M:c mB sG sr Mr sg *custosf
+*clefF3 Mc MB MA MG MA sE MA ME MG sD ME sF SE ==
+*clefC4 [sE sD] sG sr Mr MB mc md me mc md mc mB mA\ M:G mF ME ME MD MD mE mF mG mE *custosD
+*clefG2 s:cc Mdd Mee Mff sgg see Mdd Mcc sb s:ee Mdd scc s:b Ma sg s:gg Mff see sdd *custoscc
+*clefC2 Me\ Md Me Mr Me\ s:a Mg Mf Md Sg sr sa sa sg sf sa sa sg sg sf *custosg
+*clefC3 sr Se sd sc sB sA sG s:c MB sc sd SB SA ==
+*clefC4 *k[b-] Mr mr Md mc me- Md mc Md MG mA MF mE MF Mr MG MG MB## mc mc Mc Sc sr Mr MF M:F mB mA *custosG
+*clefF4 *k[b-] Lr Lr Lr Mr MF MD\ MF MBB- MBB- MC MD MBB- MC sFF Mr MF ME MD\ MC *custosC
+*clefC1 *k[b-] me mg m:b Ucc mb mb Mcc Ma Mr mr mcc Ub Ua Ub Ucc Mdd Mb mr mcc Ub Ua Ub Ucc sdd Mdd sb sa Mr *custosg
+*clefC3 [SA SA] [SG SA Sc] [SG SA SG] SA [SG SA LG] SA [SG SA Sc] [Sc SB Sc] [SA SA] *custosG
+*clefC2 Ma Ma sg sa Lr Sr Mr sg Me\ sf Me\ Ma M:g mg Ma M:e\ me\ ma ma Ma *custosa
+*clefC4 s:d sc SB *met(C) SA Lr Mr MG MG MF sG sA sG sr Mr Md M:e me Me Md Mc MB Mc Mc Mc *custosc
+*clefC4 M:e md Mc Mc M:d mc MB MB M:c mB sA M:B mA\ MG MG sA Mr sc mB mA\ sB SA ==
+*clefC2 M:f mg Ma Mg sg Mr sg Mg sg [sa s:g] mf me\ sf Sg ==
+*clefC1 *k[b-] sf Me mf mg ma mb- mcc ma sdd Mcc s:b- ma mg\ Sa ==
+*clefC3 Ue Uf Mg me mc Uc Ud Ue Uf M:g Uf## Ue Mf## sg Mr mr m:G UA UB Uc Md mB mG m:g Uf *custose
+*clefC4 MF ME sF sC sr Mr sc MB MA\ Mc M:G mF ME MF mC mD mE mF *custosG
+*clefC1 Ma Mg\ Ma Mdd M:ff mee sdd M:ee mdd Mcc Mcc M:dd mcc sb Me Mcc Mdd Mb Ma *custoscc
+*clefC3 *k[b-] *met(C) s:d Md M:G mA MB- Mc Md MB- se- sd Mr sd Md MA MB- sc sd *custosd
+*clefC2 *k[b-] md mf md ma Ug Uf me Mf me mf ma mf m:f Uf mg Ua Ug Uf Ue\ Mf mg mg mf m:a Ua *custosg
+*clefC4 *met(C) sc sB sA MB Mc sA sB sc sd se sd sB *custosd
+*clefG2 Mcc Mcc Mg sa md mdd Mb Mee mr mcc M:ff mee mgg mee mdd mdd mr mee mff mee Mdd mcc## mdd M:dd mcc *custoscc
+*clefC3 *k[b-e-] mg mf me- md Me- M:e- me- Mc\ mf me- md mc\ Md M:d md MB- me- md mc mB- sc Mf sB- *custosg
+*clefF3 *met(C|) Sr sr Mr MG M:E mD mE mG MD MG MG M:E mD mC mE MD MG sC *custosBB
+*clefC2 Mf se Sd Mr sc Md se MA M:d mc Md sB se Sd ==
+*clefC1 sa Sr Mdd Mdd Mdd Mdd mee mdd scc Mb sa Mr Mdd sdd sdd Mr sa Mg#\ sa Mb sg Me ma mb *custoscc
+*clefC4 *k[b-] M:c mB- M:A\ mG\ MF sc MB- Mc MG MA MG MF ME s:F ME MF sA *custosG
+*clefC3 M:d mc\ M:c\ mB mB mA sc sg Me Mf sd MG MA MB Mc sA SG ==
+*clefC1 *k[b-e-] sg Mf Ma sb- Ma M:cc mb- ma mg\ sf Mf Mf scc sf Sr sr scc sa Mb- Mf sg sf sr sf sd Mf *custoscc
+*clefC3 *k[b-] Mf M:c mc md mc MB mA m:e Ue mc Mf me mc m:e Uf mg mg m:c Ud me me *custosf
+*clefC1 Sd sc Mr Mg\ Mg\ Mg\ Ma scc Mb M:a mg\ Me M:g mf Md *custosf
+*clefC1 Mcc# Mcc sdd Sb Mr Mg\ sa Sg Sr Ma Mb Mcc Ma Mb Mcc sdd Mcc# M:dd mdd Mcc M:b mb *custosa
+*clefF4 *met(C) sC MF MG M:A mG MF ME sD sC Sr Mr MGG MC sC *custosBB
+*clefC3 Mc MB sc Mr Mg Mf Me Md Md Sc ==
+*clefC1 *met(C) Lr Sr sr sb scc# Mcc# sdd Mee see Mee Me M:g me [sa sg] sa Mr Ma *custosa
+*clefC2 Mf sg M:a ma Md sg mf me\ Md se Md Me sg Mg [sg sa] Mg M:g mf me md se *custosg
+*clefC1 Mc Mc me mf mg ma Mg s:f mr m:a Ub Mcc Ua Ub Ucc Ub Ua Ug\ Mf me m:g Uf Ue Ud mc *custosc
+*clefC2 mr mf me me Ma Mg## Mr Ma sf## sg Mg mg mg Ma Mg me me ma ma Mg## Ma sr sa Mf *custose
+*clefC3 *met(C) sr se Md Me mf me sd Mc\ sB sr M:e me Md Me Mf me md se Mf *custose
+*clefC4 MA\ sD sr sG MC M:F UE( UD) MC sD sG Mr MC sF MC MC M:F mE sD sC sr Mr MC *custosF
+*clefC2 Mcc mcc Ma mb- ma m:f Ug Ma Ma mr ma mf mg sa Mr mr Ma mg Mcc Mb Mb sa sa mr mf me *custosd
+*clefF4 *met(C) sr sC MC MD ME MF sG MD\ MG MG MG sE MC ME MF sG MF# SG Sr sr M:C mC MC *custosAA
+*clefC3 SG SA [SG SA Sc] Sc [Sc SB] Sc [Sc SB] [Sc Sd Sc Ld] [Sc Sd Sc Ld] ==
+*clefC1 Ma M:f me Md Mc Md Me sf Se sd Mc M:e mf sg Mf Sg ==
+*clefF4 *k[b-] mE mC mD\ mE sF ME SF Lr Mr sF MF MF MF MBB- MBB- sC Mr MF MF MF MBB- MBB- *custosC
+*clefC3 sA Mr Md Mf Mg Md Me Mf sg M:f me sd Mc\ sd Mr Ma Ma Md Me *custosf
+*clefC2 *met(C) sr se sa Ma sg## Mg## sa Me sg Mr Me sa Md M:g mg scc Mb Mr Md se *custosf
+*clefC1 Ma Mcc Mb ma mg\ Ma Ma Mb sb Mb scc sdd sg sr Mr Me Mf Mg M:a mg\ mf me me Ud( Uc) Md *custosd
+*clefC4 *k[b-] M:B- mB- MB- MG [sB- sA] sG sd Me- Me- Me- Me- sf se- [sd sc] sB- Mr Mc Mc M:c mc MB- Mc sA MG sE- *custosF
+*clefC4 sB MG MG Mc Mc MB sA MG# MA\ MB Mc MA\ MB Mc sd Mc M:d md Mc M:B mB sA *custosB
+*clefC2 Mg Mf Se Se == *met(C) sg mg mg M:a mg Mf Me\ Mg Mf Md Me sg Mg *custosa
+*clefC4 *k[b-] mA mA mG mG MF## MG Mr MG mF mE- m:B UB mB mG mA- mF MG MC mr mc m:c Ud mB MB *custosA
+*clefC3 *k[b-e-] M:f mg Ma- mg mf se- Mr Md Mc\ Md Me- Mf Mg Me- Md Mg Mf Mf Me- Me- *custosd
+*clefG2 Md mFF Mff mcc mff mee mdd mdd Mee Mee sr Mr mr mg m:a Ua mg ma Mb mb mg Mdd mb Mg mf## *custosg
+*clefC1 sr Mr Md M:g mg Mg Mf Me Md Mc Mg\ Ma Mcc Mcc Mb scc Mr scc Mb sa *custosg
+*clefG2 mcc mcc ma mdd Mcc## sdd sr Sr sr Mr mr ma Mcc Mb Ma Mg## Ma mr mee mff mdd Mee ma mdd Mcc## Mdd *custosa
+*clefC4 MG MG MC MF MG MC sc sB- Mc MG\ MA\ sG SC ==
+*clefC3 sg Ma sg sr sa s:g Mf# sa sg sf se sd M:g mf me md mc\ me md mc\ mB mA mG# mA mB mc *custosd
+*clefC1 *k[b-e-] Mee- Mdd Mcc Mcc Sdd sdd Mr sd mc mB- Mc Mc sd sr scc Mdd Mdd scc sb- scc Mdd Mdd scc sb- *custosb
+*clefC2 *met(C) sr Mr Mc md me mf mg Ma Mg M:e\ mf sg Mr Ma Ma Ma *custosf
+*clefG2 Mcc Mb\ Mcc mb mg Ma mr mee Mff Mee Mff mee mcc M:dd mcc scc Mb\ scc *custoscc
+*clefG2 M:cc Uee Uff Mgg mee Uee Udd mcc ma mee Uee Udd mcc ma Mr Mee sdd see mr Mff mff Mff Mff mr mdd mdd ma Mb- *custosa
+*clefC4 M:d mc MB sG sc MB Mc sc MB- MA sA sG MF# MG MG MB Md s:e Md sr MG mA\ mB Mc Mc *custosc
+*clefC2 Md se *met(C) se mr mg mb mb mcc mcc mcc mcc mcc mcc mcc mcc Mcc mg mg Mf *custosd
+*clefC2 Sg Sg Sg sr [sb sa] s:a Mg sa sa sf sr Sa sa scc sa sa La ==
+*clefC4 MA\ M:c mB MG\ sA sG Sr sr Mr MD ME M:G mF MD sE sD sr Mr MG MA *custosc
+*clefG2 *k[b-] M:ff mee sdd Mdd mr mdd mgg mff Mdd Mff Mee mdd Mcc mcc m:b## Ucc Mdd Ldd=||
+*clefC4 *met(C) sG MG MG MA\ MB sc MB Md Md Md sB MG MB s:c MB sA M:B mB MB MB sc MA\ MA\ *custosG
+*clefF3 *k[b-] mr mA mB mc Md mr mc MB MA *met(3) MF MD ME sF MG MF MF MD MG sD LG=||
+*clefC2 Ma Mg sa Mf sa mg mf se Mr Ma Ma Mg Ma sg Mf Se ==
+*clefC3 mc mB s:c mB mA s:B mA mG M:A mB Mc#\ sd Mc\ s:f me md Le ==
+*clefC1 *k[b-] Mg sf sr mr m:cc Ucc mf ma mg Mcc Mf Mr mr m:cc Ucc mg ma mg M:f mg me mc Mg Mc sr *custoscc
+*clefG2 *k[b-] mb m:dd Udd mee sff sr Sr Mr mr mdd Mcc Mb sa Lg/=||
+*clefC3 *k[b-e-] Md MB- Mc\ Md Me- Mf se- sr Mr MB- Mc\ Md Me- Mf m:g Ug Mg Mg Mg Mf# s:g mf me- MfnX Mf Mb- Mb- *custosb
+*clefC2 Mf Mg sa Mg sa Ma Mg sa mg mf Me\ sd Mc sd Ma Ma sa Sa sr Sa *custosb
+*clefG2 mee mdd Mee Mdd Mr scc Ma Mb\ M:cc mcc Mdd Mb\ Mee mdd mcc mb ma Mg scc Mb\ scc Mr Mg Mb\ Mcc Mdd Mb\ s:cc Mb\ *custosg
+*clefC1 *k[b-] sdd mb mcc s~a Mb## Mcc sb Ma ma mb mcc Ub Ua mg ma mb Ma mg Ma Mr sr scc sb Ma Mr *custosb
+*clefG2 Mdd see Mr Mcc M:cc mdd Mee sdd Mcc sdd sr *custosee
+*clefC3 Me Md Mc#\ Md Mc\ Md se M:d md Md Md sc MB Md M:e md Mc\ Mc\ Md Mc\ *custosB
+*clefC3 *k[b-] mc md MB MA mr mA MA mA mG mG Mg mf mg mg Mg me Mf mg Ua Ug Uf Ud me me *custosf
+*clefC3 *met(C) se MA se Mc\ Md Me sA MB MA sd sc Mr Mc\ Md Me s:f Me M:d mc\ *custosA
+*clefC4 SG sr Mr M:C mD ME MF MG SC Sr sC MC MD ME MC MF MG sA Mr MF *custosF
+*clefC3 Sc sr sG s:A MB Sc sd sd se sr Sc sA sd Mc mB mA sB MA sf Mf Me md mc\ s:d mc mB Sc ==
+*clefC2 mg Uf Ue Md mr mf mg mb- Ma md Mf me mf Ue Ud Mc Mr Mg ma mcc Mb Mcc Mr mr mg m:g Uf *custose
+*clefC3 MB Mc sd sc Mr Mc\ Mf Me M:f mf Me Mc\ Md Me Mr MA *custosc
+*clefC4 *k[b-] *met(C) Lr Sr s:G MG M:D mE MF MG sA MG MB- MG M:B- mA\ sG MC *custosG
+*clefC3 Me M:f me Mc\ sd Mc\ MA sc sG Sc Mr Md Md Md Mc\ M:d mc\ MA MB Mc sA SG ==
+*clefC2 Mg M:a ma Ma sg Mf Mg Mg se Mf Mf M:e\ me\ Ma sg Me\ Mf Mf Se Se ==
+*clefC1 sr sg Mg\ Mg\ sa Mg\ Ma sf se Sr Mr Ma sdd Mcc sb sa Mg\ Sa *custosa
+*clefC4 *k[b-] MA mF mG mA\ mB- M:c mB- mA mG sA sG MF MC SD SG; ==
+*clefC4 MF MG MA MF M:c mB MA\ MA\ MG MC sG sF sC Sr Mr sG MA MF MG
+*clefC1 *k[b-] m:cc Ucc mb mb ma ma mf md Sdd Lb=||
+*clefC3 Mr sa Mg Mf me md Me sg Mf Sg Mr Mg Ma Mg Me sf Me *custose
+*clefG2 *k[b-] M:a mg sg mf# me sf sg sr Sg Sdd s:ee Mcc sdd Mee Mff s:gg Mff See sdd Mr Mdd *custosdd
+*clefC1 sr Mr sb- Mf sg Sa sg Ma scc Mcc sa scc sb sa Mr sg Mg Mf# Mf Sg sf# ==
+*clefG2 Mdd see Mdd see mdd mcc sb Mr see Mee Mdd M:cc ma sdd Mcc sdd Sr Mr Mdd Mdd Mcc M:ff mdd Mff see *custosdd
+*clefC1 *k[b-] Sr Mf Mb ma m:cc Ub Ua Ub scc Mr M:cc mb Ma ma mb mcc mcc sa sg ma Mg mf## Lg=||
+*clefC4 M:A mG MF ME MG M:D mE MF sC Mr MD mE mF mG mE mF mE mD mC MD MF *custosE
+*clefG2 Mcc Mdd Mee [sff see] Mdd see sr Mr scc Mb\ Mcc Mcc sdd Mg Mcc Mb\ Ma mg ma mb mcc *custosdd
+*clefG2 *k[b-] mff mdd mdd mff mee- mdd Mcc Mdd Mr Mr mr Mgg Mff mee M:dd mcc Mb ma m:b Ub ma Mdd sdd sr *custosdd
+*clefF4 *met(C) sG MF ME MD MC sG sC Mr ME mF mG mA mc sG MC sF ME sF *custosC
+*clefC4 Me sf Me sf Mr Mc M:A\ mB sc sr Mr Mf M:d me sf sr MA\ MB sc MB se sd sc mB mc Md mG mA *custosB
+*clefC4 Mc sG MG SA MD MF ME MF sC M:D mD sA Mr sA MG sA ME ME MF ME *custosF
+*clefG2 scc Mb\ scc Mr Mg M:cc mb\ Mcc Mdd See Sr *met(C.) Mee Mee Mdd see Mr mcc mb\ *custosa
+*clefC3 Sr Mr MG MA MB Mc\ sc MB Mc\ Md se Sr Mr Mg Mf Md M:e me Me Md M:f mf se Sr sr Mr sd Md Me Mf Mg Me Mf Mf *custose
+*clefC2 *k[b-] *met(C) sr sd sa Mb- Mg Ma Mb- mcc mb- ma mg Mf Mg Mc Md me md mc mB- *custosA
+*clefG2 Scc Mr Mgg Mee Mee M:ff mee Mdd Mdd scc Ma Mb Scc Mr M:ee mdd Mcc Mb\ M:a mg *custosg
+*clefC4 *k[b-] sA sG Mr MA\ Mc MG MB- MB- sA sG sG sD sF sC sG MF MF sE- s:D MD SG; ==
+*clefF3 *k[b-] *met(C) Lr Mr sd Mc## Md sG MF## s:G mD mD m:B UA m:G UF ME- MD *custosD
+*clefG2 *met(C) Lr Lr see Mdd Mee Ma Mee Mee Mff Mee M:cc mdd Mee Ma ma mb mcc mdd *custosee
+*clefC4 *k[b-] mF## mG mB MA MG Mr mr mG m:G UA mF mF ME sF Mr mr mF mF mG MA MB mF MG Mc mB## Mc Md Me *custosc
+*clefC3 *met(C) M:d md Md Md se sA Mc\ sc MB sc M:e me Me Me sf Me sc MA sB MG M:c\ mB MB Mc\ *custosd
+*clefC3 *k[b-] MB- MG mA mB- sc MBX# sc sr sG Md Md Me Mc\ md mc\ md me Mf me md Me Mf sg Ma sd Me- sd MG Mg Mg Mf# *custosg
+*clefG2 sg Ma Mcc M:dd mcc Mb\ Mcc Mb\ sa Mg sa Mr Mee sff see Mdd Mcc *custosb
+*clefC2 M:a mg Mf Mc Md Me Mf M:a mg Mg Ma mg mf Me\ Md\ *custosc
+*clefF4 mC MBB M:AA mBB sC Mr mGG mAA mBB mC sD MC# sD Mr sG MF M:E mF sG mD\ mE mF mG *custosA
+*clefC2 MA MB Mc Md Se ==
+*clefG2 Mdd Mb\ M:cc mdd mee mcc M:dd mcc scc mb\ ma Mb\ mg ma mb\ mcc M:dd mcc scc Mb\ Scc sr *custoscc
+*clefF4 *k[b-] m:D UC MBB MAA MFF sC sFF MF MD MG mE mF MD MC sr Mr MG MF MG mF mE MD MC mAA mBB MGG MFF *custosC
+*clefC1 *k[b-] M:b- mb- Ma sg sa Mr M:dd mcc M:b- mb- Ma sg Sa Mcc Mcc Ma Mcc Mb- *custosa
+*clefC3 *met(C|) SA Sc Sc Sc Sc Sc Sc Sc Sc Sc [Sc SB] *custosc
+*clefG2 Mg Mg Mr mr mg ma mg mf me M:d me mf## mg ma Mg mf## Mg mr mdd m:b Ucc mdd mdd *custosee
+*clefC3 *met(C) sc# sd M:e me se sr Mr sg mf me mf me md mc\ MB Mc M:f mf *custose
+*clefG2 sdd Mdd Mee Mcc Mcc sdd see Mr Mg Ma Mb mcc mdd mee mee mee Udd Ucc mb ma Mb Ma Mr mr mdd mb ma *custosb
+*clefC3 *k[b-e-] sr Mc sf Mf M:g Uf( Ue) sd Mr se- Md sc Sd ==
+*clefG2 Mff Mdd sgg mff mee sff# Mdd M:ff mee mdd mcc s:b- ma mg Ma Mf Mg Mcc sa Ma see Mee *custosff
+*clefC2 M:g ma Mb Ma Mg Mr Mg Ma Mcc Mb M:g mf Md\ Se ==
+*clefF3 m:C UD mE mF MC mC mD mE mF mG mE mF mG mA mB Mc mB mc sd sc sr sr *custosG
+*clefC2 *met(C) Sr sg Mf Me\ Mf Mg Me\ Mf Mg Me\ Md Me s:e Mc sd Mf Ma *custosa
+*clefC1 *k[b-] mdd Ucc Ub ma md mr mdd mcc## mcc mdd Ucc Ub ma Ug Uf Me Mf## mr Ma Mcc mb mg ma *custosb
+*clefC3 *k[b-e-] Lr sr Mr Me- Md Mc\ Mb- Ma- sg sf Me- Md Me- Md Mc\ se- Md se- sr sf sd Mf MB- *custosc
+*clefC2 Mg# Ma sa Mg# sa Lr Mr sa Mg Ma Mg Sf Se ==
+*clefC2 *met(C) Se sg sa s:g Mg sa sg Mf M:a mg sg Mf Sg sr *custosg
+*clefC3 sf Me sf sg sc Mr Md Me Mf M:g mf Me Md sd Mr M:d mc\ sc MB Mc *custosd
+*clefC3 *met(C) sr Mr M:A md mc Uc Ud me mf me Ue Ud mc md Mr sr mc Mc UB UA *custosB
+*clefC4 *k[b-] sF Mr Mc Mc MB- Mc MA\ MG MB- MA MF sG SF ==
+*clefF4 sA sG sF sE sD MC# MD MC# MD sAA SD ==
+*clefF4 *met(C) sD M:G mF mE mD\ M:C mBB mAA mGG sAA SGG SC sAA MGG sG *custosD
+*clefF3 *k[b-] M:c mB- sA MG MA MB- MF\ Mr MD s:A MA MA ME MF MD SE ==
+*clefG2 Mdd scc Mb\ scc Mr Mgg Mee Mff sgg Mcc sff Mee Mdd scc Mb\ scc Mr Mg *custosa
+*clefC2 Mf Mg sf Se Md Me Mc sf Me\ sd Mc M:g mf mg me\ s:a Mg *custosf
+*clefC2 M:a ma Mg sg Ma sg Mr sa Mg Mf Me\ M:f mf Me\ M:a ma ma ma Ma Mg Mg sg Ma *custosg
+*clefC2 *met(C) M:e\ me\ Me\ Me\ Mf Me\ Mf Mg sa M:e\ mf Mg sa Mg Ma Mg *custosa
+*clefC2 Mg sa Mr Ma Ma sa Mg sa Sa ==
+*clefF4 MF MF sG sE sC sD sE sr ME MF MG ME MF# MG sA MG M:A mA MG MG MF *custosE
+*clefC2 *met(C) Lr Sr sr sg Me\ Mc Me\ Mf Md Md Mc M:B UA UG M:g me\ sg Mf Mg Mg *custose
+*clefG2 Mdd Mee Ma sdd mcc mb\ Mcc Mb\ sa Mg ma mb mcc mdd see Mdd See sr Mr Mgg *custosgg
+*clefF4 M:C mBB MGG MBB sAA M:C mBB [sAA sGG] LC ==
+*clefC1 se sf sd S:g sr scc sdd sdd See sdd scc sdd sb S:a sr scc sa sb Scc sb s~cc S~a Sb ==
+*clefF3 *k[b-] MF mF mF m:D UE MF mBB mD m:G UF mG mE- MD mr mD mD mD m:BB UC MD LG=||
+*clefC4 sF MG MC Mc MA\ MA\ Me sc Md MA MA MF MF sG ME ME *custosF
+*clefC1 *k[b-] *met(C) sd Sf S:g Sb- S:cc Sa S:f sb- sa sg sa [sf s:g] Mf Lg\ ==
+*clefC1 Ma sg Mf# sg Mf sg sf Me Mr sb sa mg# mf# sg# ==
+*clefC1 *k[b-] Mg sf Me Sf Sr sr Mr Mf Mb- Mg\ ma mg\ mf\ mg\ ma mb- scc MbX# *custoscc
+*clefC2 Mr Mcc Mb Mg sa sg Sg ==
+*clefC1 mg## mg M:a Mb## Ma mg## s:a Ma mcc mee Mb Mcc mr Ua Ub mcc ma sa Ma Mr Ma s:a Mcc## Mdd *custosa
+*clefF4 MG ME MF MD\ mE mD\ mC mC MBB sAA mA MG mF MA MG MF ME MD\ MGG SAA SD ==
+*clefG2 *k[b-] sff sr Mr mr mff M:ff mdd m:dd Ucc mb mg sdd Lb##=||
+*clefC1 *k[b-] Mr scc Mcc Mb- Ma Mg\ M:b- ma ma Ug\( Uf\) Mg\ Mg\ Sa Sr sr Mr scc Mb- sa *custosg
+*clefC3 se Mr Md sd mr mg Ma Mf Mg me me Mf Md Mr Lr sr Mr Md sd sr Sr mr mf me md Mc Md me *custosc
+*clefC3 sc MB se Sd sr Me Mc\ M:f me md mc\ MB M:e md mc mB MA sd M:e md Mc Mr Ma Mf M:g mf *custosg
+*clefF4 *met(C) Lr sr sE ME ME M:F mE MD\ MD\ M:E mD\ sC sBB sAA sr Mr MD\ ME ME sF *custosD
+*clefF3 mF mE sF sC s:G MA SG sF s:C ME sD sAA Sr sF MF\ MF\ sG MF\ *custosD
+*clefC1 *k[b-] mdd ma mb ma Mg Mf## Mr Mdd Mee- M:dd Mcc mb## Mcc Ma sb s~b ma ma sa Ma Mb## scc *custosdd
+*clefC2 Se sr Sg sg se se sc sc se sd Sf Se Se ==
+*clefC3 MB Mc\ Md MB MB MA Me Mf Mf se Me Mc\ sd se Mr Ma M:g mf Me *custose
+*clefC1 *met(C) Sr sr sa Mg#\ Ma mb ma sg Mf se sr M:a ma Mg#\ Ma Mb ma mg\ *custosa
+*clefC4 Mf md mA Me mA Md md Md md md MG MA M:d md Md m:c UB mA mA mF mG sA MD mr MD *custosG
+*clefC2 sf Mc md me mf mg sa Mg Mf Me\ Mr MG mA mB mc md se Se ==
+*clefC3 *k[b-] M:f Ue Ud Me Lf=||
+*clefC1 Mg Mf Mf Me Me Md se sa Mg# sa mg# mf sg M:a ma sf# sg Mb Mb Mg#\ sa *custosa
+*clefC3 M:e me mc mB MA M:B md M:g mg me md Mc## Md Mr Mr mr Ma Mg mf Me mf mc Md Me MB *custosc
+*clefC3 *k[b-] Lr Sr sr M:d md Md Md Me mc\ md me mf sg mf# me Mf Mg sc M:e me Mf Me Mg M:g mf me md Me Mc M:d me *custosf
+*clefG2 Mcc Ma s:g Mg Ma sg Mf sg Mr sgg Mff Mee Mdd Mff Mee Mdd scc Mb Ma sg Mf Sg sr *custoscc
+*clefC4 Mr sG MA\ MB MG Mc Md M:e md Mc MB sA S:G sr Mr sc MA\ MB M:c mc Md MB Mc sF *custosG
+*clefC3 md mc\ sd Mc MB M:c mB sd Mc\ sd Mr MA MA MA se Md Me md mc\ *custosB
+*clefG2 scc Lr Mr sgg sff Mee mgg mgg Mdd mff Uee Udd mcc mdd Mee mee mcc sdd scc sr Mr Mdd Mee Mcc Mdd mb mb *custoscc
+*clefF4 sD sAA sr ME ME s:F ME sD sE Sr ME MC M:D\ mD\ sE s:D MD\ sC sE MF MG *custosA
+*clefC4 Md Md M:e md sc M:d mc mB mA\ MG M:c mB sA sB Mr Me Mc M:f me md mc MB M:e md mc mB MA\ *custosd
+*clefC3 *met(C) Lr Sr [sc sd] sB sc sd Md Md Md Md [sd se] sf [se sd] [sc sB] *custosA
+*clefC3 *met(C) Lr se Mf Me Mc\ Md se Mr Mc\ Md M:f me sd mc mB *custosc
+*clefC2 Mc sd se Mr Mg Ma scc mb ma sb Mr Mcc Mcc Mb M:cc mb Ma Mg sa *custosa
+*clefF4 *k[b-] ME MF MG MC sF ME MF MD\ sC SFF Sr Sr sC MD\ MD\ sE sF MBB- *custosD
+*clefC4 MA\ MF MG SA Mr MA MG MA sB- SA ==
+*clefC4 MA MG ME MF MG MA MD sE *custose
+*clefC3 Ma mA mB Mc md Me md Me Lr Mr mr md m:g Ug mg mf## Mg Md mr mG m:c Uc mc mB Mc mc md *custose
+*clefG2 Mff Mff see M:cc mb\ mcc mdd Mee mdd Mcc mb\ Mcc sa mg mf *custosg
+*clefC1 *k[b-] M:a mg\ sg mf me Mf# Ma Md M:dd mdd Mcc sb- sdd Mr sdd Mcc *custoscc
+*clefC4 *met(C) M:A\ mG MF MG MA\ MD ME ME MA\ sA MA\ ME MF sG MC MC *custosF
+*clefF4 *k[b-] *met(C) Sr Mr mD UD UD MC MD mE- mE MD mr mGG MD MGG Mr Sr mr mG m:F UF *custosE
+*clefC1 mg mf mg ma mb mcc mb ma ma mg## Ma scc Mcc Lr sr Mr Mdd mcc ma mb Ub Ub ma ma *custosg
+*clefC2 Mg me me mc mc mg mg Md Me mr Me me ma Mcc mb mcc Mg mcc Ma mg mf Me se M:g mG m:c Ud *custose
+*clefC3 [SG SA SB [SA Sc SB] SA [LA LG] ==
+*clefF4 MD MGG Mr Mr MGG MC mAA mAA MA MF M:G mC MG MC mr mC mAA mFF MC Mr mr mC mE mG mC mC mC mD *custosG
+*clefC3 Sr M:e me Md Me Mf Md Mc\ sf Me Mr Mf Mc\ Md Mr MB M:d md *custose
+*clefC4 *met(C) Sr sr sA s:A MA MG MG sA sB- MG MG M:F mG *custosG
+*clefC4 sE sF sE Sr sr Mr MA MA MA mG mF mE mD MC M:A\ mG mF mE sF SC Sr Mr MA\ MA\ *custosA
+*clefC3 Md Mf me Ma mg M:a ma Ma Md mr ma m:g Uf me md mc mB m:A UB mc UB UA MB MA *custosa
+*clefC1 *met(C) Lr M:d me mf mg ma mf mg\ ma mb mcc mdd mee sff mee mdd scc scc see *custosdd
