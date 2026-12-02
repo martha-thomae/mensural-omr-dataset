@@ -11,8 +11,8 @@ MF
 MD\
 sC
 SFF
-Lr_3
-Sr_3
+Lr
+Sr
 sC
 MD\
 MD\

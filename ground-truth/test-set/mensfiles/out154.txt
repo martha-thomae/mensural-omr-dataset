@@ -12,8 +12,8 @@ s:D
 MC
 sD
 sA
-sr_2
-Mr_3
+sr
+Mr
 sA
 MD
 MA\

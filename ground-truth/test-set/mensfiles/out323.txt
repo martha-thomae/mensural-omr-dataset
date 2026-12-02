@@ -1,15 +1,15 @@
 **mens
 *clefC4
 SG
-sr_2
-Mr_2
+sr
+Mr
 M:C
 mD
 ME
 MF
 MG
 SC
-Sr_2
+Sr
 sC
 MC
 MD
@@ -18,6 +18,6 @@ MC
 MF
 MG
 sA
-Mr_2
+Mr
 MF
 *custosF

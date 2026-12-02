@@ -1,7 +1,7 @@
 **mens
 *clefC2
 *met(C)
-Mr_3
+Mr
 Mg
 Me\
 Mf
@@ -16,7 +16,7 @@ mB
 MA
 MG
 sc
-Mr_2
+Mr
 Mc
 M:g
 mf

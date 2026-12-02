@@ -6,8 +6,8 @@ Mdd
 scc
 Mcc
 scc
-Lr_3
-Mr_3
+Lr
+Mr
 M:cc
 mcc
 mcc

@@ -25,7 +25,7 @@ mg
 sg
 Mf#
 sg
-Mr_2
+Mr
 Mg
 Mdd
 Mdd

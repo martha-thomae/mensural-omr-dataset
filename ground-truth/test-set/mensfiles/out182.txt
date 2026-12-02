@@ -2,7 +2,7 @@
 *clefG2
 Mdd
 Mcc
-Mr_3
+Mr
 Mcc
 Mee
 Mdd

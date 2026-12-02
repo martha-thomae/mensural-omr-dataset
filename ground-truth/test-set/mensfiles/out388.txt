@@ -17,7 +17,7 @@ mdd
 see
 Mdd
 See
-sr_4
-Mr_4
+sr
+Mr
 Mgg
 *custosgg

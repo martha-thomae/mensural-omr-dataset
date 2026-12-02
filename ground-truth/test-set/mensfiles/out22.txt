@@ -1,13 +1,13 @@
 **mens
 *clefC4
 *k[b-]
-Mr_2
+Mr
 MG
 MG
 MG
 sF
 sG
-Sr_2
+Sr
 sD
 MD
 MD

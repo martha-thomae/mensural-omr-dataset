@@ -6,7 +6,7 @@ M:c
 UB(
 UA\)
 sG
-Mr_2
+Mr
 sG
 mF#
 mE
@@ -21,7 +21,7 @@ sc
 sB
 sA
 sG
-Mr_4
+Mr
 Md
 sd
 MA\

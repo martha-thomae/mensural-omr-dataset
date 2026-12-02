@@ -1,9 +1,9 @@
 **mens
 *clefC3
 *k[b-e-]
-Lr_3
-sr_3
-Mr_4
+Lr
+sr
+Mr
 Me-
 Md
 Mc\
@@ -19,7 +19,7 @@ Mc\
 se-
 Md
 se-
-sr_3
+sr
 sf
 sd
 Mf

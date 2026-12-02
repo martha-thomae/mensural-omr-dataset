@@ -2,10 +2,10 @@
 *clefF4
 sD
 sE
-Mr_4
+Mr
 MA
 sA
-Mr_4
+Mr
 M:F
 mE
 MD\
@@ -16,7 +16,7 @@ MC
 MC
 MD
 SE
-Mr_3
+Mr
 mD
 mC
 *custosD

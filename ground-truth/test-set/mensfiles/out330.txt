@@ -1,6 +1,6 @@
 **mens
 *clefC1
-sr_2
+sr
 sg
 Mg\
 Mg\
@@ -9,8 +9,8 @@ Mg\
 Ma
 sf
 se
-Sr_2
-Mr_3
+Sr
+Mr
 Ma
 sdd
 Mcc

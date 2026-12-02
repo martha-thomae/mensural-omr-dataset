@@ -1,7 +1,7 @@
 **mens
 *clefC3
 *met(C)
-sr_3
+sr
 se
 Md
 Me
@@ -10,7 +10,7 @@ me
 sd
 Mc\
 sB
-sr_3
+sr
 M:e
 me
 Md

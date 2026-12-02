@@ -19,7 +19,7 @@ MB
 Md
 s:e
 Md
-sr_3
+sr
 MG
 mA\
 mB

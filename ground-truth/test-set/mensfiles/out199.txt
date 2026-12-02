@@ -15,8 +15,8 @@ mcc
 scc
 Mb\
 Scc
-sr_3
-Mr_3
+sr
+Mr
 Mcc
 Mcc
 *custosb

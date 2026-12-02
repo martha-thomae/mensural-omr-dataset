@@ -20,7 +20,7 @@ mc
 sd
 sc
 sB
-sr_3
+sr
 MA
 mD
 mD

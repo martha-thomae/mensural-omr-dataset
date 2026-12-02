@@ -7,13 +7,13 @@ MD
 MC
 MD
 sAA
-Lr_3
-Mr_3
+Lr
+Mr
 mF
 mG
 MA
 MF
-Mr_4
+Mr
 mG
 mA
 MB

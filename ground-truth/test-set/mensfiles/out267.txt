@@ -1,7 +1,7 @@
 **mens
 *clefC1
 sa
-Sr_3
+Sr
 Mdd
 Mdd
 Mdd
@@ -11,11 +11,11 @@ mdd
 scc
 Mb
 sa
-Mr_4
+Mr
 Mdd
 sdd
 sdd
-Mr_4
+Mr
 sa
 Mg#\
 sa

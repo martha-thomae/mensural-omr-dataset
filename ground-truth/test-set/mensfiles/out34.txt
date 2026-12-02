@@ -5,13 +5,13 @@ sC
 sD
 sD
 SAA
-Mr_4
+Mr
 MA
 MF
 MG
 sA
 sG
-sr_3
+sr
 s:C
 MAA
 MBB

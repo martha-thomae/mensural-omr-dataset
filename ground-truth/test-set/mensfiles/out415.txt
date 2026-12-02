@@ -8,7 +8,7 @@ Ma
 sg
 Mf
 sg
-Mr_3
+Mr
 sgg
 Mff
 Mee
@@ -22,5 +22,5 @@ Ma
 sg
 Mf
 Sg
-sr_3
+sr
 *custoscc

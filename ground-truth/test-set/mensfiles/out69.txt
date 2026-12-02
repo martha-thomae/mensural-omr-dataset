@@ -1,7 +1,7 @@
 **mens
 *clefG2
 scc
-Mr_3
+Mr
 scc
 Mb\
 sa
@@ -9,7 +9,7 @@ Mb\
 Mcc
 sdd
 sg
-Mr_3
+Mr
 sgg
 Mff
 Mee

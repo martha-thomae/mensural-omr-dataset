@@ -4,8 +4,8 @@ MF
 ME
 sF
 sC
-sr_1
-Mr_3
+sr
+Mr
 sc
 MB
 MA\

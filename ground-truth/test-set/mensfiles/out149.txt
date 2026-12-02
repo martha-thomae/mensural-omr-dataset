@@ -11,7 +11,7 @@ mg
 mf
 Mg
 sa
-Mr_4
+Mr
 Mdd
 Mb
 Mg\
@@ -19,6 +19,6 @@ M:cc
 mb
 sa
 sb
-Mr_4
+Mr
 Mee
 *custoscc

@@ -3,7 +3,7 @@
 Me\
 Mf
 se
-Mr_3
+Mr
 Me\
 Mf
 Me\
@@ -13,7 +13,7 @@ mg
 ma
 mb
 scc
-Mr_4
+Mr
 Mcc
 mcc
 mb

@@ -1,9 +1,9 @@
 **mens
 *clefC4
 *met(C)
-Lr_3
-Lr_3
-Mr_4
+Lr
+Lr
+Mr
 MA\
 MA\
 MA\

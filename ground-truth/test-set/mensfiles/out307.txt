@@ -6,9 +6,9 @@ mB
 MG\
 sA
 sG
-Sr_3
-sr_3
-Mr_2
+Sr
+sr
+Mr
 MD
 ME
 M:G
@@ -16,8 +16,8 @@ mF
 MD
 sE
 sD
-sr_2
-Mr_2
+sr
+Mr
 MG
 MA
 *custosc

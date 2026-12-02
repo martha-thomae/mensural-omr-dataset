@@ -1,8 +1,8 @@
 **mens
 *clefC1
 *met(C)
-Sr_3
-sr_3
+Sr
+sr
 sa
 Mg#\
 Ma
@@ -11,7 +11,7 @@ ma
 sg
 Mf
 se
-sr_2
+sr
 M:a
 ma
 Mg#\

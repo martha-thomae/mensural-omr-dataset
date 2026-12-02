@@ -2,7 +2,7 @@
 *clefC2
 *k[b-]
 *met(C)
-sr_2
+sr
 sd
 sa
 Mb-

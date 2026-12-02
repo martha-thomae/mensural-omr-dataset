@@ -2,7 +2,7 @@
 *clefC4
 MA\
 sD
-sr_2
+sr
 sG
 MC
 M:F
@@ -11,7 +11,7 @@ UD
 MC
 sD
 sG
-Mr_2
+Mr
 MC
 sF
 MC
@@ -20,7 +20,7 @@ M:F
 mE
 sD
 sC
-sr_2
-Mr_2
+sr
+Mr
 MC
 *custosF

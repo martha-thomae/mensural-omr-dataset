@@ -8,7 +8,7 @@ Mf#
 sg
 Mf
 se
-sr_2
+sr
 M:c
 mc
 Md

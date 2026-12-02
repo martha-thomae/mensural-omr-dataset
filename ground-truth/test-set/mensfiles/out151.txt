@@ -6,7 +6,7 @@ sC
 M:F
 mF
 sE
-Mr_3
+Mr
 ME
 MC#
 MF

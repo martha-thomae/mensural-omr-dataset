@@ -5,7 +5,7 @@ Mb-
 Mg
 Sdd
 Scc
-sr_3
+sr
 scc
 sdd
 sff

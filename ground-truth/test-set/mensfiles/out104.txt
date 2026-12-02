@@ -1,7 +1,7 @@
 **mens
 *clefC2
-Sr_3
-Mr_2
+Sr
+Mr
 Md
 Md
 Md

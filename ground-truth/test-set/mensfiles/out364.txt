@@ -6,8 +6,8 @@ sd
 M:e
 me
 se
-sr_3
-Mr_4
+sr
+Mr
 sg
 mf
 me

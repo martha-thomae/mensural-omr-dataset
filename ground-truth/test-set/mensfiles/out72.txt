@@ -5,7 +5,7 @@ sb
 sa
 Mg#\
 sa
-Mr_4
+Mr
 Mee
 Mee
 Mdd
@@ -19,6 +19,6 @@ Ma
 Mf#
 Mg
 sd
-Mr_2
+Mr
 Mg
 *custosg

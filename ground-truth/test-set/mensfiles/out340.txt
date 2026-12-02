@@ -7,8 +7,8 @@ Mee
 see]
 Mdd
 see
-sr_3
-Mr_3
+sr
+Mr
 scc
 Mb\
 Mcc

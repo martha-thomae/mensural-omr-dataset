@@ -3,8 +3,8 @@
 *k[b-e-]
 sAA
 sGG
-Sr_2
-Mr_3
+Sr
+Mr
 sG
 MF#
 MG
@@ -12,8 +12,8 @@ MA
 M:B-
 mB-
 sA
-sr_3
-Mr_4
+sr
+Mr
 sG
 MF
 MF

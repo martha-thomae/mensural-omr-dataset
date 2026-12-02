@@ -1,14 +1,14 @@
 **mens
 *clefC3
 *met(C)
-Lr_3
+Lr
 se
 Mf
 Me
 Mc\
 Md
 se
-Mr_3
+Mr
 Mc\
 Md
 M:f

@@ -7,7 +7,7 @@ see
 mdd
 mcc
 sb
-Mr_4
+Mr
 see
 Mee
 Mdd
@@ -16,8 +16,8 @@ ma
 sdd
 Mcc
 sdd
-Sr_3
-Mr_4
+Sr
+Mr
 Mdd
 Mdd
 Mcc

@@ -3,7 +3,7 @@
 Sg
 Sg
 Sg
-sr_4
+sr
 Sb-
 sa
 s:a
@@ -11,7 +11,7 @@ Mg
 sa
 sa
 sf
-sr_4
+sr
 Sa
 sa
 scc

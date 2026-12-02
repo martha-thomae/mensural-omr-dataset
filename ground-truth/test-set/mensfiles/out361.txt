@@ -5,7 +5,7 @@ mb
 Ma
 sg
 sa
-Mr_4
+Mr
 M:dd
 mcc
 M:b-

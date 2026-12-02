@@ -2,7 +2,7 @@
 *clefC3
 sd
 sB
-Mr_3
+Mr
 M:e
 me
 Me
@@ -18,7 +18,7 @@ sd
 mc
 mB
 sc
-Mr_3
+Mr
 M:c\
 mc\
 Mc\

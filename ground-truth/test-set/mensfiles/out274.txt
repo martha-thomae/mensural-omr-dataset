@@ -1,7 +1,7 @@
 **mens
 *clefF4
 *met(C)
-sr_2
+sr
 sC
 MF
 MG
@@ -11,8 +11,8 @@ MF
 ME
 sD
 sC
-Sr_1
-Mr_1
+Sr
+Mr
 MGG
 MC
 sC

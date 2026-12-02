@@ -1,6 +1,6 @@
 **mens
 *clefC4
-Mr_2
+Mr
 MG
 MA
 ME
@@ -9,7 +9,7 @@ MG
 M:A
 mA
 sG
-Mr_3
+Mr
 M:B
 mB
 mA
@@ -20,7 +20,7 @@ M:A
 mA
 MG
 MG
-Mr_3
+Mr
 M:B
 mB
 mA

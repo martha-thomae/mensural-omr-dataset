@@ -4,7 +4,7 @@ Mdd
 scc
 Mb\
 scc
-Mr_4
+Mr
 Mgg
 Mee
 Mff
@@ -16,6 +16,6 @@ Mdd
 scc
 Mb\
 scc
-Mr_2
+Mr
 Mg
 *custosa

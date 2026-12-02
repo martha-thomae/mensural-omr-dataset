@@ -16,7 +16,7 @@ mA\
 MG
 MG
 sA
-Mr_4
+Mr
 sc
 mB
 mA\

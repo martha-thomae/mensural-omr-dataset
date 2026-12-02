@@ -1,8 +1,8 @@
 **mens
 *clefC4
 *met(C)
-Lr_3
-Lr_3
+Lr
+Lr
 s:c
 MB
 MA\
@@ -13,8 +13,8 @@ MA\
 MF
 Sc
 sF
-sr_2
-Mr_3
+sr
+Mr
 sd
 Mc
 MB

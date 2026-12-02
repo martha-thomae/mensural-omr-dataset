@@ -6,7 +6,7 @@ me
 mc\
 sd
 sc
-sr_3
+sr
 sc
 Mc\
 Mc\

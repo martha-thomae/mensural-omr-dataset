@@ -2,7 +2,7 @@
 *clefF4
 sE
 SAA
-Mr_3
+Mr
 M:D\
 mD\
 MD\

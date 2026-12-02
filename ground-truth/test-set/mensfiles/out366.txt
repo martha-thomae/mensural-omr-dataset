@@ -1,7 +1,7 @@
 **mens
 *clefC3
 *k[b-e-]
-sr_3
+sr
 Mc
 sf
 Mf
@@ -9,7 +9,7 @@ M:g
 Uf(
 Ue-)
 sdnX
-Mr_4
+Mr
 se-
 Md
 sc

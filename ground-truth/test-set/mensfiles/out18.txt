@@ -1,11 +1,11 @@
 **mens
 *clefC1
-sr_2
-Mr_2
+sr
+Mr
 se
 Me
 Me
-Mr_2
+Mr
 see
 M:ff
 mee

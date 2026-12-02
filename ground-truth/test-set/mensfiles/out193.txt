@@ -7,8 +7,8 @@ se
 sd
 Mc\
 sd
-sr_4
-Mr_3
+sr
+Mr
 sA
 MG
 Mc\
@@ -16,8 +16,8 @@ sd
 Me
 sf
 se
-sr_3
-Mr_2
+sr
+Mr
 sA
 MG
 Mc\

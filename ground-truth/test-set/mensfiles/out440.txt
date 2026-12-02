@@ -1,7 +1,7 @@
 **mens
 *clefC1
 *met(C)
-Lr_3
+Lr
 M:d
 me
 mf

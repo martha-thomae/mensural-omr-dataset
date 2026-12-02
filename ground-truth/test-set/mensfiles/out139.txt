@@ -1,7 +1,7 @@
 **mens
 *clefG2
 sb
-sr_3
+sr
 Mb\
 mb\
 mb\

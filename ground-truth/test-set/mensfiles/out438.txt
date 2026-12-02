@@ -3,9 +3,9 @@
 sE
 sF
 sE
-Sr_2
-sr_2
-Mr_3
+Sr
+sr
+Mr
 MA
 MA
 MA
@@ -20,8 +20,8 @@ mF
 mE
 sF
 SC
-Sr_2
-Mr_3
+Sr
+Mr
 MA\
 MA\
 *custosA

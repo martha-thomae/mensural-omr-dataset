@@ -5,9 +5,9 @@ Mg
 sf
 Me
 Sf
-Sr_3
-sr_3
-Mr_2
+Sr
+sr
+Mr
 Mf
 Mb-
 Mg\

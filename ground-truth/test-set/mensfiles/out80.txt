@@ -2,7 +2,7 @@
 *clefC1
 *k[b-]
 *met(C)
-sr_4
+sr
 s:cc
 Mcc
 s:a
@@ -15,5 +15,5 @@ Mg
 sf
 Me
 S:f
-sr_3
+sr
 *custoscc

@@ -12,9 +12,9 @@ mc
 sd
 [se
 sf]
-Sr_3
-sr_3
-Mr_2
+Sr
+sr
+Mr
 Mf
 scc
 Ma

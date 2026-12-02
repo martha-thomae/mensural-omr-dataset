@@ -4,7 +4,7 @@ Md
 Me
 sc
 Sd
-sr_3
+sr
 Se
 sd
 se

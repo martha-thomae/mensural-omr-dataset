@@ -13,7 +13,7 @@ ma
 mb-
 Mcc
 Mg
-Mr_3
+Mr
 M:c
 md
 me\

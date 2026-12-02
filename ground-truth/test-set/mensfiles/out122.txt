@@ -6,8 +6,8 @@ MB
 Mc\
 Md
 se
-Sr_3
-Mr_2
+Sr
+Mr
 sB
 MB
 Mc\

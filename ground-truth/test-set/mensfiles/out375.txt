@@ -5,7 +5,7 @@ Me
 sf
 sg
 sc
-Mr_3
+Mr
 Md
 Me
 Mf
@@ -14,7 +14,7 @@ mf
 Me
 Md
 sd
-Mr_3
+Mr
 M:d
 mc\
 sc

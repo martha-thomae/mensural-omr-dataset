@@ -8,8 +8,8 @@ md
 sd
 Mc#
 sd
-sr_2
-Mr_2
+sr
+Mr
 Mg
 Mf
 Md
@@ -19,9 +19,9 @@ Me
 Mf
 Mg
 sc
-Lr_2
-sr_2
-Mr_2
+Lr
+sr
+Mr
 Mg\
 Mf
 Md

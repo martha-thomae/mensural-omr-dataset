@@ -2,8 +2,8 @@
 *clefC4
 se
 sA
-sr_3
-Mr_4
+sr
+Mr
 sd
 Mc
 MA\
@@ -11,7 +11,7 @@ MB
 Mc
 Md
 Se
-Lr_4
+Lr
 sG
 MG
 MG

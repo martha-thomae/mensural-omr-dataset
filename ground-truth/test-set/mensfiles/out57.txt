@@ -3,8 +3,8 @@
 *k[b-]
 Mc\
 sd
-Sr_3
-Mr_4
+Sr
+Mr
 sa
 Md
 Sf
@@ -16,8 +16,8 @@ Mc
 sg
 Mf#
 sg
-Sr_3
-Mr_3
+Sr
+Mr
 sd
 MB-
 M:c

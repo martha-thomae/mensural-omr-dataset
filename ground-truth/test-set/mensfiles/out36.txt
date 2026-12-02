@@ -5,7 +5,7 @@ MA\
 MB
 Mc
 sG
-Mr_4
+Mr
 Me
 Me
 Md
@@ -16,7 +16,7 @@ M:B
 mB
 sc
 MA\
-Mr_4
+Mr
 Md
 Md
 MB

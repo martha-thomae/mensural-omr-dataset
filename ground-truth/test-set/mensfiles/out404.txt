@@ -12,7 +12,7 @@ s:C
 ME
 sD
 sAA
-Sr_2
+Sr
 sF
 MF\
 MF\

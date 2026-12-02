@@ -6,7 +6,7 @@ M:d
 me
 sf
 sg
-sr_3
+sr
 Scc
 sb
 sa

@@ -1,7 +1,7 @@
 **mens
 *clefC1
-sr_2
-Mr_2
+sr
+Mr
 Md
 M:g
 mg
@@ -16,7 +16,7 @@ Mcc
 Mcc
 Mb
 scc
-Mr_4
+Mr
 scc
 Mb
 sa

@@ -8,7 +8,7 @@ mB-
 sc
 MB#X
 sc
-sr_2
+sr
 sG
 Md
 Md

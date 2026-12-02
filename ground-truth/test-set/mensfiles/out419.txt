@@ -2,14 +2,14 @@
 *clefF4
 sD
 sAA
-sr_2
+sr
 ME
 ME
 s:F
 ME
 sD
 sE
-Sr_3
+Sr
 ME
 MC
 M:D\

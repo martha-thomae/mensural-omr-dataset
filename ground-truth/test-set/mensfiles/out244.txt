@@ -3,8 +3,8 @@
 [sE
 sD]
 sG
-sr_3
-Mr_3
+sr
+Mr
 MB
 mc
 md

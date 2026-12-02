@@ -5,7 +5,7 @@ MBB
 M:AA
 mBB
 sC
-Mr_2
+Mr
 mGG
 mAA
 mBB
@@ -13,13 +13,13 @@ mC
 sD
 MC#
 sD
-Mr_4
+Mr
 sG
 MF
 M:E
 mF
 sG
-Mr_3
+Mr
 mD\
 mE
 mF

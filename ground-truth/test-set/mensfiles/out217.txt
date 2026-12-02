@@ -3,7 +3,7 @@
 MG
 MG
 SF
-sr_1
+sr
 [sF
 sA]
 M:c\

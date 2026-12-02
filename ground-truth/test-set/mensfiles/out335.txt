@@ -8,7 +8,7 @@ mf#
 me
 sf
 sg
-sr_2
+sr
 Sg
 Sdd
 s:ee
@@ -20,6 +20,6 @@ s:gg
 Mff
 See
 sdd
-Mr_4
+Mr
 Mdd
 *custosdd

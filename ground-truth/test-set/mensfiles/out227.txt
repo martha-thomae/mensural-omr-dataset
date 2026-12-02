@@ -4,9 +4,9 @@ s:C
 MBB
 sAA
 SGG
-Sr_2
-sr_2
-Mr_1
+Sr
+sr
+Mr
 MGG
 MAA
 MBB

@@ -2,8 +2,8 @@
 *clefC3
 *k[b-]
 S:c
-sr_3
-Mr_3
+sr
+Mr
 Mc\
 Mf
 Me
