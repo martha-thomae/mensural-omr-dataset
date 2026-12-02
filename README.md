@@ -41,11 +41,11 @@ The model evaluation results, its predictions and performance, can be found at t
 
 Its resources were generated in the following order:
 
-1. Predictions over the test set and its SER **(remember that the dataset used for training and testing is enoced in subtokenized mens; so this would be the SER for subtokenized-mens)**. 
-	
-	- Used [zeus instructions for evaluation](https://github.com/OmniOMR/zeus/blob/main/docs/using-the-cli.md#evaluating-a-snapshot-against-a-dataset) of the model snapshot stored at `final-model/`. This generated two files:
-		- `predictions.lmx`: where each line corresponds to the prediction of one test sample (encoded in sub-tokenized mens).
-		- `metrics.yaml`: containing the _symbol error rate (SER)_, also for subtokenized mens.
+1. Predictions over the test set and its SER **(remember that the dataset used for training and testing is enoced in subtokenized mens; so this would be the SER for subtokenized-mens)**.
+ 
+	Used [zeus instructions for evaluation](https://github.com/OmniOMR/zeus/blob/main/docs/using-the-cli.md#evaluating-a-snapshot-against-a-dataset) of the model snapshot stored at `final-model/`. This generated two files:
+	- `predictions.lmx`: where each line corresponds to the prediction of one test sample (encoded in sub-tokenized mens).
+	- `metrics.yaml`: containing the _symbol error rate (SER)_, also for subtokenized mens.
 
 2. Converted the predictions back to "true" `mens` (merged the sub-tokens into _mens_ tokens). This is done with the `./merge-subtokens.py` script. The "true `mens`" predictions were stored in `predictionsBackToMens.lmx`.
 
