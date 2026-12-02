@@ -37,15 +37,22 @@ The `groundtruth.fulltokens.test.lmx` is useful to calculate the **true** test S
 
 ## Evaluation of Predictions
 
-The predictions and processing of these are found in the `out-eval/` folder. Its resoureces were generated int eh following order:
+The model evaluation results, its predictions and performance, can be found at the `out-eval/` folder. In this directory, you can see the raw performance of the model for predicting the subtokenized mens encoding of the test images, and also its performance for predicting the ***true* Humdrum mens** encoding of those images.
 
-- Obtain the predictions over the test set and its (subtokenized) SER. 
-	- The predictions are are stored in `predictions.lmx`, where each line corresponds to the prediction of one test sample (encoded in sub-tokenized mens). 
-	- The SER of this subtokenized dataset is stored in `metrics.yaml`
-- Convert the predictions back to "true" `mens` (merge the sub-tokens into mens tokens). This is done with the `./merge-subtokens.py` script. The "true `mens`" predictions are stored in `predictionsBackToMens.lmx`.
-- With these "true `mens`" predictions, we can:
-	- Get the ***true* SER** (i.e., the SER in the original `mens` files rather than in their subtokenization). This is done using the script `scripts/symbol_error_rate.py`. The *true* SER is stored in `metricsBackToMens.yaml`.
-	- Get the predicted `**mens` sequences into individual files for visualizing them in VHV. These are stored in the `mensfiles/` folder.
+Its resources were generated in the following order:
+
+1. Predictions over the test set and its SER **(remember that the dataset used for training and testing is enoced in subtokenized mens; so this would be the SER for subtokenized-mens)**. 
+	
+	- Used [zeus instructions for evaluation](https://github.com/OmniOMR/zeus/blob/main/docs/using-the-cli.md#evaluating-a-snapshot-against-a-dataset) of the model snapshot stored at `final-model/`. This generated two files:
+		- `predictions.lmx`: where each line corresponds to the prediction of one test sample (encoded in sub-tokenized mens).
+		- `metrics.yaml`: containing the _symbol error rate (SER)_, also for subtokenized mens.
+
+2. Converted the predictions back to "true" `mens` (merged the sub-tokens into _mens_ tokens). This is done with the `./merge-subtokens.py` script. The "true `mens`" predictions were stored in `predictionsBackToMens.lmx`.
+
+	With these "true `mens`" predictions, we were able to:
+
+	- Get the ***true* SER** (i.e., the SER in the original `mens` files rather than in their subtokenization). This is done using the script `scripts/symbol_error_rate.py`, which stores the SER value in `metricsBackToMens.yaml`.
+	- Get the predicted `**mens` sequences into individual, stored in the `mensfiles/` folder. These files allow to easily visualize the preditions as one can upload any of them into [Verovio Humdrum Viewer (VHV)](https://verovio.humdrum.org) for rendition of the encoded music. This allows to visually compare them against the `ground-truth/test-set/mens-files/` and their corresponding images in `ground-truth/test-set/samples-test-images/`.
 
 
 ## Scripts
